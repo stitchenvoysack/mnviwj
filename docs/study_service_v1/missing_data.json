@@ -1,0 +1,50 @@
+{
+  "study_id": null,
+  "revision": 0,
+  "candidate": {
+    "status": "missing_data",
+    "mode": "rule",
+    "summary_zh": "营收连续三年增长不可用：缺少年份: 2020",
+    "explanation": {},
+    "plan": null,
+    "parent_plan_id": null,
+    "changes": null,
+    "diff": [],
+    "same_universe": null,
+    "clarification": null,
+    "missing": {
+      "ok": false,
+      "metric_id": "revenue_3y_consecutive_growth",
+      "zh_name": "营收连续三年增长",
+      "reason": "缺少年份: 2020",
+      "missing_fields": [],
+      "required_years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "missing_years": [
+        2020
+      ],
+      "alternatives": [
+        "revenue_growth_pct"
+      ]
+    },
+    "rejection": null,
+    "requires_confirmation": false,
+    "confirmed": false,
+    "validation": {
+      "ok": false,
+      "status": "missing_data"
+    },
+    "model_version": null,
+    "prompt_version": null,
+    "raw_response": null
+  },
+  "candidate_digest": "a02b1c00bf285018",
+  "operation_id": "OP_556af33d939b",
+  "expected_revision": 0,
+  "pending_clarification": null,
+  "parent_result_id": null
+}

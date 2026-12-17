@@ -1,0 +1,804 @@
+{
+ "answer": {
+  "adds_to_page": false,
+  "answer": {
+   "answers": [],
+   "blocks": {
+    "items": [
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B1",
+      "source": "fact",
+      "text": "2023 年按销售净利率分组，看 2024 年销售净利率比 2023 年的变化：符合条件的 15 家中有 5 家上升，其余 21 家中有 11 家上升。",
+      "type": "answer"
+     },
+     {
+      "component": "group_bars",
+      "fact": "F1",
+      "id": "B2",
+      "result": "R2",
+      "sub_question": null,
+      "type": "figure"
+     },
+     {
+      "facts": [
+       "F1"
+      ],
+      "id": "B3",
+      "interpretations": [],
+      "sub_question": null,
+      "type": "evidence"
+     }
+    ],
+    "version": "g2-13-blocks-v1"
+   },
+   "currency": "CNY",
+   "facts": [
+    {
+     "id": "F1",
+     "refs": [
+      "R2:groups[0].n",
+      "R2:groups[0].event_count",
+      "R2:groups[1].n",
+      "R2:groups[1].event_count"
+     ],
+     "text": "2023 年按销售净利率分组，看 2024 年销售净利率比 2023 年的变化：符合条件的 15 家中有 5 家上升，其余 21 家中有 11 家上升。",
+     "values": {
+      "R2:groups[0].event_count": "5",
+      "R2:groups[0].n": "15",
+      "R2:groups[1].event_count": "11",
+      "R2:groups[1].n": "21"
+     }
+    }
+   ],
+   "findings": {
+    "items": [],
+    "version": "g2-13-findings-v2"
+   },
+   "format": "g2-13-quick-answer-v1",
+   "interpretations": [],
+   "plain": {},
+   "source": "rule",
+   "takeaway": null,
+   "version": "g2-13-conclusion-v6"
+  },
+  "lead": "2023 年按销售净利率分组，看 2024 年销售净利率比 2023 年的变化：符合条件的 15 家中有 5 家上升，其余 21 家中有 11 家上升。",
+  "reason": null,
+  "status": "replayable"
+ },
+ "evidence": {
+  "currency": "CNY",
+  "entries": [
+   {
+    "display": "15",
+    "exact": "15",
+    "inputs": [],
+    "label": "符合条件组家数",
+    "ref": "R2:groups[0].n"
+   },
+   {
+    "display": "5",
+    "exact": "5",
+    "inputs": [],
+    "label": "符合条件组发生事件家数",
+    "ref": "R2:groups[0].event_count"
+   },
+   {
+    "definition": "当年合并净利润除以当年营业收入",
+    "display": "-2.40 个百分点",
+    "exact": "-102446345675233039250248560030077030838318695910612811897253555568900690587363598393353165094476729085349279238812371090895833726024784133030203848048741336514649897487189674948806658935294066093042799257858413170940258200389452991301383858718577721598583756198779797686576336255548842123704134075764030163419040114261575584711804883981/42708915787920183419229261678986281644923977685728697582983019101510443988355378094050490111572975621380952628099571690983590710078581735038527992954505836625944610801661956209822722280868623362093441174977052128441572688175535233142168914287390322893464394453491305307142907132393127997701264613544099957519859808252834427535669849336",
+    "formula": "100 * profit[t] / revenue[t]",
+    "inputs": [],
+    "label": "符合条件组平均变化",
+    "ref": "R2:groups[0].mean_change"
+   },
+   {
+    "display": "21",
+    "exact": "21",
+    "inputs": [],
+    "label": "其余公司家数",
+    "ref": "R2:groups[1].n"
+   },
+   {
+    "display": "11",
+    "exact": "11",
+    "inputs": [],
+    "label": "其余公司发生事件家数",
+    "ref": "R2:groups[1].event_count"
+   },
+   {
+    "definition": "当年合并净利润除以当年营业收入",
+    "display": "0.49 个百分点",
+    "exact": "147385442059628259715622436544720812237351500255808574509878148111342501343556143889128917815388197681173166057681788300407720368050548612332404257967536563532915004509923252416020972028620949521472051206482485312261708715302769338499516953166120280949587905180053141128269237217322556982478152204845986137705044563885050687443245200079358467408389209489944518109103393405501723408492315305577506047555124954300783945871/299948352802046348762270357668411413930442052628277014096584805373633110238241476878445631750057866568442997023516008715881701512081148742604376424537455788362501613362155063145582337428943635578494325602871139424531904366652627485407432222785201146202615456344399924769140146914576903835795219720138702509065692400650376507103100118480199736057329495214777149595538844234722388974228333497960888144960311939283804704796",
+    "formula": "100 * profit[t] / revenue[t]",
+    "inputs": [],
+    "label": "其余公司平均变化",
+    "ref": "R2:groups[1].mean_change"
+   },
+   {
+    "display": "-19.05 个百分点",
+    "exact": "-400/21",
+    "inputs": [],
+    "label": "两组事件比例之差",
+    "ref": "R2:diff_pp"
+   },
+   {
+    "display": "0.3204",
+    "exact": "1602129043005379/5000000000000000",
+    "inputs": [],
+    "label": "检验 p 值",
+    "ref": "R2:test.p_value"
+   }
+  ],
+  "operation": "group_compare",
+  "ops_reason": null,
+  "ops_status": "replayable",
+  "ops_version": "g3-ops-v9",
+  "snapshot": "1c2bcb76d3d590b5",
+  "summary": [
+   "R2 分组比较（销售净利率事件比例）：符合条件组 5/15，其余 11/21，差 -19.05 个百分点，p=0.3204258086010758"
+  ]
+ },
+ "execution": {
+  "confirmed": true,
+  "diff": [],
+  "e1": {
+   "member_count": 36,
+   "result_id": "<id>"
+  },
+  "exclude_codes": [],
+  "group_diff_pp": -19.047619048,
+  "mode": "rule",
+  "model_version": null,
+  "moved_companies": [],
+  "origin": "user",
+  "parent_plan_id": null,
+  "plan": {
+   "group_by": {
+    "metric": "net_margin",
+    "op": "gt",
+    "threshold_pp": 20
+   },
+   "industry": "酒、饮料和精制茶制造业",
+   "outcome": {
+    "event": "increase",
+    "horizon": 1,
+    "metric": "net_margin"
+   },
+   "sample": "c15",
+   "summary": "event_rate",
+   "task": "compare",
+   "year": 2023
+  },
+  "prompt_version": null,
+  "result": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "excluded": {},
+   "groups": [
+    {
+     "down": 5,
+     "event": "increase",
+     "event_count": 5,
+     "n": 15,
+     "rate": 0.333333333,
+     "up": 5
+    },
+    {
+     "down": 11,
+     "event": "increase",
+     "event_count": 11,
+     "n": 21,
+     "rate": 0.523809524,
+     "up": 11
+    }
+   ],
+   "id": "7a04b578465160ad",
+   "params": {
+    "group_by": {
+     "metric": "net_margin",
+     "op": "gt",
+     "threshold_pp": 20
+    },
+    "industry": "酒、饮料和精制茶制造业",
+    "outcome": {
+     "event": "increase",
+     "horizon": 1,
+     "metric": "net_margin"
+    },
+    "sample": "c15",
+    "summary": "event_rate",
+    "task": "compare",
+    "year": 2023
+   },
+   "records": [
+    {
+     "change_pct": -0.686404276,
+     "change_pct_fraction": "-1078988139076123815264650/1571942623775678211160343",
+     "code": "000568",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 43.953717963,
+     "name": "泸州老窖",
+     "next_outcome_pct": 43.267313687,
+     "observed": true,
+     "outcome_pct": 43.953717963,
+     "up": false
+    },
+    {
+     "change_pct": 0.867653509,
+     "change_pct_fraction": "2071679769296689509712550/2387680966053653613816699",
+     "code": "000596",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 23.3355401,
+     "name": "古井贡酒",
+     "next_outcome_pct": 24.203193609,
+     "observed": true,
+     "outcome_pct": 23.3355401,
+     "up": true
+    },
+    {
+     "change_pct": 3.012002884,
+     "change_pct_fraction": "418588519490707983886/138973478985309167457",
+     "code": "000729",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 6.014889045,
+     "name": "燕京啤酒",
+     "next_outcome_pct": 9.026891929,
+     "observed": false,
+     "outcome_pct": 6.014889045,
+     "up": true
+    },
+    {
+     "change_pct": -18.481852965,
+     "change_pct_fraction": "-186091495442472771775875/10068876524264706051583",
+     "code": "000799",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 19.359604226,
+     "name": "酒鬼酒",
+     "next_outcome_pct": 0.877751261,
+     "observed": false,
+     "outcome_pct": 19.359604226,
+     "up": false
+    },
+    {
+     "change_pct": -1.333773095,
+     "change_pct_fraction": "-129546189718922795168900/97127607558210153419689",
+     "code": "000848",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 21.598628993,
+     "name": "承德露露",
+     "next_outcome_pct": 20.264855898,
+     "observed": true,
+     "outcome_pct": 21.598628993,
+     "up": false
+    },
+    {
+     "change_pct": -0.630004534,
+     "change_pct_fraction": "-4678288581760957799834420/7425801452310296833077213",
+     "code": "000858",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 37.852762154,
+     "name": "五粮液",
+     "next_outcome_pct": 37.22275762,
+     "observed": true,
+     "outcome_pct": 37.852762154,
+     "up": false
+    },
+    {
+     "change_pct": 5.585925691,
+     "change_pct_fraction": "5399684838947824694332400/966658909813810011799011",
+     "code": "000860",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": -2.819786158,
+     "name": "顺鑫农业",
+     "next_outcome_pct": 2.766139533,
+     "observed": false,
+     "outcome_pct": -2.819786158,
+     "up": true
+    },
+    {
+     "change_pct": -2.405722309,
+     "change_pct_fraction": "-987727252097347280/410574091765524407",
+     "code": "000869",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 11.996829677,
+     "name": "张裕A",
+     "next_outcome_pct": 9.591107368,
+     "observed": false,
+     "outcome_pct": 11.996829677,
+     "up": false
+    },
+    {
+     "change_pct": -47.540477578,
+     "change_pct_fraction": "-12072694443109862605750/253945586122555654107",
+     "code": "000929",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": -23.025063181,
+     "name": "兰州黄河",
+     "next_outcome_pct": -70.565540759,
+     "observed": false,
+     "outcome_pct": -23.025063181,
+     "up": false
+    },
+    {
+     "change_pct": 25.616139489,
+     "change_pct_fraction": "425337347357440513175/16604271987749550883",
+     "code": "000995",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": -9.686796154,
+     "name": "皇台酒业",
+     "next_outcome_pct": 15.929343335,
+     "observed": false,
+     "outcome_pct": -9.686796154,
+     "up": true
+    },
+    {
+     "change_pct": -7.163954191,
+     "change_pct_fraction": "-5710651930290091991682800/797136857390418609198563",
+     "code": "002304",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 30.250210096,
+     "name": "洋河股份",
+     "next_outcome_pct": 23.086255905,
+     "observed": true,
+     "outcome_pct": 30.250210096,
+     "up": false
+    },
+    {
+     "change_pct": 2.530762845,
+     "change_pct_fraction": "390015553657994426974900/154109878172474228018699",
+     "code": "002461",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 11.965257678,
+     "name": "珠江啤酒",
+     "next_outcome_pct": 14.496020523,
+     "observed": false,
+     "outcome_pct": 11.965257678,
+     "up": true
+    },
+    {
+     "change_pct": -1.215209265,
+     "change_pct_fraction": "-60449143090795030243750/49743813540432870112581",
+     "code": "002568",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 24.715874823,
+     "name": "百润股份",
+     "next_outcome_pct": 23.500665558,
+     "observed": true,
+     "outcome_pct": 24.715874823,
+     "up": false
+    },
+    {
+     "change_pct": -4.311677223,
+     "change_pct_fraction": "-32737611263722309118450/7592778766635043285633",
+     "code": "002646",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 7.672377868,
+     "name": "天佑德酒",
+     "next_outcome_pct": 3.360700645,
+     "observed": false,
+     "outcome_pct": 7.672377868,
+     "up": false
+    },
+    {
+     "change_pct": -11.645962141,
+     "change_pct_fraction": "-2793203372186823129375/239843075088299776852",
+     "code": "600059",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 22.317987992,
+     "name": "古越龙山",
+     "next_outcome_pct": 10.672025852,
+     "observed": true,
+     "outcome_pct": 22.317987992,
+     "up": false
+    },
+    {
+     "change_pct": -2.94326412,
+     "change_pct_fraction": "-1596406748568589919938450/542393303325228618519099",
+     "code": "600132",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 18.303061067,
+     "name": "重庆啤酒",
+     "next_outcome_pct": 15.359796947,
+     "observed": false,
+     "outcome_pct": 18.303061067,
+     "up": false
+    },
+    {
+     "change_pct": 41.359560574,
+     "change_pct_fraction": "277947251843210709764750/6720266075923909154981",
+     "code": "600189",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": -38.443012936,
+     "name": "泉阳泉",
+     "next_outcome_pct": 2.916547638,
+     "observed": false,
+     "outcome_pct": -38.443012936,
+     "up": true
+    },
+    {
+     "change_pct": -2.437260416,
+     "change_pct_fraction": "-399326887153912989795/163842519456141562057",
+     "code": "600197",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 15.489389404,
+     "name": "伊力特",
+     "next_outcome_pct": 13.052128988,
+     "observed": false,
+     "outcome_pct": 15.489389404,
+     "up": false
+    },
+    {
+     "change_pct": -26.447204996,
+     "change_pct_fraction": "-359547532548698207867100/13594916083027252450831",
+     "code": "600199",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": -1.341267026,
+     "name": "金种子酒",
+     "next_outcome_pct": -27.788472022,
+     "observed": false,
+     "outcome_pct": -1.341267026,
+     "up": false
+    },
+    {
+     "change_pct": 6.177139254,
+     "change_pct_fraction": "26042714039793728132000/4215982992749213924693",
+     "code": "600300",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 5.060578598,
+     "name": "维维股份",
+     "next_outcome_pct": 11.237717852,
+     "observed": false,
+     "outcome_pct": 5.060578598,
+     "up": true
+    },
+    {
+     "change_pct": -0.21467915,
+     "change_pct_fraction": "-13546636442554579234756500/63101779725337854433401619",
+     "code": "600519",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 52.488038518,
+     "name": "贵州茅台",
+     "next_outcome_pct": 52.273359368,
+     "observed": true,
+     "outcome_pct": 52.488038518,
+     "up": false
+    },
+    {
+     "change_pct": 2.024548871,
+     "change_pct_fraction": "11404618011418089736290/5633165083006602579599",
+     "code": "600559",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 12.66696629,
+     "name": "老白干酒",
+     "next_outcome_pct": 14.691515161,
+     "observed": false,
+     "outcome_pct": 12.66696629,
+     "up": true
+    },
+    {
+     "change_pct": 2.10707788,
+     "change_pct_fraction": "74702042793737426900/35452910167653577467",
+     "code": "600573",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 7.950929276,
+     "name": "惠泉啤酒",
+     "next_outcome_pct": 10.058007156,
+     "observed": false,
+     "outcome_pct": 7.950929276,
+     "up": true
+    },
+    {
+     "change_pct": 1.163860775,
+     "change_pct_fraction": "423120111452920525400/363548734136115351417",
+     "code": "600600",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 12.812741474,
+     "name": "青岛啤酒",
+     "next_outcome_pct": 13.976602249,
+     "observed": false,
+     "outcome_pct": 12.812741474,
+     "up": true
+    },
+    {
+     "change_pct": -17.404780638,
+     "change_pct_fraction": "-72002270601084855877/4136924911476087996",
+     "code": "600616",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 18.194424458,
+     "name": "金枫酒业",
+     "next_outcome_pct": 0.789643819,
+     "observed": false,
+     "outcome_pct": 18.194424458,
+     "up": false
+    },
+    {
+     "change_pct": -18.624639863,
+     "change_pct_fraction": "-589282708496557496705625/31639951850750654261273",
+     "code": "600702",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 24.979126258,
+     "name": "舍得酒业",
+     "next_outcome_pct": 6.354486395,
+     "observed": true,
+     "outcome_pct": 24.979126258,
+     "up": false
+    },
+    {
+     "change_pct": 0.090424629,
+     "change_pct_fraction": "5841354634241123939700/64599155389492611986501",
+     "code": "600779",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 25.615722891,
+     "name": "水井坊",
+     "next_outcome_pct": 25.706147519,
+     "observed": true,
+     "outcome_pct": 25.615722891,
+     "up": true
+    },
+    {
+     "change_pct": 1.269856532,
+     "change_pct_fraction": "3650127546286771518794900/2874440895235449875963173",
+     "code": "600809",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 32.756127857,
+     "name": "山西汾酒",
+     "next_outcome_pct": 34.025984389,
+     "observed": true,
+     "outcome_pct": 32.756127857,
+     "up": true
+    },
+    {
+     "change_pct": 0.212635674,
+     "change_pct_fraction": "271992697474233802100/1279148942254581680213",
+     "code": "601579",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 11.890449033,
+     "name": "会稽山",
+     "next_outcome_pct": 12.103084706,
+     "observed": false,
+     "outcome_pct": 11.890449033,
+     "up": true
+    },
+    {
+     "change_pct": 4.611620842,
+     "change_pct_fraction": "215156351918793716895575/46655256211763110094458",
+     "code": "603156",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 23.815387145,
+     "name": "养元饮品",
+     "next_outcome_pct": 28.427007986,
+     "observed": true,
+     "outcome_pct": 23.815387145,
+     "up": true
+    },
+    {
+     "change_pct": 1.546148322,
+     "change_pct_fraction": "24025302824333167760075/15538808584510886400648",
+     "code": "603198",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": 33.782101483,
+     "name": "迎驾贡酒",
+     "next_outcome_pct": 35.328249805,
+     "observed": true,
+     "outcome_pct": 33.782101483,
+     "up": true
+    },
+    {
+     "change_pct": -1.501293554,
+     "change_pct_fraction": "-109383367925550870435325/72859413537056605990076",
+     "code": "603369",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 31.056128918,
+     "name": "今世缘",
+     "next_outcome_pct": 29.554835363,
+     "observed": true,
+     "outcome_pct": 31.056128918,
+     "up": false
+    },
+    {
+     "change_pct": -1.350448616,
+     "change_pct_fraction": "-161419577692731981564900/119530336626777943846331",
+     "code": "603589",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 28.870911467,
+     "name": "口子窖",
+     "next_outcome_pct": 27.520462851,
+     "observed": true,
+     "outcome_pct": 28.870911467,
+     "up": false
+    },
+    {
+     "change_pct": -0.039720886,
+     "change_pct_fraction": "-182057665511720967550/4583424099364874228983",
+     "code": "603711",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 7.717698094,
+     "name": "香飘飘",
+     "next_outcome_pct": 7.677977208,
+     "observed": false,
+     "outcome_pct": 7.717698094,
+     "up": false
+    },
+    {
+     "change_pct": 42.610165479,
+     "change_pct_fraction": "36495692654358061942500/856502016452839385069",
+     "code": "603779",
+     "down": false,
+     "event": "increase",
+     "event_hit": true,
+     "metric_value": -40.304866267,
+     "name": "威龙股份",
+     "next_outcome_pct": 2.305299212,
+     "observed": false,
+     "outcome_pct": -40.304866267,
+     "up": true
+    },
+    {
+     "change_pct": -0.069100893,
+     "change_pct_fraction": "-147741471718330507275/2138054452981864276171",
+     "code": "603919",
+     "down": true,
+     "event": "increase",
+     "event_hit": false,
+     "metric_value": 12.662324076,
+     "name": "金徽酒",
+     "next_outcome_pct": 12.593223183,
+     "observed": false,
+     "outcome_pct": 12.662324076,
+     "up": false
+    }
+   ],
+   "stat_test": {
+    "disclaimer": "样本不是随机抽样，p 值仅作描述参考，不构成因果或总体推断。",
+    "method": "fisher_exact",
+    "p_obs_fraction": "44954/310155",
+    "p_suppressed_reason": null,
+    "p_value": 0.320425809,
+    "p_value_fraction": "59629/186093",
+    "suppressed": false,
+    "suppressed_code": null,
+    "table": {
+     "a": 5,
+     "b": 10,
+     "c": 11,
+     "d": 10,
+     "k": 16,
+     "n": 36,
+     "n1": 15,
+     "n2": 21
+    }
+   },
+   "version": "0.1"
+  },
+  "same_universe": null,
+  "summary_zh": "以 2023 年为基准年，在酒、饮料和精制茶制造业样本中按销售净利率大于 20%分组，比较两组 2024 年销售净利率的上升比例。",
+  "universe_changes": {
+   "added": [],
+   "removed": []
+  },
+  "universe_digest": "976654a71f62524c"
+ },
+ "export": {
+  "files": [
+   "calls.jsonl",
+   "claims.json",
+   "dataset.csv",
+   "dataset.json",
+   "env/requirements.lock.txt",
+   "env/source.lock.txt",
+   "evidence.json",
+   "manifest.json",
+   "members.csv",
+   "ops.json",
+   "plans.json",
+   "provenance.json",
+   "report.md",
+   "results.json"
+  ],
+  "manifest_replay_status": null,
+  "packaging": {
+   "included_dataset_file": "dataset.csv",
+   "shareable": true
+  },
+  "replay": {
+   "mismatches": 0,
+   "ok": true,
+   "status": null
+  }
+ },
+ "parse": {
+  "defaults_used": [
+   "默认选择行业/样本标签“酒、饮料和精制茶制造业”"
+  ],
+  "plan": {
+   "group_by": {
+    "metric": "net_margin",
+    "op": "gt",
+    "threshold_pp": 20
+   },
+   "industry": "酒、饮料和精制茶制造业",
+   "outcome": {
+    "event": "increase",
+    "horizon": 1,
+    "metric": "net_margin"
+   },
+   "sample": "c15",
+   "summary": "event_rate",
+   "task": "compare",
+   "year": 2023
+  },
+  "reason": null,
+  "status": "executable_with_defaults",
+  "summary_zh": "以 2023 年为基准年，在酒、饮料和精制茶制造业样本中按销售净利率大于 20%分组，比较两组 2024 年销售净利率的上升比例。"
+ }
+}

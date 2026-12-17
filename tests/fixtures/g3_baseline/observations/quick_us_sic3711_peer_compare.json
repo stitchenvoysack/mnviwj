@@ -1,0 +1,570 @@
+{
+ "answer": {
+  "adds_to_page": false,
+  "answer": {
+   "answers": [],
+   "blocks": {
+    "items": [
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B1",
+      "source": "fact",
+      "text": "特斯拉（Tesla） 2025 年毛利率为 18.03%，高于同业中位数 17.45%，在 7 家中排第 3 位（从高到低）。",
+      "type": "answer"
+     },
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B2",
+      "kind": "interpretation",
+      "sub_question": null,
+      "text": "特斯拉（Tesla）的毛利率处于同业中间一半。",
+      "type": "paragraph"
+     },
+     {
+      "component": "rank_strip",
+      "fact": "F1",
+      "id": "B3",
+      "result": "R2",
+      "sub_question": null,
+      "type": "figure"
+     },
+     {
+      "facts": [
+       "F1"
+      ],
+      "id": "B4",
+      "interpretations": [],
+      "sub_question": null,
+      "type": "evidence"
+     }
+    ],
+    "version": "g2-13-blocks-v1"
+   },
+   "currency": "USD",
+   "facts": [
+    {
+     "compare": {
+      "left": "R2:target.value",
+      "right": "R2:stats.median"
+     },
+     "id": "F1",
+     "refs": [
+      "R2:target.value",
+      "R2:stats.median",
+      "R2:n",
+      "R2:target.rank"
+     ],
+     "text": "特斯拉（Tesla） 2025 年毛利率为 18.03%，高于同业中位数 17.45%，在 7 家中排第 3 位（从高到低）。",
+     "values": {
+      "R2:n": "7",
+      "R2:stats.median": "17.45%",
+      "R2:target.rank": "3",
+      "R2:target.value": "18.03%"
+     }
+    }
+   ],
+   "findings": {
+    "items": [],
+    "version": "g2-13-findings-v2"
+   },
+   "format": "g2-13-quick-answer-v1",
+   "interpretations": [
+    {
+     "based_on": [
+      "F1"
+     ],
+     "id": "I1",
+     "text": "特斯拉（Tesla）的毛利率处于同业中间一半。"
+    }
+   ],
+   "plain": {},
+   "source": "rule",
+   "takeaway": {
+    "based_on": [
+     "I1"
+    ],
+    "text": "简单说：特斯拉（Tesla）的毛利率处于同业中间一半。"
+   },
+   "version": "g2-13-conclusion-v6"
+  },
+  "lead": "特斯拉（Tesla） 2025 年毛利率为 18.03%，高于同业中位数 17.45%，在 7 家中排第 3 位（从高到低）。",
+  "reason": null,
+  "status": "replayable"
+ },
+ "evidence": {
+  "currency": "USD",
+  "entries": [
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "17.45%",
+    "exact": "1819000/104223",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业中位数",
+    "ref": "R2:stats.median"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "4.75%",
+    "exact": "4796271750/1008807329",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业下四分位",
+    "ref": "R2:stats.q1"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "19.05%",
+    "exact": "28542150275/1498519472",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业上四分位",
+    "ref": "R2:stats.q3"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "-92.81%",
+    "exact": "-12563860/135379",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业最小值",
+    "ref": "R2:stats.min"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "28.95%",
+    "exact": "126240/4361",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业最大值",
+    "ref": "R2:stats.max"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "7",
+    "exact": "7",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "2025 年毛利率同业有效样本家数",
+    "ref": "R2:n"
+   },
+   {
+    "company": "TSLA",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "18.03%",
+    "exact": "569800/31609",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "94827000000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "77733000000",
+      "year": 2025
+     }
+    ],
+    "label": "特斯拉（Tesla） 2025 年毛利率",
+    "period": {
+     "accn": "0001628280-26-003952",
+     "field_filed": {},
+     "filed": "2026-01-29",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:target.value"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "3",
+    "exact": "3",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "特斯拉（Tesla）毛利率排名（从高到低）",
+    "ref": "R2:target.rank"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "64.29",
+    "exact": "450/7",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "特斯拉（Tesla）毛利率分位（0–100）",
+    "ref": "R2:target.percentile"
+   },
+   {
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "0.57 个百分点",
+    "exact": "1889494400/3294384807",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [],
+    "label": "特斯拉（Tesla）与中位数之差",
+    "ref": "R2:target.diff_vs_median"
+   },
+   {
+    "company": "FSS",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "28.95%",
+    "exact": "126240/4361",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "2180500000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "1549300000",
+      "year": 2025
+     }
+    ],
+    "label": "联邦信号（Federal Signal） 2025 年毛利率（第 1 名）",
+    "period": {
+     "accn": "0001628280-26-011576",
+     "field_filed": {},
+     "filed": "2026-02-25",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:members[0].value"
+   },
+   {
+    "company": "PCAR",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "20.07%",
+    "exact": "475675/23704",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "28444800000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "22736700000",
+      "year": 2025
+     }
+    ],
+    "label": "帕卡（PACCAR） 2025 年毛利率（第 2 名）",
+    "period": {
+     "accn": "0001193125-26-057025",
+     "field_filed": {},
+     "filed": "2026-02-18",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:members[1].value"
+   },
+   {
+    "company": "TSLA",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "18.03%",
+    "exact": "569800/31609",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "94827000000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "77733000000",
+      "year": 2025
+     }
+    ],
+    "label": "特斯拉（Tesla） 2025 年毛利率（第 3 名）",
+    "period": {
+     "accn": "0001628280-26-003952",
+     "field_filed": {},
+     "filed": "2026-01-29",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:members[2].value"
+   },
+   {
+    "company": "RIVN",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "2.67%",
+    "exact": "14400/5387",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "5387000000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "5243000000",
+      "year": 2025
+     }
+    ],
+    "label": "Rivian（Rivian Automotive） 2025 年毛利率（第 6 名）",
+    "period": {
+     "accn": "0001874178-26-000008",
+     "field_filed": {},
+     "filed": "2026-02-12",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:members[5].value"
+   },
+   {
+    "company": "LCID",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "-92.81%",
+    "exact": "-12563860/135379",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "1353790000",
+      "year": 2025
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "2610176000",
+      "year": 2025
+     }
+    ],
+    "label": "Lucid 2025 年毛利率（第 7 名）",
+    "period": {
+     "accn": "0001628280-26-011053",
+     "field_filed": {},
+     "filed": "2026-02-24",
+     "period_end": "2025-12-31"
+    },
+    "ref": "R2:members[6].value"
+   }
+  ],
+  "operation": "cross_section",
+  "ops_reason": null,
+  "ops_status": "replayable",
+  "ops_version": "g3-ops-v9",
+  "snapshot": "e5abcb6eba203cc4",
+  "summary": [
+   "R2 2025 年毛利率（R1 名单，有效 7 家）：中位数 17.45%，四分位 4.75%–19.05%",
+   "R2 特斯拉（Tesla）为 18.03%，从高到低排第 3/7，比中位数高 0.57 个百分点"
+  ]
+ },
+ "execution": {
+  "confirmed": true,
+  "diff": [],
+  "e1": {
+   "member_count": 8,
+   "result_id": "<id>"
+  },
+  "exclude_codes": [],
+  "group_diff_pp": null,
+  "mode": "rule",
+  "model_version": null,
+  "moved_companies": [],
+  "origin": "user",
+  "parent_plan_id": null,
+  "plan": {
+   "company_code": "TSLA",
+   "industry": "美股·汽车整车（SIC 3711）",
+   "metric": "gross_margin_pct",
+   "order": "desc",
+   "sample": "us_sic3711",
+   "task": "peer_compare",
+   "year": 2025
+  },
+  "prompt_version": null,
+  "result": {
+   "dataset": "feb4255079e78a79801cf354abaa7ee499742de7f44c3820121983f91da4d04c",
+   "excluded": {
+    "GM": "缺当年营业收入或营业成本"
+   },
+   "groups": [
+    {
+     "company_code": "TSLA",
+     "diff_vs_median": 0.573549998,
+     "diff_vs_median_fraction": "1889494400/3294384807",
+     "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+     "low_sample_warning": true,
+     "matched": 1,
+     "median": 17.452961438,
+     "median_fraction": "1819000/104223",
+     "metric_id": "gross_margin_pct",
+     "n": 7,
+     "order": "desc",
+     "percentile": 64.285714286,
+     "percentile_fraction": "450/7",
+     "q1": 4.754398201,
+     "q1_fraction": "4796271750/1008807329",
+     "q3": 19.046899829,
+     "q3_fraction": "28542150275/1498519472",
+     "rank": 3,
+     "rate": 0.142857143,
+     "scope_note": "排名仅适用于本次同业快照中的有效样本（含目标公司，按未舍入精确分数排序）",
+     "target_available": true,
+     "target_fraction": "569800/31609",
+     "target_name": "特斯拉（Tesla）",
+     "target_value": 18.026511437,
+     "tie_count": 1,
+     "unit": "%",
+     "zh_name": "毛利率"
+    }
+   ],
+   "id": "0b61ed00570e247d",
+   "params": {
+    "company_code": "TSLA",
+    "industry": "美股·汽车整车（SIC 3711）",
+    "metric": "gross_margin_pct",
+    "order": "desc",
+    "sample": "us_sic3711",
+    "task": "peer_compare",
+    "year": 2025
+   },
+   "records": [
+    {
+     "code": "FSS",
+     "is_target": false,
+     "metric_fraction": "126240/4361",
+     "metric_value": 28.947489108,
+     "name": "联邦信号（Federal Signal）",
+     "observed": false,
+     "percentile": 92.857142857,
+     "percentile_fraction": "650/7",
+     "rank": 1,
+     "tie_count": 1
+    },
+    {
+     "code": "PCAR",
+     "is_target": false,
+     "metric_fraction": "475675/23704",
+     "metric_value": 20.067288221,
+     "name": "帕卡（PACCAR）",
+     "observed": false,
+     "percentile": 78.571428571,
+     "percentile_fraction": "550/7",
+     "rank": 2,
+     "tie_count": 1
+    },
+    {
+     "code": "TSLA",
+     "is_target": true,
+     "metric_fraction": "569800/31609",
+     "metric_value": 18.026511437,
+     "name": "特斯拉（Tesla）",
+     "observed": true,
+     "percentile": 64.285714286,
+     "percentile_fraction": "450/7",
+     "rank": 3,
+     "tie_count": 1
+    },
+    {
+     "code": "OSK",
+     "is_target": false,
+     "metric_fraction": "1819000/104223",
+     "metric_value": 17.452961438,
+     "name": "奥什科什（Oshkosh）",
+     "observed": false,
+     "percentile": 50.0,
+     "percentile_fraction": "50/1",
+     "rank": 4,
+     "tie_count": 1
+    },
+    {
+     "code": "F",
+     "is_target": false,
+     "metric_fraction": "1280100/187267",
+     "metric_value": 6.83569449,
+     "name": "福特汽车（Ford Motor）",
+     "observed": false,
+     "percentile": 35.714285714,
+     "percentile_fraction": "250/7",
+     "rank": 5,
+     "tie_count": 1
+    },
+    {
+     "code": "RIVN",
+     "is_target": false,
+     "metric_fraction": "14400/5387",
+     "metric_value": 2.673101912,
+     "name": "Rivian（Rivian Automotive）",
+     "observed": false,
+     "percentile": 21.428571429,
+     "percentile_fraction": "150/7",
+     "rank": 6,
+     "tie_count": 1
+    },
+    {
+     "code": "LCID",
+     "is_target": false,
+     "metric_fraction": "-12563860/135379",
+     "metric_value": -92.805087938,
+     "name": "Lucid",
+     "observed": false,
+     "percentile": 7.142857143,
+     "percentile_fraction": "50/7",
+     "rank": 7,
+     "tie_count": 1
+    }
+   ],
+   "version": "0.1",
+   "view_stats": {
+    "max": 28.947489108,
+    "max_fraction": "126240/4361",
+    "min": -92.805087938,
+    "min_fraction": "-12563860/135379"
+   }
+  },
+  "same_universe": null,
+  "summary_zh": "在 2025 年美股·汽车整车（SIC 3711）同业中，按毛利率降序计算企业 `TSLA` 的行业排名、分位数与中位数对比。",
+  "universe_changes": {
+   "added": [],
+   "removed": []
+  },
+  "universe_digest": "26aa83caf9d0a456"
+ },
+ "export": {
+  "files": [
+   "calls.jsonl",
+   "claims.json",
+   "dataset.csv",
+   "dataset.json",
+   "env/requirements.lock.txt",
+   "env/source.lock.txt",
+   "evidence.json",
+   "manifest.json",
+   "members.csv",
+   "ops.json",
+   "plans.json",
+   "provenance.json",
+   "report.md",
+   "results.json"
+  ],
+  "manifest_replay_status": null,
+  "packaging": {
+   "included_dataset_file": "dataset.csv",
+   "shareable": true
+  },
+  "replay": {
+   "mismatches": 0,
+   "ok": true,
+   "status": null
+  }
+ },
+ "parse": {
+  "defaults_used": [],
+  "plan": {
+   "company_code": "TSLA",
+   "industry": "美股·汽车整车（SIC 3711）",
+   "metric": "gross_margin_pct",
+   "order": "desc",
+   "sample": "us_sic3711",
+   "task": "peer_compare",
+   "year": 2025
+  },
+  "reason": null,
+  "status": "executable",
+  "summary_zh": "在 2025 年美股·汽车整车（SIC 3711）同业中，按毛利率降序计算企业 `TSLA` 的行业排名、分位数与中位数对比。"
+ }
+}

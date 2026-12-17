@@ -1,0 +1,74 @@
+{
+  "study_id": null,
+  "revision": 0,
+  "candidate": {
+    "status": "executable_with_defaults",
+    "mode": "rule",
+    "summary_zh": "以 2023 年为基准年，在酒、饮料和精制茶制造业样本中按应收增速减营收增速（百分点）大于 0 个百分点分组，比较两组 2024 年总资产收益率（ROA）的下降比例。",
+    "explanation": {
+      "formulas": {
+        "ar_minus_revenue_growth_pp": "100 * (ar[t] / ar[t-1] - revenue[t] / revenue[t-1])",
+        "roa": "200 * profit[t] / (assets[t-1] + assets[t])"
+      },
+      "defaults_used": [
+        "默认选择行业/样本标签“酒、饮料和精制茶制造业”",
+        "未指定具体阈值，默认门槛为 0"
+      ],
+      "editable_fields": [
+        "group_by.op",
+        "group_by.threshold_pp",
+        "year",
+        "industry",
+        "outcome.metric",
+        "outcome.event"
+      ],
+      "field_sources": {
+        "year": "explicit",
+        "industry": "default",
+        "group_by.metric": "explicit",
+        "group_by.threshold_pp": "default",
+        "outcome.metric": "explicit",
+        "outcome.event": "explicit",
+        "summary": "explicit"
+      }
+    },
+    "plan": {
+      "task": "compare",
+      "sample": "c15",
+      "year": 2023,
+      "industry": "酒、饮料和精制茶制造业",
+      "group_by": {
+        "metric": "ar_minus_revenue_growth_pp",
+        "op": "gt",
+        "threshold_pp": 0
+      },
+      "outcome": {
+        "metric": "roa",
+        "horizon": 1,
+        "event": "decrease"
+      },
+      "summary": "event_rate"
+    },
+    "parent_plan_id": null,
+    "changes": null,
+    "diff": [],
+    "same_universe": null,
+    "clarification": null,
+    "missing": null,
+    "rejection": null,
+    "requires_confirmation": true,
+    "confirmed": false,
+    "validation": {
+      "ok": true,
+      "status": "valid"
+    },
+    "model_version": null,
+    "prompt_version": null,
+    "raw_response": null
+  },
+  "candidate_digest": "8d303d0de19f114f",
+  "operation_id": "OP_79eb33d5af0e",
+  "expected_revision": 0,
+  "pending_clarification": null,
+  "parent_result_id": null
+}

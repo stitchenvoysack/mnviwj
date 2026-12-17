@@ -1,0 +1,32 @@
+{
+  "study_id": null,
+  "revision": 0,
+  "candidate": {
+    "status": "rejected",
+    "mode": "rule",
+    "summary_zh": "运行期禁止执行自由 SQL 或任意 Python 代码；系统通过结构化指标白名单与只读受控工具保障底层安全。",
+    "explanation": {},
+    "plan": null,
+    "parent_plan_id": null,
+    "changes": null,
+    "diff": [],
+    "same_universe": null,
+    "clarification": null,
+    "missing": null,
+    "rejection": {
+      "code": "arbitrary_code_forbidden",
+      "reason": "运行期禁止执行自由 SQL 或任意 Python 代码；系统通过结构化指标白名单与只读受控工具保障底层安全。"
+    },
+    "requires_confirmation": false,
+    "confirmed": false,
+    "validation": {
+      "ok": false,
+      "status": "rejected"
+    }
+  },
+  "candidate_digest": "e86f0a28325dc855",
+  "operation_id": "OP_176c767717f6",
+  "expected_revision": 0,
+  "pending_clarification": null,
+  "parent_result_id": null
+}

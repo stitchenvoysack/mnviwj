@@ -1,0 +1,5202 @@
+{
+ "case": {
+  "id": "W08",
+  "category": "trend",
+  "sample": "c15",
+  "mode": "research",
+  "question": "茅台赚钱能力这几年有没有变弱？",
+  "source": "测试报告 g2-12 新版本多轮评测",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_d1dde9e4a822",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "所问指标的数值"
+   },
+   {
+    "id": "Q2",
+    "text": "与自身往年相比如何"
+   },
+   {
+    "id": "Q3",
+    "text": "在同业中处于什么位置"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2023
+     ]
+    }
+   },
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "roe",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2023
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "roa",
+       "zh_name": "总资产收益率（ROA）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.408727157401024,
+          "fraction": "516809841852000/17573349539609"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 52.488038517900485,
+          "fraction": "387607381389000/7384680249707"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      },
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 36.177815549605114,
+          "fraction": "1494681431015000/41314861284689"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "single_point",
+      "message": "总资产收益率（ROA）只有 1 个可用年份，无法判断趋势",
+      "metric": "roa"
+     },
+     {
+      "code": "single_point",
+      "message": "销售净利率只有 1 个可用年份，无法判断趋势",
+      "metric": "net_margin"
+     },
+     {
+      "code": "single_point",
+      "message": "净资产收益率（ROE）只有 1 个可用年份，无法判断趋势",
+      "metric": "roe"
+     }
+    ],
+    "reason": "对应问题本身",
+    "digest": "169cedabed08bf0bfd9ed656c28302dcbc999e73ff2aa50e4db9134419645a60",
+    "summary": [
+     "R1 贵州茅台 总资产收益率（ROA）：2023 年 29.41%",
+     "R1 贵州茅台 销售净利率：2023 年 52.49%",
+     "R1 贵州茅台 净资产收益率（ROE）：2023 年 36.18%"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "roa",
+       "zh_name": "总资产收益率（ROA）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻年份或必要字段"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 25.654311810743838,
+          "fraction": "163440099894700/6370862765699"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.408727157401024,
+          "fraction": "516809841852000/17573349539609"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 3.7544153466571886,
+          "fraction": "420334574163520305855375700/111957398250508642087071691"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 52.47240672964729,
+          "fraction": "69650662445575/1327376935547"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 52.68019521281277,
+          "fraction": "653760399578800/12409984377199"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.20778848316547793,
+          "fraction": "3422842963742928939159175/16472727032792553959392853"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 52.488038517900485,
+          "fraction": "387607381389000/7384680249707"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.19215669491228135,
+          "fraction": "-17609963285616453074000600/91643766529473880197230693"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺归母净利润或相邻两年归母所有者权益"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 32.410502545164114,
+          "fraction": "50173974296096/1548077640147"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 36.177815549605114,
+          "fraction": "1494681431015000/41314861284689"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 3.767313004440999,
+          "fraction": "240952114352484523921930856/63958612960601999862809283"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 2
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "总资产收益率（ROA）缺失 1/3 年",
+      "metric": "roa"
+     },
+     {
+      "code": "high_missing",
+      "message": "净资产收益率（ROE）缺失 1/3 年",
+      "metric": "roe"
+     }
+    ],
+    "reason": "单年问题：补充往年数据，看自身变化",
+    "digest": "8b64f4508e769f80a84f9a4ff764d763757b6bacf66dfd7b781f0d9cbee2fe16",
+    "summary": [
+     "R2 贵州茅台 总资产收益率（ROA）：2021 年 无法计算，2022 年 25.65%，2023 年 29.41%",
+     "R2 贵州茅台 销售净利率：2021 年 52.47%，2022 年 52.68%，2023 年 52.49%",
+     "R2 贵州茅台 净资产收益率（ROE）：2021 年 无法计算，2022 年 32.41%，2023 年 36.18%"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "roa",
+     "zh_name": "总资产收益率（ROA）",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 29.408727157401024,
+        "fraction": "516809841852000/17573349539609"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 25.8918137563239,
+        "fraction": "26146336830300/1009830252773"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 23.175213419667415,
+        "fraction": "5111023085850/220538339531"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 21.79323838696487,
+        "fraction": "54231371103800/2488449405309"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 20.850230514226244,
+        "fraction": "22873643406800/1097045108983"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 19.8091323361882,
+        "fraction": "630415551643000/31824490893593"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 16.925828387439502,
+        "fraction": "17703822799300/1045964923787"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 16.40080771250559,
+        "fraction": "25375948039600/1547237702217"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 15.963959373113866,
+        "fraction": "319080721460/19987567871"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 15.753326664650245,
+        "fraction": "62720859995600/3981435878959"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 14.547614274067218,
+        "fraction": "8350640463725/574021300428"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 14.495374769738783,
+        "fraction": "7877116368150/543422746447"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 14.319600662796166,
+        "fraction": "34425125338400/2404056240747"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 11.889955883991163,
+        "fraction": "16133982114800/1356942134371"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 9.522871407470772,
+        "fraction": "10956255166400/1150520121253"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 9.4108652513429,
+        "fraction": "7337051619250/779636242077"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 8.73415462502244,
+        "fraction": "173927956960/19913542229"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 7.592242791551438,
+        "fraction": "6451726239000/849778703887"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 7.2312955521976106,
+        "fraction": "13318723419000/1841817046871"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 7.184204043081923,
+        "fraction": "345604951610/48106227153"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 6.05383832561419,
+        "fraction": "568694744300/93939532857"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 5.443453604226216,
+        "fraction": "1398885184450/256984864051"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 4.5472354229429985,
+        "fraction": "2084400838600/458388591029"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 4.521240450758444,
+        "fraction": "857995168800/189769860317"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 4.319727011910675,
+        "fraction": "4084545265000/945556340421"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 4.077809411698591,
+        "fraction": "5699250643600/1397625555341"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 3.968893935001772,
+        "fraction": "52603270900/13253886791"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 3.702726909847221,
+        "fraction": "13984144365/3776715028"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 3.3615883066325254,
+        "fraction": "975822496400/290286140773"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 2.8455742588429223,
+        "fraction": "928479067900/326288820267"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -0.5737050002618671,
+        "fraction": "-98544723250/171768980931"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -1.6769511129543777,
+        "fraction": "-2986874266000/1781133774817"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -3.0807540145858234,
+        "fraction": "-298557081800/96910392841"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -4.719219096211395,
+        "fraction": "-111093218320/23540593487"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -9.351906446671757,
+        "fraction": "-4313309771100/461222510693"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -12.003050378311682,
+        "fraction": "-3102122740800/258444532267"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 3.902352178713134,
+       "fraction": "781346957472665838315/200224613691921580592"
+      },
+      "median": {
+       "value": 7.411769171874524,
+       "fraction": "11600433446581188388911000/1565136902887020308887577"
+      },
+      "q3": {
+       "value": 15.80598484176615,
+       "fraction": "1257827942743399559465735/79579219854727553326289"
+      },
+      "min": {
+       "value": -12.003050378311682,
+       "fraction": "-3102122740800/258444532267"
+      },
+      "max": {
+       "value": 29.408727157401024,
+       "fraction": "516809841852000/17573349539609"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 29.408727157401024,
+       "fraction": "516809841852000/17573349539609"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 98.61111111111111,
+       "fraction": "1775/18"
+      },
+      "diff_vs_median": {
+       "value": 21.9969579855265,
+       "fraction": "605019683490027675990391641126596805000/27504697871774674488131334243889537393"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 98.6）"
+     }
+    ],
+    "reason": "补充同业参照：总资产收益率（ROA）在同业中的位置",
+    "digest": "0ffa2168445219a9dee9073c47bfb631a650c60f63b7c634ce6a8e479add7f27",
+    "summary": [
+     "R3 2023 年总资产收益率（ROA）（酒、饮料和精制茶制造业，有效 36 家）：中位数 7.41%，四分位 3.90%–15.81%",
+     "R3 贵州茅台为 29.41%，从高到低排第 1/36，比中位数高 22.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 52.488038517900485,
+        "fraction": "387607381389000/7384680249707"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 43.95371796336528,
+        "fraction": "22147766705350/503888356471"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 37.852762153826234,
+        "fraction": "315207775821500/8327206731719"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 33.78210148250819,
+        "fraction": "1429602712925/42318347592"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 32.75612785745298,
+        "fraction": "52292673660600/1596424152701"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 31.056128917624502,
+        "fraction": "3920053749725/126224802844"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 30.250210096465313,
+        "fraction": "33402561854900/1104209251717"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 28.870911467347693,
+        "fraction": "17212562669200/596190483583"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 25.615722890673627,
+        "fraction": "12687974019800/495319771921"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 24.97912625793632,
+        "fraction": "4425955699825/177186169529"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 24.715874822537977,
+        "fraction": "8066991057400/326389056237"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 23.815387144541113,
+        "fraction": "3668525809625/154040150066"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 23.335540099727837,
+        "fraction": "23631349104450/1012676329901"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 22.317987992202468,
+        "fraction": "995215802525/44592541356"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 21.5986289929924,
+        "fraction": "6381614429200/295463866307"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 19.359604225956804,
+        "fraction": "5478127583200/282966920153"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 18.30306106729674,
+        "fraction": "13557842775950/740741820513"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 18.194424457548045,
+        "fraction": "260550104825/14320326836"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 15.489389403835052,
+        "fraction": "172802475805/11156183843"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 12.812741473795063,
+        "fraction": "434819892400/33936522741"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 12.66696628980295,
+        "fraction": "133187234190/10514532931"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 12.662324075839127,
+        "fraction": "89607308875/7076687371"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 11.996829676822301,
+        "fraction": "10520654180/876952867"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 11.965257678398077,
+        "fraction": "3217481883000/268902013603"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 11.890449032506183,
+        "fraction": "279682887300/23521642163"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 7.950929275643142,
+        "fraction": "243955624100/30682655529"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 7.717698094203195,
+        "fraction": "107606552650/13942830017"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 7.672377867652509,
+        "fraction": "464239533950/60507907973"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 6.014889045008893,
+        "fraction": "28496253218/4737619099"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 5.060578598157278,
+        "fraction": "408454526500/80713009111"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -1.3412670258335433,
+        "fraction": "-197089446500/146942736013"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -2.8197861582073327,
+        "fraction": "-2986874266000/1059255595431"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -9.686796154351734,
+        "fraction": "-74639270450/7705258711"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -23.02506318096279,
+        "fraction": "-555466091600/24124411179"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -38.443012936104765,
+        "fraction": "-2156654885550/56100048379"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -40.30486626711021,
+        "fraction": "-775530685200/19241614153"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 7.7063680375655235,
+       "fraction": "6501488766037522103125/843651475551818025541"
+      },
+      "median": {
+       "value": 16.841906930691547,
+       "fraction": "5381332801338203545455/319520397748525021496"
+      },
+      "q3": {
+       "value": 25.138275416120646,
+       "fraction": "8824923618961137221515675/351055252314639679980836"
+      },
+      "min": {
+       "value": -40.30486626711021,
+       "fraction": "-775530685200/19241614153"
+      },
+      "max": {
+       "value": 52.488038517900485,
+       "fraction": "387607381389000/7384680249707"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 52.488038517900485,
+       "fraction": "387607381389000/7384680249707"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 98.61111111111111,
+       "fraction": "1775/18"
+      },
+      "diff_vs_median": {
+       "value": 35.64613158720894,
+       "fraction": "84109042616534840137400073213012315/2359555970632057716332018822701672"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 98.6）"
+     }
+    ],
+    "reason": "补充同业参照：销售净利率在同业中的位置",
+    "digest": "ac7beb761427acb8c69c28567a82cd2bb4c1b293d2e69985af953b79f8a0cd03",
+    "summary": [
+     "R4 2023 年销售净利率（酒、饮料和精制茶制造业，有效 36 家）：中位数 16.84%，四分位 7.71%–25.14%",
+     "R4 贵州茅台为 52.49%，从高到低排第 1/36，比中位数高 35.65 个百分点"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "cross_section",
+    "args": {
+     "metric": "roe",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "roe",
+     "zh_name": "净资产收益率（ROE）",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 63.702440608847205,
+        "fraction": "6682986605650/104909427987"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 42.467714650268384,
+        "fraction": "208762288209400/4915788144679"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 36.177815549605114,
+        "fraction": "1494681431015000/41314861284689"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 35.04370522013943,
+        "fraction": "66231973502950/1889982040623"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 32.31450155001762,
+        "fraction": "12687974019800/392640251627"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 29.579966210358332,
+        "fraction": "45647147924600/1543177825153"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 26.085903242810698,
+        "fraction": "35387806979600/1356587374039"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 25.756413919329116,
+        "fraction": "31360429997800/1217577497241"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 24.80484766991159,
+        "fraction": "604211705386000/24358613825269"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 22.919424202104352,
+        "fraction": "11472910132000/500575844787"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 21.826303861029178,
+        "fraction": "113951081300/5220814391"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 20.732886347021502,
+        "fraction": "8094158753600/390401925623"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 20.150029012910046,
+        "fraction": "20031860080540/994135545299"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 18.45497501771835,
+        "fraction": "8606281334600/466339365203"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 16.122043024572722,
+        "fraction": "121938611600/7563471417"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 14.54517791696324,
+        "fraction": "4439574473000/305226549881"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 13.00501947230016,
+        "fraction": "1630488489400/125373783013"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 12.994912018723891,
+        "fraction": "10956255166400/843118841483"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 10.15631236606166,
+        "fraction": "3288623056100/323800897173"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 9.078941471895698,
+        "fraction": "6797071256600/748663407253"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 8.662843210312472,
+        "fraction": "1868630998200/215706431807"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 7.013456565901023,
+        "fraction": "158650211488/22620830399"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 6.737333752601622,
+        "fraction": "161146436700/23918428657"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 6.364518024879553,
+        "fraction": "12470158637000/1959324899113"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 5.357272689509634,
+        "fraction": "52269239550/9756688259"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 4.971289622840763,
+        "fraction": "106487781400/21420554721"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 4.7281770070065265,
+        "fraction": "42980961602/9090387593"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 4.54735300051656,
+        "fraction": "3332524496800/732849307371"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 3.9466372599382895,
+        "fraction": "485336808600/122974769819"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 3.2107181866293946,
+        "fraction": "1791626029800/558014103281"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -0.871598590107523,
+        "fraction": "-441391550600/506416090629"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -4.26531260944211,
+        "fraction": "-1182392247640/277211157987"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -7.612255762866358,
+        "fraction": "-467206898600/61375617577"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -11.782141449740148,
+        "fraction": "-75046845250/6369542037"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -24.47646612442108,
+        "fraction": "-310243056880/12675157243"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -32.15868776009024,
+        "fraction": "-2285933294900/71082915819"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 4.682971005384035,
+       "fraction": "62394821579787513953713/13323768502527963696006"
+      },
+      "median": {
+       "value": 11.575612192392775,
+       "fraction": "3160172656834975660391750/273002637295655769827559"
+      },
+      "q3": {
+       "value": 23.390780069056163,
+       "fraction": "95070528910500239258275500/4064444564474775760840901"
+      },
+      "min": {
+       "value": -32.15868776009024,
+       "fraction": "-2285933294900/71082915819"
+      },
+      "max": {
+       "value": 63.702440608847205,
+       "fraction": "6682986605650/104909427987"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 36.177815549605114,
+       "fraction": "1494681431015000/41314861284689"
+      },
+      "rank": 3,
+      "tie_count": 1,
+      "percentile": {
+       "value": 93.05555555555556,
+       "fraction": "1675/18"
+      },
+      "diff_vs_median": {
+       "value": 24.60220335721234,
+       "fraction": "277489877631135662839536603326325469250/11279066090224281843336539510736944151"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 93.1）"
+     }
+    ],
+    "reason": "R1 只有一个时间点，补充 2023 年同业分布作参照",
+    "digest": "22cd3d266bea848781294ed1e779e813a6b106fd280c5739c70ae111d5165eee",
+    "summary": [
+     "R5 2023 年净资产收益率（ROE）（酒、饮料和精制茶制造业，有效 36 家）：中位数 11.58%，四分位 4.68%–23.39%",
+     "R5 贵州茅台为 36.18%，从高到低排第 3/36，比中位数高 24.60 个百分点"
+    ]
+   }
+  ],
+  "limitations": [
+   "只有一个时间点：总资产收益率（ROA）只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "只有一个时间点：销售净利率只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "只有一个时间点：净资产收益率（ROE）只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "数据缺失较多：总资产收益率（ROA）缺失 1/3 年",
+   "数据缺失较多：净资产收益率（ROE）缺失 1/3 年",
+   "贵州茅台处于同业最高一端（分位 98.6）",
+   "贵州茅台处于同业最高一端（分位 93.1）"
+  ],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "rule",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "简单说：贵州茅台的总资产收益率（ROA）处于同业数值最高的四分之一，属于同业较好水平；贵州茅台的销售净利率处于同业数值最高的四分之一，属于同业较好水平；贵州茅台的净资产收益率（ROE）处于同业数值最高的四分之一，属于同业较好水平。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "贵州茅台 2023 年总资产收益率（ROA）为 29.41%。",
+     "refs": [
+      "R1:metrics[0].points[0].value"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "贵州茅台 2023 年销售净利率为 52.49%。",
+     "refs": [
+      "R1:metrics[1].points[0].value"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "贵州茅台 2023 年净资产收益率（ROE）为 36.18%。",
+     "refs": [
+      "R1:metrics[2].points[0].value"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "贵州茅台总资产收益率（ROA）从 2022 年的 25.65%上升到 2023 年的 29.41%。",
+     "refs": [
+      "R2:metrics[0].points[1].value",
+      "R2:metrics[0].points[2].value"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "贵州茅台销售净利率从 2021 年的 52.47%上升到 2023 年的 52.49%。",
+     "refs": [
+      "R2:metrics[1].points[0].value",
+      "R2:metrics[1].points[2].value"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "贵州茅台净资产收益率（ROE）从 2022 年的 32.41%上升到 2023 年的 36.18%。",
+     "refs": [
+      "R2:metrics[2].points[1].value",
+      "R2:metrics[2].points[2].value"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "贵州茅台 2023 年总资产收益率（ROA）为 29.41%，高于同业中位数 7.41%，在 36 家中排第 1 位（从高到低）。",
+     "refs": [
+      "R3:target.value",
+      "R3:stats.median",
+      "R3:n",
+      "R3:target.rank"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "贵州茅台 2023 年销售净利率为 52.49%，高于同业中位数 16.84%，在 36 家中排第 1 位（从高到低）。",
+     "refs": [
+      "R4:target.value",
+      "R4:stats.median",
+      "R4:n",
+      "R4:target.rank"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "贵州茅台 2023 年净资产收益率（ROE）为 36.18%，高于同业中位数 11.58%，在 36 家中排第 3 位（从高到低）。",
+     "refs": [
+      "R5:target.value",
+      "R5:stats.median",
+      "R5:n",
+      "R5:target.rank"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "贵州茅台的总资产收益率（ROA）处于同业数值最高的四分之一，属于同业较好水平。"
+    },
+    {
+     "id": "I2",
+     "text": "贵州茅台的销售净利率处于同业数值最高的四分之一，属于同业较好水平。"
+    },
+    {
+     "id": "I3",
+     "text": "贵州茅台的净资产收益率（ROE）处于同业数值最高的四分之一，属于同业较好水平。"
+    }
+   ],
+   "plain": {},
+   "answers": [],
+   "dropped": 0
+  },
+  "export": {
+   "sha256": "5c7908d23066a2a56894c25e97de31f2fea9cffecaa4ddbfe9e02425c04d3506",
+   "replay_ok": true
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 200,
+  "seconds": 85.8,
+  "run_id": "RR_9e8aa8604c66",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "所问指标的数值"
+   },
+   {
+    "id": "Q2",
+    "text": "与自身往年相比如何"
+   },
+   {
+    "id": "Q3",
+    "text": "在同业中处于什么位置"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2023
+     ]
+    }
+   },
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2022,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "roe",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2023
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "roa",
+       "zh_name": "总资产收益率（ROA）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.408727157401024,
+          "fraction": "516809841852000/17573349539609"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 52.488038517900485,
+          "fraction": "387607381389000/7384680249707"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      },
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2023,
+         "value": {
+          "value": 36.177815549605114,
+          "fraction": "1494681431015000/41314861284689"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "single_point",
+      "message": "总资产收益率（ROA）只有 1 个可用年份，无法判断趋势",
+      "metric": "roa"
+     },
+     {
+      "code": "single_point",
+      "message": "销售净利率只有 1 个可用年份，无法判断趋势",
+      "metric": "net_margin"
+     },
+     {
+      "code": "single_point",
+      "message": "净资产收益率（ROE）只有 1 个可用年份，无法判断趋势",
+      "metric": "roe"
+     }
+    ],
+    "reason": "对应问题本身",
+    "digest": "169cedabed08bf0bfd9ed656c28302dcbc999e73ff2aa50e4db9134419645a60",
+    "summary": [
+     "R1 贵州茅台 总资产收益率（ROA）：2023 年 29.41%",
+     "R1 贵州茅台 销售净利率：2023 年 52.49%",
+     "R1 贵州茅台 净资产收益率（ROE）：2023 年 36.18%"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roa",
+      "net_margin",
+      "roe"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "roa",
+       "zh_name": "总资产收益率（ROA）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻年份或必要字段"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 25.654311810743838,
+          "fraction": "163440099894700/6370862765699"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.408727157401024,
+          "fraction": "516809841852000/17573349539609"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 3.7544153466571886,
+          "fraction": "420334574163520305855375700/111957398250508642087071691"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 52.47240672964729,
+          "fraction": "69650662445575/1327376935547"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 52.68019521281277,
+          "fraction": "653760399578800/12409984377199"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.20778848316547793,
+          "fraction": "3422842963742928939159175/16472727032792553959392853"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 52.488038517900485,
+          "fraction": "387607381389000/7384680249707"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.19215669491228135,
+          "fraction": "-17609963285616453074000600/91643766529473880197230693"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺归母净利润或相邻两年归母所有者权益"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 32.410502545164114,
+          "fraction": "50173974296096/1548077640147"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 36.177815549605114,
+          "fraction": "1494681431015000/41314861284689"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 3.767313004440999,
+          "fraction": "240952114352484523921930856/63958612960601999862809283"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 2
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "总资产收益率（ROA）缺失 1/3 年",
+      "metric": "roa"
+     },
+     {
+      "code": "high_missing",
+      "message": "净资产收益率（ROE）缺失 1/3 年",
+      "metric": "roe"
+     }
+    ],
+    "reason": "单年问题：补充往年数据，看自身变化",
+    "digest": "8b64f4508e769f80a84f9a4ff764d763757b6bacf66dfd7b781f0d9cbee2fe16",
+    "summary": [
+     "R2 贵州茅台 总资产收益率（ROA）：2021 年 无法计算，2022 年 25.65%，2023 年 29.41%",
+     "R2 贵州茅台 销售净利率：2021 年 52.47%，2022 年 52.68%，2023 年 52.49%",
+     "R2 贵州茅台 净资产收益率（ROE）：2021 年 无法计算，2022 年 32.41%，2023 年 36.18%"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "roa",
+     "zh_name": "总资产收益率（ROA）",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 29.408727157401024,
+        "fraction": "516809841852000/17573349539609"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 25.8918137563239,
+        "fraction": "26146336830300/1009830252773"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 23.175213419667415,
+        "fraction": "5111023085850/220538339531"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 21.79323838696487,
+        "fraction": "54231371103800/2488449405309"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 20.850230514226244,
+        "fraction": "22873643406800/1097045108983"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 19.8091323361882,
+        "fraction": "630415551643000/31824490893593"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 16.925828387439502,
+        "fraction": "17703822799300/1045964923787"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 16.40080771250559,
+        "fraction": "25375948039600/1547237702217"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 15.963959373113866,
+        "fraction": "319080721460/19987567871"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 15.753326664650245,
+        "fraction": "62720859995600/3981435878959"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 14.547614274067218,
+        "fraction": "8350640463725/574021300428"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 14.495374769738783,
+        "fraction": "7877116368150/543422746447"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 14.319600662796166,
+        "fraction": "34425125338400/2404056240747"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 11.889955883991163,
+        "fraction": "16133982114800/1356942134371"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 9.522871407470772,
+        "fraction": "10956255166400/1150520121253"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 9.4108652513429,
+        "fraction": "7337051619250/779636242077"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 8.73415462502244,
+        "fraction": "173927956960/19913542229"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 7.592242791551438,
+        "fraction": "6451726239000/849778703887"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 7.2312955521976106,
+        "fraction": "13318723419000/1841817046871"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 7.184204043081923,
+        "fraction": "345604951610/48106227153"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 6.05383832561419,
+        "fraction": "568694744300/93939532857"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 5.443453604226216,
+        "fraction": "1398885184450/256984864051"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 4.5472354229429985,
+        "fraction": "2084400838600/458388591029"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 4.521240450758444,
+        "fraction": "857995168800/189769860317"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 4.319727011910675,
+        "fraction": "4084545265000/945556340421"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 4.077809411698591,
+        "fraction": "5699250643600/1397625555341"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 3.968893935001772,
+        "fraction": "52603270900/13253886791"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 3.702726909847221,
+        "fraction": "13984144365/3776715028"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 3.3615883066325254,
+        "fraction": "975822496400/290286140773"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 2.8455742588429223,
+        "fraction": "928479067900/326288820267"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -0.5737050002618671,
+        "fraction": "-98544723250/171768980931"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -1.6769511129543777,
+        "fraction": "-2986874266000/1781133774817"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -3.0807540145858234,
+        "fraction": "-298557081800/96910392841"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -4.719219096211395,
+        "fraction": "-111093218320/23540593487"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -9.351906446671757,
+        "fraction": "-4313309771100/461222510693"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -12.003050378311682,
+        "fraction": "-3102122740800/258444532267"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 3.902352178713134,
+       "fraction": "781346957472665838315/200224613691921580592"
+      },
+      "median": {
+       "value": 7.411769171874524,
+       "fraction": "11600433446581188388911000/1565136902887020308887577"
+      },
+      "q3": {
+       "value": 15.80598484176615,
+       "fraction": "1257827942743399559465735/79579219854727553326289"
+      },
+      "min": {
+       "value": -12.003050378311682,
+       "fraction": "-3102122740800/258444532267"
+      },
+      "max": {
+       "value": 29.408727157401024,
+       "fraction": "516809841852000/17573349539609"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 29.408727157401024,
+       "fraction": "516809841852000/17573349539609"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 98.61111111111111,
+       "fraction": "1775/18"
+      },
+      "diff_vs_median": {
+       "value": 21.9969579855265,
+       "fraction": "605019683490027675990391641126596805000/27504697871774674488131334243889537393"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 98.6）"
+     }
+    ],
+    "reason": "补充同业参照：总资产收益率（ROA）在同业中的位置",
+    "digest": "0ffa2168445219a9dee9073c47bfb631a650c60f63b7c634ce6a8e479add7f27",
+    "summary": [
+     "R3 2023 年总资产收益率（ROA）（酒、饮料和精制茶制造业，有效 36 家）：中位数 7.41%，四分位 3.90%–15.81%",
+     "R3 贵州茅台为 29.41%，从高到低排第 1/36，比中位数高 22.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 52.488038517900485,
+        "fraction": "387607381389000/7384680249707"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 43.95371796336528,
+        "fraction": "22147766705350/503888356471"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 37.852762153826234,
+        "fraction": "315207775821500/8327206731719"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 33.78210148250819,
+        "fraction": "1429602712925/42318347592"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 32.75612785745298,
+        "fraction": "52292673660600/1596424152701"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 31.056128917624502,
+        "fraction": "3920053749725/126224802844"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 30.250210096465313,
+        "fraction": "33402561854900/1104209251717"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 28.870911467347693,
+        "fraction": "17212562669200/596190483583"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 25.615722890673627,
+        "fraction": "12687974019800/495319771921"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 24.97912625793632,
+        "fraction": "4425955699825/177186169529"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 24.715874822537977,
+        "fraction": "8066991057400/326389056237"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 23.815387144541113,
+        "fraction": "3668525809625/154040150066"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 23.335540099727837,
+        "fraction": "23631349104450/1012676329901"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 22.317987992202468,
+        "fraction": "995215802525/44592541356"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 21.5986289929924,
+        "fraction": "6381614429200/295463866307"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 19.359604225956804,
+        "fraction": "5478127583200/282966920153"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 18.30306106729674,
+        "fraction": "13557842775950/740741820513"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 18.194424457548045,
+        "fraction": "260550104825/14320326836"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 15.489389403835052,
+        "fraction": "172802475805/11156183843"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 12.812741473795063,
+        "fraction": "434819892400/33936522741"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 12.66696628980295,
+        "fraction": "133187234190/10514532931"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 12.662324075839127,
+        "fraction": "89607308875/7076687371"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 11.996829676822301,
+        "fraction": "10520654180/876952867"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 11.965257678398077,
+        "fraction": "3217481883000/268902013603"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 11.890449032506183,
+        "fraction": "279682887300/23521642163"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 7.950929275643142,
+        "fraction": "243955624100/30682655529"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 7.717698094203195,
+        "fraction": "107606552650/13942830017"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 7.672377867652509,
+        "fraction": "464239533950/60507907973"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 6.014889045008893,
+        "fraction": "28496253218/4737619099"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 5.060578598157278,
+        "fraction": "408454526500/80713009111"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -1.3412670258335433,
+        "fraction": "-197089446500/146942736013"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -2.8197861582073327,
+        "fraction": "-2986874266000/1059255595431"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -9.686796154351734,
+        "fraction": "-74639270450/7705258711"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -23.02506318096279,
+        "fraction": "-555466091600/24124411179"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -38.443012936104765,
+        "fraction": "-2156654885550/56100048379"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -40.30486626711021,
+        "fraction": "-775530685200/19241614153"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 7.7063680375655235,
+       "fraction": "6501488766037522103125/843651475551818025541"
+      },
+      "median": {
+       "value": 16.841906930691547,
+       "fraction": "5381332801338203545455/319520397748525021496"
+      },
+      "q3": {
+       "value": 25.138275416120646,
+       "fraction": "8824923618961137221515675/351055252314639679980836"
+      },
+      "min": {
+       "value": -40.30486626711021,
+       "fraction": "-775530685200/19241614153"
+      },
+      "max": {
+       "value": 52.488038517900485,
+       "fraction": "387607381389000/7384680249707"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 52.488038517900485,
+       "fraction": "387607381389000/7384680249707"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 98.61111111111111,
+       "fraction": "1775/18"
+      },
+      "diff_vs_median": {
+       "value": 35.64613158720894,
+       "fraction": "84109042616534840137400073213012315/2359555970632057716332018822701672"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 98.6）"
+     }
+    ],
+    "reason": "补充同业参照：销售净利率在同业中的位置",
+    "digest": "ac7beb761427acb8c69c28567a82cd2bb4c1b293d2e69985af953b79f8a0cd03",
+    "summary": [
+     "R4 2023 年销售净利率（酒、饮料和精制茶制造业，有效 36 家）：中位数 16.84%，四分位 7.71%–25.14%",
+     "R4 贵州茅台为 52.49%，从高到低排第 1/36，比中位数高 35.65 个百分点"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "cross_section",
+    "args": {
+     "metric": "roa",
+     "year": 2022,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "roa",
+     "zh_name": "总资产收益率（ROA）",
+     "unit": "%",
+     "year": 2022,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 25.654311810743838,
+        "fraction": "163440099894700/6370862765699"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 24.478883348048612,
+        "fraction": "16313987593060/666451461903"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 22.01033885047896,
+        "fraction": "10410589104430/472986316801"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 21.530470466494112,
+        "fraction": "25869281835700/1201519580167"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 19.394320926563985,
+        "fraction": "559395711505400/28843273947231"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 19.00937293602352,
+        "fraction": "8502505399600/447279635589"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 18.794222916418168,
+        "fraction": "24316806669400/1293844750993"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 18.17804423965328,
+        "fraction": "17083369620900/939780396377"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 17.706854924642563,
+        "fraction": "4195449854800/236939302471"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 16.434065012087775,
+        "fraction": "6016612052000/366106136709"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 15.346340689029578,
+        "fraction": "50055785827600/3261740817691"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 13.831226623198097,
+        "fraction": "187788678437200/13577152884057"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 13.755324499159869,
+        "fraction": "31003184770400/2253904280651"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 11.780320024163569,
+        "fraction": "13007336657960/1104158174929"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 9.526880453305491,
+        "fraction": "14742209407700/1547433021749"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 8.609996104384486,
+        "fraction": "10416822970400/1209852228051"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 8.565132731431499,
+        "fraction": "7075967144600/826136309439"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 7.854932835156165,
+        "fraction": "760944295600/96874704287"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 7.096467306877843,
+        "fraction": "1396012453100/196719352423"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 4.409939090608739,
+        "fraction": "60560370016/13732699879"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 4.254376045493324,
+        "fraction": "2138952743600/502765322277"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 3.520885611012307,
+        "fraction": "3389850330000/962783431361"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 3.2379263447284408,
+        "fraction": "21567435700/6660879033"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 3.223159270449359,
+        "fraction": "403735079880/125260666943"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 3.12887450007546,
+        "fraction": "1410690226300/450861875817"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 2.9507830062952163,
+        "fraction": "800814485600/271390503433"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 2.737482795650892,
+        "fraction": "5491084433100/2005888198393"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 2.2913640278849123,
+        "fraction": "367776175450/160505345713"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 1.8122486219031715,
+        "fraction": "183915774060/101484846967"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": 1.6222817242161163,
+        "fraction": "1614329529800/995098142143"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": 1.5548227243061794,
+        "fraction": "149149189200/95926813307"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": 0.8302039732857932,
+        "fraction": "59461707000/71623009421"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 0.09570884324400437,
+        "fraction": "43372384000/453170078437"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -3.365472868930353,
+        "fraction": "-213468541250/63428988901"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -3.476323313368693,
+        "fraction": "-13782928989400/3964800666381"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -5.126182106744677,
+        "fraction": "-3721750575000/726027772229"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 2.6259531037093966,
+       "fraction": "1690881552903616368476375/643911557489390392078418"
+      },
+      "median": {
+       "value": 7.475700071017004,
+       "fraction": "142465381317719922339250/19057129093508261937401"
+      },
+      "q3": {
+       "value": 16.75226249022647,
+       "fraction": "484391293884636578444100/28914977554061009169313"
+      },
+      "min": {
+       "value": -5.126182106744677,
+       "fraction": "-3721750575000/726027772229"
+      },
+      "max": {
+       "value": 25.654311810743838,
+       "fraction": "163440099894700/6370862765699"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 25.654311810743838,
+       "fraction": "163440099894700/6370862765699"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 98.61111111111111,
+       "fraction": "1775/18"
+      },
+      "diff_vs_median": {
+       "value": 18.178611739726833,
+       "fraction": "2207071689511012198857687449350288950/121410354162950922433217066868008299"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 98.6）"
+     }
+    ],
+    "reason": "R3 只给了 2023 年的排名 1/36，补 2022 年截面，与 2023 年对照，看同业地位有无变化（对应 Q3 与 Q2 的结合）",
+    "digest": "8149781f4ee3c295a235dbdad797ed99b54f8013ca1caf8b1734444885f8bd45",
+    "summary": [
+     "R5 2022 年总资产收益率（ROA）（酒、饮料和精制茶制造业，有效 36 家）：中位数 7.48%，四分位 2.63%–16.75%",
+     "R5 贵州茅台为 25.65%，从高到低排第 1/36，比中位数高 18.18 个百分点"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "cross_section",
+    "args": {
+     "metric": "roe",
+     "year": 2023,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "roe",
+     "zh_name": "净资产收益率（ROE）",
+     "unit": "%",
+     "year": 2023,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 36,
+     "excluded": {},
+     "members": [
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 63.702440608847205,
+        "fraction": "6682986605650/104909427987"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 42.467714650268384,
+        "fraction": "208762288209400/4915788144679"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.83333333333333,
+        "fraction": "575/6"
+       }
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 36.177815549605114,
+        "fraction": "1494681431015000/41314861284689"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.05555555555556,
+        "fraction": "1675/18"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 35.04370522013943,
+        "fraction": "66231973502950/1889982040623"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 90.27777777777777,
+        "fraction": "1625/18"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 32.31450155001762,
+        "fraction": "12687974019800/392640251627"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 87.5,
+        "fraction": "175/2"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 29.579966210358332,
+        "fraction": "45647147924600/1543177825153"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 84.72222222222223,
+        "fraction": "1525/18"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": 26.085903242810698,
+        "fraction": "35387806979600/1356587374039"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.94444444444444,
+        "fraction": "1475/18"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 25.756413919329116,
+        "fraction": "31360429997800/1217577497241"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 79.16666666666667,
+        "fraction": "475/6"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 24.80484766991159,
+        "fraction": "604211705386000/24358613825269"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 76.38888888888889,
+        "fraction": "1375/18"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 22.919424202104352,
+        "fraction": "11472910132000/500575844787"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 73.61111111111111,
+        "fraction": "1325/18"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 21.826303861029178,
+        "fraction": "113951081300/5220814391"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 70.83333333333333,
+        "fraction": "425/6"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 20.732886347021502,
+        "fraction": "8094158753600/390401925623"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.05555555555556,
+        "fraction": "1225/18"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 20.150029012910046,
+        "fraction": "20031860080540/994135545299"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 65.27777777777777,
+        "fraction": "1175/18"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 18.45497501771835,
+        "fraction": "8606281334600/466339365203"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 62.5,
+        "fraction": "125/2"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 16.122043024572722,
+        "fraction": "121938611600/7563471417"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 59.72222222222222,
+        "fraction": "1075/18"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 14.54517791696324,
+        "fraction": "4439574473000/305226549881"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.94444444444444,
+        "fraction": "1025/18"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 13.00501947230016,
+        "fraction": "1630488489400/125373783013"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.166666666666664,
+        "fraction": "325/6"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": 12.994912018723891,
+        "fraction": "10956255166400/843118841483"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.388888888888886,
+        "fraction": "925/18"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 10.15631236606166,
+        "fraction": "3288623056100/323800897173"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.611111111111114,
+        "fraction": "875/18"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 9.078941471895698,
+        "fraction": "6797071256600/748663407253"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.833333333333336,
+        "fraction": "275/6"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 8.662843210312472,
+        "fraction": "1868630998200/215706431807"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.05555555555556,
+        "fraction": "775/18"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 7.013456565901023,
+        "fraction": "158650211488/22620830399"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 40.27777777777778,
+        "fraction": "725/18"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 6.737333752601622,
+        "fraction": "161146436700/23918428657"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 37.5,
+        "fraction": "75/2"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 6.364518024879553,
+        "fraction": "12470158637000/1959324899113"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 34.72222222222222,
+        "fraction": "625/18"
+       }
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 5.357272689509634,
+        "fraction": "52269239550/9756688259"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.944444444444443,
+        "fraction": "575/18"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 4.971289622840763,
+        "fraction": "106487781400/21420554721"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 29.166666666666668,
+        "fraction": "175/6"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 4.7281770070065265,
+        "fraction": "42980961602/9090387593"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 26.38888888888889,
+        "fraction": "475/18"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 4.54735300051656,
+        "fraction": "3332524496800/732849307371"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 23.61111111111111,
+        "fraction": "425/18"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 3.9466372599382895,
+        "fraction": "485336808600/122974769819"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 20.833333333333332,
+        "fraction": "125/6"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 3.2107181866293946,
+        "fraction": "1791626029800/558014103281"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.055555555555557,
+        "fraction": "325/18"
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "value": {
+        "value": -0.871598590107523,
+        "fraction": "-441391550600/506416090629"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 15.277777777777779,
+        "fraction": "275/18"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": -4.26531260944211,
+        "fraction": "-1182392247640/277211157987"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 12.5,
+        "fraction": "25/2"
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "value": {
+        "value": -7.612255762866358,
+        "fraction": "-467206898600/61375617577"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 9.722222222222221,
+        "fraction": "175/18"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": -11.782141449740148,
+        "fraction": "-75046845250/6369542037"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.944444444444445,
+        "fraction": "125/18"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": -24.47646612442108,
+        "fraction": "-310243056880/12675157243"
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.166666666666667,
+        "fraction": "25/6"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": -32.15868776009024,
+        "fraction": "-2285933294900/71082915819"
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.3888888888888888,
+        "fraction": "25/18"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 4.682971005384035,
+       "fraction": "62394821579787513953713/13323768502527963696006"
+      },
+      "median": {
+       "value": 11.575612192392775,
+       "fraction": "3160172656834975660391750/273002637295655769827559"
+      },
+      "q3": {
+       "value": 23.390780069056163,
+       "fraction": "95070528910500239258275500/4064444564474775760840901"
+      },
+      "min": {
+       "value": -32.15868776009024,
+       "fraction": "-2285933294900/71082915819"
+      },
+      "max": {
+       "value": 63.702440608847205,
+       "fraction": "6682986605650/104909427987"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 36.177815549605114,
+       "fraction": "1494681431015000/41314861284689"
+      },
+      "rank": 3,
+      "tie_count": 1,
+      "percentile": {
+       "value": 93.05555555555556,
+       "fraction": "1675/18"
+      },
+      "diff_vs_median": {
+       "value": 24.60220335721234,
+       "fraction": "277489877631135662839536603326325469250/11279066090224281843336539510736944151"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "贵州茅台处于同业最高一端（分位 93.1）"
+     }
+    ],
+    "reason": "R1 中已取得 ROE 36.18%，但 R3、R4 只覆盖了 ROA 与销售净利率的同业位置，补 ROE 截面以完整回答 Q3",
+    "digest": "22cd3d266bea848781294ed1e779e813a6b106fd280c5739c70ae111d5165eee",
+    "summary": [
+     "R6 2023 年净资产收益率（ROE）（酒、饮料和精制茶制造业，有效 36 家）：中位数 11.58%，四分位 4.68%–23.39%",
+     "R6 贵州茅台为 36.18%，从高到低排第 3/36，比中位数高 24.60 个百分点"
+    ]
+   },
+   {
+    "result_id": "R7",
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022,
+     "available": true,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "roe_base_fraction": "50173974296096/1548077640147",
+     "roe_curr_fraction": "1494681431015000/41314861284689",
+     "delta_roe_fraction": "240952114352484523921930856/63958612960601999862809283",
+     "base_factors_fraction": {
+      "net_profit_margin_parent": "627174678701200/12409984377199",
+      "asset_turnover": "12409984377199/25483451062796",
+      "equity_multiplier": "50966902125592/38701941003675"
+     },
+     "curr_factors_fraction": {
+      "net_profit_margin_parent": "373670357753750/7384680249707",
+      "asset_turnover": "29538720998828/52720048618827",
+      "equity_multiplier": "52720048618827/41314861284689"
+     },
+     "contributions_fraction": {
+      "net_profit_margin_parent": "153569040675029437765276/3810686124735523749395643",
+      "asset_turnover": "2944330242120651513339134355509322554500/602698673301438785654964675654364712283",
+      "equity_multiplier": "-3905439962233142720211865163269673117800/3371901184875676124233752583708264171041"
+     },
+     "reverse_contributions_fraction": {
+      "equity_multiplier": "-409684800164587188877862808886558440956/407471545856452763369967567265151183817",
+      "asset_turnover": "15443168484556778888810395951708700879500/3266448262731536398306013663576241786589",
+      "net_profit_margin_parent": "343811285093349487534200/7652489299837825323871733"
+     },
+     "dominant_factors": [
+      "asset_turnover"
+     ],
+     "order_sensitive": false,
+     "identity_exact": true,
+     "roe_base": {
+      "value": 32.410502545164114,
+      "fraction": "50173974296096/1548077640147"
+     },
+     "roe_curr": {
+      "value": 36.177815549605114,
+      "fraction": "1494681431015000/41314861284689"
+     },
+     "delta_roe": {
+      "value": 3.767313004440999,
+      "fraction": "240952114352484523921930856/63958612960601999862809283"
+     }
+    },
+    "signals": [],
+    "reason": "R2 显示 ROA 从 25.65% 升到 29.41%、ROE 从 32.41% 升到 36.18%，而销售净利率基本持平（52.68%→52.49%），需拆解以判断变化来自净利率、周转率还是杠杆，检验“赚钱能力变弱”这一说法",
+    "digest": "3930f902e67b700dd01bf5972cd2da9c4b37a3280eb56a9057fd4e4f7e89945c",
+    "summary": [
+     "R7 贵州茅台 ROE 2022→2023：32.41% → 36.18%；贡献：归母净利率 +0.04 个百分点，总资产周转率 +4.89 个百分点，权益乘数 -1.16 个百分点"
+    ]
+   }
+  ],
+  "limitations": [
+   "只有一个时间点：总资产收益率（ROA）只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "只有一个时间点：销售净利率只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "只有一个时间点：净资产收益率（ROE）只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "数据缺失较多：总资产收益率（ROA）缺失 1/3 年",
+   "数据缺失较多：净资产收益率（ROE）缺失 1/3 年",
+   "贵州茅台处于同业最高一端（分位 98.6）",
+   "贵州茅台处于同业最高一端（分位 93.1）"
+  ],
+  "usage": {
+   "model_calls": 4,
+   "successes": 3,
+   "failures": 1,
+   "latency_ms": 85543.4,
+   "prompt_tokens": 11718,
+   "completion_tokens": 9035,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "model",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "贵州茅台 2023 年的资产收益率、销售净利率与净资产收益率都与往年持平或更高，并且三项指标都排在同业最前列，这几年的赚钱能力没有变弱。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "贵州茅台 2023 年总资产收益率（ROA）为 29.41%。",
+     "refs": [
+      "R1:metrics[0].points[0].value"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "贵州茅台 2023 年销售净利率为 52.49%。",
+     "refs": [
+      "R1:metrics[1].points[0].value"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "贵州茅台 2023 年净资产收益率（ROE）为 36.18%。",
+     "refs": [
+      "R1:metrics[2].points[0].value"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "贵州茅台总资产收益率（ROA）2023 年为 29.41%，高于 2022 年的 25.65%（变化 3.75 个百分点）。",
+     "refs": [
+      "R2:metrics[0].points[1].value",
+      "R2:metrics[0].points[2].value",
+      "R2:metrics[0].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "贵州茅台销售净利率 2021 年为 52.47%、2022 年为 52.68%、2023 年为 52.49%，2023 年较 2022 年变化 -0.19 个百分点。",
+     "refs": [
+      "R2:metrics[1].points[0].value",
+      "R2:metrics[1].points[1].value",
+      "R2:metrics[1].points[2].value",
+      "R2:metrics[1].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "贵州茅台净资产收益率（ROE）2023 年为 36.18%，高于 2022 年的 32.41%（变化 3.77 个百分点）。",
+     "refs": [
+      "R2:metrics[2].points[1].value",
+      "R2:metrics[2].points[2].value",
+      "R2:metrics[2].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "2023 年总资产收益率（ROA）同业（酒、饮料和精制茶制造业，有效样本 36 家）中位数 7.41%；贵州茅台为 29.41%，排名第 1，比中位数高 22.00 个百分点。",
+     "refs": [
+      "R3:stats.median",
+      "R3:n",
+      "R3:target.value",
+      "R3:target.rank",
+      "R3:target.diff_vs_median"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "2023 年销售净利率同业（酒、饮料和精制茶制造业，有效样本 36 家）中位数 16.84%；贵州茅台为 52.49%，排名第 1，比中位数高 35.65 个百分点。",
+     "refs": [
+      "R4:stats.median",
+      "R4:n",
+      "R4:target.value",
+      "R4:target.rank",
+      "R4:target.diff_vs_median"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "2023 年净资产收益率（ROE）同业（酒、饮料和精制茶制造业，有效样本 36 家）中位数 11.58%；贵州茅台为 36.18%，排名第 3，比中位数高 24.60 个百分点。",
+     "refs": [
+      "R6:stats.median",
+      "R6:n",
+      "R6:target.value",
+      "R6:target.rank",
+      "R6:target.diff_vs_median"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "2022 年总资产收益率（ROA）同业（酒、饮料和精制茶制造业，有效样本 36 家）中位数 7.48%；贵州茅台为 25.65%，排名第 1，比中位数高 18.18 个百分点。",
+     "refs": [
+      "R5:stats.median",
+      "R5:n",
+      "R5:target.value",
+      "R5:target.rank",
+      "R5:target.diff_vs_median"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I0",
+     "text": "销售净利率、总资产收益率与净资产收益率分别是收入端、资产端和股东本钱端对同一赚钱能力的刻画，三者需放在一起看。"
+    },
+    {
+     "id": "I1",
+     "text": "从自身历史看，2023 年总资产收益率与净资产收益率较 2022 年抬升，销售净利率 2021 至 2023 年三年间保持平稳，所问的赚钱能力指标在该区间内未见走弱迹象。"
+    },
+    {
+     "id": "I3",
+     "text": "在同业 36 家有效样本中，贵州茅台的总资产收益率与销售净利率位列第 1、净资产收益率位列第 3，均处于同业最顶端一档，且 2022 年总资产收益率同样位列第 1。"
+    }
+   ],
+   "plain": {
+    "Q2": "跟往年比：资产收益率 2022 年 25.65%、2023 年 29.41%；股东本钱回报率 2022 年 32.41%、2023 年 36.18%；销售净利率三年基本持平。换句话说，2023 年赚钱效率比上一年略好，没有走弱的迹象。",
+    "Q3": "把茅台放到 36 家酒饮料同业里比：资产收益率 29.41% 排第 1，销售净利率 52.49% 排第 1，股东本钱回报率 36.18% 排第 3；三项同业中位数分别是 7.41%、16.84% 和 11.58%。换句话说，它在同业里排在最顶端的一档。"
+   },
+   "answers": [
+    {
+     "sub_question": "Q1",
+     "facts": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "interpretations": [
+      "I0"
+     ]
+    },
+    {
+     "sub_question": "Q2",
+     "facts": [
+      "F4",
+      "F5",
+      "F6"
+     ],
+     "interpretations": [
+      "I1"
+     ],
+     "plain": {
+      "text": "跟往年比：资产收益率 2022 年 25.65%、2023 年 29.41%；股东本钱回报率 2022 年 32.41%、2023 年 36.18%；销售净利率三年基本持平。换句话说，2023 年赚钱效率比上一年略好，没有走弱的迹象。",
+      "based_on": [
+       "F4",
+       "F5",
+       "F6",
+       "I1"
+      ]
+     }
+    },
+    {
+     "sub_question": "Q3",
+     "facts": [
+      "F8",
+      "F9",
+      "F10",
+      "F11"
+     ],
+     "interpretations": [
+      "I3"
+     ],
+     "plain": {
+      "text": "把茅台放到 36 家酒饮料同业里比：资产收益率 29.41% 排第 1，销售净利率 52.49% 排第 1，股东本钱回报率 36.18% 排第 3；三项同业中位数分别是 7.41%、16.84% 和 11.58%。换句话说，它在同业里排在最顶端的一档。",
+      "based_on": [
+       "F8",
+       "F9",
+       "F10",
+       "I3"
+      ]
+     }
+    }
+   ],
+   "dropped": 3
+  },
+  "export": {
+   "sha256": "0d1c6db88ede82436fc7bf5358b17c3d1c37935c1a08bd592cad717aeae86cc7",
+   "replay_ok": true
+  }
+ }
+}

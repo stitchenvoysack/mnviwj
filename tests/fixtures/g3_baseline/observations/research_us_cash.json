@@ -1,0 +1,2974 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "特斯拉（Tesla）净现比在 2021–2023 年下降，2023 年为低点 0.8853，此后连续 2 年回升，2025 年为 3.825，比 2023 年增加 2.94（+332.12%）。",
+   "特斯拉（Tesla）应收账款周转天数在 2021–2022 年下降，2022 年为低点 10.9 天，此后连续 3 年回升，2025 年为 17.3 天，比 2022 年增加 6.4 天（+58.82%）。",
+   "特斯拉（Tesla）存货周转天数在 2021–2023 年上升，2023 年为高点 61.1 天，此后连续 2 年下降，2025 年为 57.3 天，比 2023 年减少 3.7 天（-6.13%）。",
+   "特斯拉（Tesla）净利润同比增速在 2021–2024 年下降，2024 年为低点 -52.23%，此后回升，2025 年为 -46.11%，比 2024 年增加 6.12 个百分点。",
+   "特斯拉（Tesla） 2021–2025 年累计净利润 442.13 亿美元，累计经营现金流 691.47 亿美元，累计净现比 1.564。",
+   "特斯拉（Tesla） 2023 年净利润 149.74 亿美元，经营现金流 132.56 亿美元，经营现金流低于净利润 17.18 亿美元。",
+   "特斯拉（Tesla）净现比从 2021 年的 2.037上升到 2025 年的 3.825。",
+   "特斯拉（Tesla）应收账款周转天数从 2021 年的 12.9 天上升到 2025 年的 17.3 天。",
+   "特斯拉（Tesla）存货周转天数从 2021 年的 44.7 天上升到 2025 年的 57.3 天。",
+   "特斯拉（Tesla）营业收入同比增速从 2021 年的 70.67%下降到 2025 年的 -2.93%。",
+   "特斯拉（Tesla）净利润同比增速从 2021 年的 554.76%下降到 2025 年的 -46.11%。",
+   "特斯拉（Tesla） 2025 年净现比为 3.825，高于同业中位数 1.859，在 5 家中排第 2 位（从高到低）。",
+   "特斯拉（Tesla）应收账款周转天数从 2021 年的 12.9 天上升到 2025 年的 17.3 天。",
+   "特斯拉（Tesla）净现比从 2021 年的 2.037上升到 2025 年的 3.825。",
+   "特斯拉（Tesla）存货周转天数从 2021 年的 44.7 天上升到 2025 年的 57.3 天。"
+  ],
+  "guards": [],
+  "limitations": [
+   {
+    "addressed": null,
+    "code": "low_base"
+   },
+   {
+    "addressed": null,
+    "code": "high_missing"
+   },
+   {
+    "addressed": null,
+    "code": "hypothesis_open"
+   }
+  ],
+  "pending": [],
+  "program_run": {
+   "dataset": "feb4255079e78a79801cf354abaa7ee499742de7f44c3820121983f91da4d04c",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "2b9e3acfc574ef91e527a798709b99135f6e4efff230bc036162550604b03a9b"
+  },
+  "q": "特斯拉利润增长，钱收回来了吗",
+  "results": [
+   {
+    "currency": null,
+    "op": "cash_quality",
+    "output": {
+     "company": "TSLA",
+     "cumulative": {
+      "ocf_minus_profit": {
+       "fraction": "24934000000/1",
+       "value": 24934000000.0
+      },
+      "ocf_to_profit": {
+       "fraction": "5319/3401",
+       "value": 1.563951779
+      },
+      "operating_cash_flow": {
+       "fraction": "69147000000/1",
+       "value": 69147000000.0
+      },
+      "profit": {
+       "fraction": "44213000000/1",
+       "value": 44213000000.0
+      },
+      "years": [
+       2021,
+       2022,
+       2023,
+       2024,
+       2025
+      ]
+     },
+     "divergence_years": [
+      2023
+     ],
+     "end_year": 2025,
+     "low_base_years": [
+      2021,
+      2022
+     ],
+     "name": "特斯拉（Tesla）",
+     "pending_materials": [
+      "现金流量表补充资料（净利润调节为经营活动现金流量）",
+      "应收账款账龄、主要客户与坏账准备",
+      "存货构成与跌价准备",
+      "非经常性损益与公允价值变动、投资收益明细"
+     ],
+     "rows": [
+      {
+       "ar": {
+        "fraction": "1913000000/1",
+        "value": 1913000000.0
+       },
+       "ar_change": {
+        "fraction": "27000000/1",
+        "value": 27000000.0
+       },
+       "ar_growth_pct": {
+        "fraction": "1350/943",
+        "value": 1.431601273
+       },
+       "flags": [
+        "ocf_covers_profit",
+        "low_base"
+       ],
+       "inventory": {
+        "fraction": "5757000000/1",
+        "value": 5757000000.0
+       },
+       "inventory_change": {
+        "fraction": "1656000000/1",
+        "value": 1656000000.0
+       },
+       "inventory_growth_pct": {
+        "fraction": "55200/1367",
+        "value": 40.380395026
+       },
+       "ocf_minus_profit": {
+        "fraction": "5853000000/1",
+        "value": 5853000000.0
+       },
+       "ocf_to_profit": {
+        "fraction": "11497/5644",
+        "value": 2.037030475
+       },
+       "operating_cash_flow": {
+        "fraction": "11497000000/1",
+        "value": 11497000000.0
+       },
+       "operating_cash_flow_change": {
+        "fraction": "5554000000/1",
+        "value": 5554000000.0
+       },
+       "profit": {
+        "fraction": "5644000000/1",
+        "value": 5644000000.0
+       },
+       "profit_change": {
+        "fraction": "4782000000/1",
+        "value": 4782000000.0
+       },
+       "profit_growth_pct": {
+        "fraction": "239100/431",
+        "value": 554.75638051
+       },
+       "revenue": {
+        "fraction": "53823000000/1",
+        "value": 53823000000.0
+       },
+       "revenue_growth_pct": {
+        "fraction": "185725/2628",
+        "value": 70.671613394
+       },
+       "year": 2021
+      },
+      {
+       "ar": {
+        "fraction": "2952000000/1",
+        "value": 2952000000.0
+       },
+       "ar_change": {
+        "fraction": "1039000000/1",
+        "value": 1039000000.0
+       },
+       "ar_growth_pct": {
+        "fraction": "103900/1913",
+        "value": 54.312598014
+       },
+       "flags": [
+        "ocf_covers_profit",
+        "low_base"
+       ],
+       "inventory": {
+        "fraction": "12839000000/1",
+        "value": 12839000000.0
+       },
+       "inventory_change": {
+        "fraction": "7082000000/1",
+        "value": 7082000000.0
+       },
+       "inventory_growth_pct": {
+        "fraction": "708200/5757",
+        "value": 123.015459441
+       },
+       "ocf_minus_profit": {
+        "fraction": "2137000000/1",
+        "value": 2137000000.0
+       },
+       "ocf_to_profit": {
+        "fraction": "14724/12587",
+        "value": 1.169778343
+       },
+       "operating_cash_flow": {
+        "fraction": "14724000000/1",
+        "value": 14724000000.0
+       },
+       "operating_cash_flow_change": {
+        "fraction": "3227000000/1",
+        "value": 3227000000.0
+       },
+       "profit": {
+        "fraction": "12587000000/1",
+        "value": 12587000000.0
+       },
+       "profit_change": {
+        "fraction": "6943000000/1",
+        "value": 6943000000.0
+       },
+       "profit_growth_pct": {
+        "fraction": "173575/1411",
+        "value": 123.015591779
+       },
+       "revenue": {
+        "fraction": "81462000000/1",
+        "value": 81462000000.0
+       },
+       "revenue_growth_pct": {
+        "fraction": "921300/17941",
+        "value": 51.351652639
+       },
+       "year": 2022
+      },
+      {
+       "ar": {
+        "fraction": "3508000000/1",
+        "value": 3508000000.0
+       },
+       "ar_change": {
+        "fraction": "556000000/1",
+        "value": 556000000.0
+       },
+       "ar_growth_pct": {
+        "fraction": "6950/369",
+        "value": 18.834688347
+       },
+       "explanations": [
+        {
+         "code": "receivables",
+         "text": "应收账款增速快于营收，可能是回款放慢或放宽了信用条件"
+        },
+        {
+         "code": "inventory",
+         "text": "存货增加，占用了部分现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ],
+       "flags": [
+        "ocf_below_profit",
+        "profit_up_cash_down"
+       ],
+       "inventory": {
+        "fraction": "13626000000/1",
+        "value": 13626000000.0
+       },
+       "inventory_change": {
+        "fraction": "787000000/1",
+        "value": 787000000.0
+       },
+       "inventory_growth_pct": {
+        "fraction": "78700/12839",
+        "value": 6.129760885
+       },
+       "ocf_minus_profit": {
+        "fraction": "-1718000000/1",
+        "value": -1718000000.0
+       },
+       "ocf_to_profit": {
+        "fraction": "6628/7487",
+        "value": 0.885267798
+       },
+       "operating_cash_flow": {
+        "fraction": "13256000000/1",
+        "value": 13256000000.0
+       },
+       "operating_cash_flow_change": {
+        "fraction": "-1468000000/1",
+        "value": -1468000000.0
+       },
+       "profit": {
+        "fraction": "14974000000/1",
+        "value": 14974000000.0
+       },
+       "profit_change": {
+        "fraction": "2387000000/1",
+        "value": 2387000000.0
+       },
+       "profit_growth_pct": {
+        "fraction": "238700/12587",
+        "value": 18.964010487
+       },
+       "revenue": {
+        "fraction": "96773000000/1",
+        "value": 96773000000.0
+       },
+       "revenue_growth_pct": {
+        "fraction": "765550/40731",
+        "value": 18.795266505
+       },
+       "year": 2023
+      },
+      {
+       "ar": {
+        "fraction": "4418000000/1",
+        "value": 4418000000.0
+       },
+       "ar_change": {
+        "fraction": "910000000/1",
+        "value": 910000000.0
+       },
+       "ar_growth_pct": {
+        "fraction": "22750/877",
+        "value": 25.940706956
+       },
+       "flags": [
+        "ocf_covers_profit"
+       ],
+       "inventory": {
+        "fraction": "12017000000/1",
+        "value": 12017000000.0
+       },
+       "inventory_change": {
+        "fraction": "-1609000000/1",
+        "value": -1609000000.0
+       },
+       "inventory_growth_pct": {
+        "fraction": "-80450/6813",
+        "value": -11.808307647
+       },
+       "ocf_minus_profit": {
+        "fraction": "7770000000/1",
+        "value": 7770000000.0
+       },
+       "ocf_to_profit": {
+        "fraction": "14923/7153",
+        "value": 2.086257514
+       },
+       "operating_cash_flow": {
+        "fraction": "14923000000/1",
+        "value": 14923000000.0
+       },
+       "operating_cash_flow_change": {
+        "fraction": "1667000000/1",
+        "value": 1667000000.0
+       },
+       "profit": {
+        "fraction": "7153000000/1",
+        "value": 7153000000.0
+       },
+       "profit_change": {
+        "fraction": "-7821000000/1",
+        "value": -7821000000.0
+       },
+       "profit_growth_pct": {
+        "fraction": "-391050/7487",
+        "value": -52.230532924
+       },
+       "revenue": {
+        "fraction": "97690000000/1",
+        "value": 97690000000.0
+       },
+       "revenue_growth_pct": {
+        "fraction": "91700/96773",
+        "value": 0.947578353
+       },
+       "year": 2024
+      },
+      {
+       "ar": {
+        "fraction": "4576000000/1",
+        "value": 4576000000.0
+       },
+       "ar_change": {
+        "fraction": "158000000/1",
+        "value": 158000000.0
+       },
+       "ar_growth_pct": {
+        "fraction": "7900/2209",
+        "value": 3.576278859
+       },
+       "flags": [
+        "ocf_covers_profit"
+       ],
+       "inventory": {
+        "fraction": "12392000000/1",
+        "value": 12392000000.0
+       },
+       "inventory_change": {
+        "fraction": "375000000/1",
+        "value": 375000000.0
+       },
+       "inventory_growth_pct": {
+        "fraction": "37500/12017",
+        "value": 3.120579179
+       },
+       "ocf_minus_profit": {
+        "fraction": "10892000000/1",
+        "value": 10892000000.0
+       },
+       "ocf_to_profit": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       },
+       "operating_cash_flow": {
+        "fraction": "14747000000/1",
+        "value": 14747000000.0
+       },
+       "operating_cash_flow_change": {
+        "fraction": "-176000000/1",
+        "value": -176000000.0
+       },
+       "profit": {
+        "fraction": "3855000000/1",
+        "value": 3855000000.0
+       },
+       "profit_change": {
+        "fraction": "-3298000000/1",
+        "value": -3298000000.0
+       },
+       "profit_growth_pct": {
+        "fraction": "-329800/7153",
+        "value": -46.106528729
+       },
+       "revenue": {
+        "fraction": "94827000000/1",
+        "value": 94827000000.0
+       },
+       "revenue_growth_pct": {
+        "fraction": "-28630/9769",
+        "value": -2.93069915
+       },
+       "year": 2025
+      }
+     ],
+     "start_year": 2021
+    },
+    "result_id": "R1",
+    "signals": [
+     {
+      "code": "low_base",
+      "message": "2021 年利润增长受低基数影响（上年净利润基数较低，增速超过 100%），增速不宜直接比较",
+      "year": 2021
+     },
+     {
+      "code": "low_base",
+      "message": "2022 年利润增长受低基数影响（上年净利润基数较低，增速超过 100%），增速不宜直接比较",
+      "year": 2022
+     }
+    ],
+    "summary": [
+     "R1 特斯拉（Tesla） 2021–2025 年累计净利润 442.13 亿美元，累计经营现金流 691.47 亿美元，净现比 1.564",
+     "R1 2023 年经营现金流低于净利润、利润增加而经营现金流减少：净利润 149.74 亿美元，经营现金流 132.56 亿美元，现金流比利润少 17.18 亿美元",
+     "R1 2023 年可能的解释：应收账款增速快于营收，可能是回款放慢或放宽了信用条件；存货增加，占用了部分现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R1 待查资料：现金流量表补充资料（净利润调节为经营活动现金流量）、应收账款账龄、主要客户与坏账准备、存货构成与跌价准备、非经常性损益与公允价值变动、投资收益明细",
+     "R1 利润增速受低基数影响的年份：2021、2022"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "TSLA",
+     "comparability": {
+      "accounting_standards": [
+       "US GAAP"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 25,
+      "units": [
+       "%",
+       "ratio",
+       "天"
+      ]
+     },
+     "metrics": [
+      {
+       "available_n": 5,
+       "metric_id": "ocf_to_profit",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "11497/5644",
+          "value": 2.037030475
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-61610483/71041028",
+          "value": -0.867252132
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "14724/12587",
+          "value": 1.169778343
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-26811952/94238869",
+          "value": -0.284510545
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "6628/7487",
+          "value": 0.885267798
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "64318417/53554511",
+          "value": 1.200989717
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "14923/7153",
+          "value": 2.086257514
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "47957126/27574815",
+          "value": 1.739164016
+         },
+         "direction": "increase",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "14747/3855",
+          "value": 3.82542153
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "ratio",
+       "zh_name": "净现比"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "ar_turnover_days",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "1386635/107646",
+          "value": 12.881435446
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-5794404565/2923019484",
+          "value": -1.982335252
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "1775725/162924",
+          "value": 10.899100194
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "20237014375/15766644252",
+          "value": 1.283533392
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "1178950/96773",
+          "value": 12.182633586
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "4962007027/1890750874",
+          "value": 2.624357918
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "289299/19538",
+          "value": 14.806991504
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "21170843/8459954",
+          "value": 2.502477318
+         },
+         "direction": "increase",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "7495/433",
+          "value": 17.309468822
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "天",
+       "zh_name": "应收账款周转天数"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "inventory_turnover_days",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "1799085/40217",
+          "value": 44.734440659
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "27446505325/2437512153",
+          "value": 11.260048608
+         },
+         "direction": "increase",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "3393770/60609",
+          "value": 55.994489267
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "5387068945/1065546626",
+          "value": 5.055685799
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "9659725/158226",
+          "value": 61.050175066
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-6924556693/2539210848",
+          "value": -2.727050689
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "1871939/32096",
+          "value": 58.323124377
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-2535228607/2494918368",
+          "value": -1.016156937
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "8909285/155466",
+          "value": 57.30696744
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "天",
+       "zh_name": "存货周转天数"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "revenue_growth_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "185725/2628",
+          "value": 70.671613394
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-910915825/47148948",
+          "value": -19.319960755
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "921300/17941",
+          "value": 51.351652639
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-23790737750/730754871",
+          "value": -32.556386135
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "765550/40731",
+          "value": 18.795266505
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-70349537450/3941661063",
+          "value": -17.847688151
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "91700/96773",
+          "value": 0.947578353
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-3666428290/945375437",
+          "value": -3.878277504
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "-28630/9769",
+          "value": -2.93069915
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "营业收入同比增速"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "profit_growth_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "239100/431",
+          "value": 554.75638051
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-262559275/608141",
+          "value": -431.740788732
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "173575/1411",
+          "value": 123.015591779
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-1847982825/17760257",
+          "value": -104.051581292
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "238700/12587",
+          "value": 18.964010487
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-6709293250/94238869",
+          "value": -71.194543411
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "-391050/7487",
+          "value": -52.230532924
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "327968050/53554511",
+          "value": 6.124004195
+         },
+         "direction": "increase",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "-329800/7153",
+          "value": -46.106528729
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "净利润同比增速"
+      }
+     ],
+     "name": "特斯拉（Tesla）",
+     "values": [
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "V2c37f77b23c0",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "11497/5644",
+        "value": 2.037030475
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "Ve8a344683489",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14724/12587",
+        "value": 1.169778343
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V5fb8452aa7ec",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "6628/7487",
+        "value": 0.885267798
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "Va2313b3d6010",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14923/7153",
+        "value": 2.086257514
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V9f1568e39fe7",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Vf95041545d92",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1386635/107646",
+        "value": 12.881435446
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "V767265004d45",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1775725/162924",
+        "value": 10.899100194
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V0f2ecc6eb98e",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1178950/96773",
+        "value": 12.182633586
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "V3720f7427a61",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "289299/19538",
+        "value": 14.806991504
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V32498f2a653e",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "7495/433",
+        "value": 17.309468822
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Ve83057f62654",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1799085/40217",
+        "value": 44.734440659
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "V6b9ccebd777c",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "3393770/60609",
+        "value": 55.994489267
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V100e4a5f80fe",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "9659725/158226",
+        "value": 61.050175066
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "Va47c6a407f9e",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1871939/32096",
+        "value": 58.323124377
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "Ve3d291e73fb4",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "8909285/155466",
+        "value": 57.30696744
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Ve4d073bdc12c",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "185725/2628",
+        "value": 70.671613394
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "V32ea8478fd5f",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "921300/17941",
+        "value": 51.351652639
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V07280763dd8c",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "765550/40731",
+        "value": 18.795266505
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "V6f85c802fd35",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "91700/96773",
+        "value": 0.947578353
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V6f61cf07669a",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "-28630/9769",
+        "value": -2.93069915
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Vbc015c99198f",
+       "metric_id": "profit_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "239100/431",
+        "value": 554.75638051
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "Vf1d8c4fcbcf2",
+       "metric_id": "profit_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "173575/1411",
+        "value": 123.015591779
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V59d635247eb7",
+       "metric_id": "profit_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "238700/12587",
+        "value": 18.964010487
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "V384b71bfd918",
+       "metric_id": "profit_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "-391050/7487",
+        "value": -52.230532924
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V1e4081e5c9c1",
+       "metric_id": "profit_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "-329800/7153",
+        "value": -46.106528729
+       }
+      }
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "result_id": "R2",
+    "signals": [],
+    "summary": [
+     "R2 特斯拉（Tesla） 净现比：2021 年 2.037，2022 年 1.17，2023 年 0.8853，2024 年 2.086，2025 年 3.825",
+     "R2 特斯拉（Tesla） 应收账款周转天数：2021 年 12.9 天，2022 年 10.9 天，2023 年 12.2 天，2024 年 14.8 天，2025 年 17.3 天",
+     "R2 特斯拉（Tesla） 存货周转天数：2021 年 44.7 天，2022 年 56.0 天，2023 年 61.1 天，2024 年 58.3 天，2025 年 57.3 天",
+     "R2 特斯拉（Tesla） 营业收入同比增速：2021 年 70.67%，2022 年 51.35%，2023 年 18.80%，2024 年 0.95%，2025 年 -2.93%",
+     "R2 特斯拉（Tesla） 净利润同比增速：2021 年 554.76%，2022 年 123.02%，2023 年 18.96%，2024 年 -52.23%，2025 年 -46.11%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "cross_section",
+    "output": {
+     "basis": "美股·汽车整车（SIC 3711）",
+     "comparability": {
+      "accounting_standards": [
+       "US GAAP"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 3,
+      "n_values": 8,
+      "units": [
+       "ratio"
+      ]
+     },
+     "excluded": {
+      "F": "合并净利润非正，净现比不具比值含义",
+      "LCID": "合并净利润非正，净现比不具比值含义",
+      "RIVN": "合并净利润非正，净现比不具比值含义"
+     },
+     "members": [
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）",
+       "percentile": {
+        "fraction": "90/1",
+        "value": 90.0
+       },
+       "period_end": "2025-12-31",
+       "rank": 1,
+       "tie_count": 1,
+       "value": {
+        "fraction": "26867/2780",
+        "value": 9.664388489
+       }
+      },
+      {
+       "code": "TSLA",
+       "name": "特斯拉（Tesla）",
+       "percentile": {
+        "fraction": "70/1",
+        "value": 70.0
+       },
+       "period_end": "2025-12-31",
+       "rank": 2,
+       "tie_count": 1,
+       "value": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       }
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）",
+       "percentile": {
+        "fraction": "50/1",
+        "value": 50.0
+       },
+       "period_end": "2025-12-31",
+       "rank": 3,
+       "tie_count": 1,
+       "value": {
+        "fraction": "22079/11879",
+        "value": 1.858658136
+       }
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）",
+       "percentile": {
+        "fraction": "30/1",
+        "value": 30.0
+       },
+       "period_end": "2025-12-31",
+       "rank": 4,
+       "tie_count": 1,
+       "value": {
+        "fraction": "3917/3235",
+        "value": 1.210819165
+       }
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）",
+       "percentile": {
+        "fraction": "10/1",
+        "value": 10.0
+       },
+       "period_end": "2025-12-31",
+       "rank": 5,
+       "tie_count": 1,
+       "value": {
+        "fraction": "283/274",
+        "value": 1.032846715
+       }
+      }
+     ],
+     "metric_id": "ocf_to_profit",
+     "n": 5,
+     "order": "desc",
+     "order_default": true,
+     "periods": {
+      "as_of": null,
+      "available": true,
+      "excluded_by_period": {},
+      "n_after": 8,
+      "n_before": 8,
+      "reference_period_end": null,
+      "span": {
+       "days": 0,
+       "max": "2025-12-31",
+       "min": "2025-12-31"
+      },
+      "target": {
+       "filed": "2026-01-29",
+       "period_end": "2025-12-31"
+      },
+      "window_days": null
+     },
+     "stats": {
+      "histogram": [
+       {
+        "count": 4,
+        "hi": 5.348617602,
+        "lo": 1.032846715
+       },
+       {
+        "count": 1,
+        "hi": 9.664388489,
+        "lo": 5.348617602
+       }
+      ],
+      "max": {
+       "fraction": "26867/2780",
+       "value": 9.664388489
+      },
+      "median": {
+       "fraction": "22079/11879",
+       "value": 1.858658136
+      },
+      "min": {
+       "fraction": "283/274",
+       "value": 1.032846715
+      },
+      "q1": {
+       "fraction": "3917/3235",
+       "value": 1.210819165
+      },
+      "q3": {
+       "fraction": "14747/3855",
+       "value": 3.82542153
+      }
+     },
+     "target": {
+      "available": true,
+      "code": "TSLA",
+      "diff_vs_median": {
+       "fraction": "90065068/45793545",
+       "value": 1.966763394
+      },
+      "name": "特斯拉（Tesla）",
+      "percentile": {
+       "fraction": "70/1",
+       "value": 70.0
+      },
+      "rank": 2,
+      "tie_count": 1,
+      "value": {
+       "fraction": "14747/3855",
+       "value": 3.82542153
+      }
+     },
+     "unit": "ratio",
+     "values": [
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-27",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "GM",
+       "currency": null,
+       "evidence": [
+        "0001467858-26-000013"
+       ],
+       "id": "V68ab2ec2b346",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "26867/2780",
+        "value": 9.664388489
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V9f1568e39fe7",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "PCAR",
+       "currency": null,
+       "evidence": [
+        "0001193125-26-057025"
+       ],
+       "id": "V7d2f5ba721ee",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "22079/11879",
+        "value": 1.858658136
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-17",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "OSK",
+       "currency": null,
+       "evidence": [
+        "0001193125-26-054061"
+       ],
+       "id": "Ve1b43791c974",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "3917/3235",
+        "value": 1.210819165
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-25",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "FSS",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-011576"
+       ],
+       "id": "V4d3158c09314",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "283/274",
+        "value": 1.032846715
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "F",
+       "currency": null,
+       "evidence": [],
+       "id": "V1d0de8619034",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": "合并净利润非正，净现比不具比值含义",
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": null
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-24",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "LCID",
+       "currency": null,
+       "evidence": [],
+       "id": "Vfd30a4896973",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": "合并净利润非正，净现比不具比值含义",
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": null
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-02-12",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "RIVN",
+       "currency": null,
+       "evidence": [],
+       "id": "V86ee9f698f51",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": "合并净利润非正，净现比不具比值含义",
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": null
+      }
+     ],
+     "year": 2025,
+     "zh_name": "净现比"
+    },
+    "result_id": "R3",
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "3/8 家无法计算该指标"
+     }
+    ],
+    "summary": [
+     "R3 2025 年净现比（美股·汽车整车（SIC 3711），有效 5 家）：中位数 1.859，四分位 1.211–3.825",
+     "R3 特斯拉（Tesla）为 3.825，从高到低排第 2/5，比中位数高 1.967"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": 7.66632,
+     "change": {
+      "fraction": "206393815/46610718",
+      "value": 4.428033376
+     },
+     "change_rate_pct": {
+      "fraction": "4127876300/120082591",
+      "value": 34.375310073
+     },
+     "change_unit": "天",
+     "company": "TSLA",
+     "comparability": {
+      "accounting_standards": [
+       "US GAAP"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "天"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "7495/433",
+      "value": 17.309468822
+     },
+     "end_year": 2025,
+     "metric_id": "ar_turnover_days",
+     "name": "特斯拉（Tesla）",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1386635/107646",
+        "value": 12.881435446
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1775725/162924",
+        "value": 10.899100194
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1178950/96773",
+        "value": 12.182633586
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "289299/19538",
+        "value": 14.806991504
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "7495/433",
+        "value": 17.309468822
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "1386635/107646",
+      "value": 12.881435446
+     },
+     "start_year": 2021,
+     "unit": "天",
+     "values": [
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Vf95041545d92",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1386635/107646",
+        "value": 12.881435446
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "V767265004d45",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1775725/162924",
+        "value": 10.899100194
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V0f2ecc6eb98e",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1178950/96773",
+        "value": 12.182633586
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "V3720f7427a61",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "289299/19538",
+        "value": 14.806991504
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V32498f2a653e",
+       "metric_id": "ar_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "7495/433",
+        "value": 17.309468822
+       }
+      }
+     ],
+     "yearly_directions": [
+      "decrease",
+      "increase",
+      "increase",
+      "increase"
+     ],
+     "zh_name": "应收账款周转天数"
+    },
+    "result_id": "R4",
+    "signals": [],
+    "summary": [
+     "R4 特斯拉（Tesla） 应收账款周转天数 2021→2025：12.9 天 → 17.3 天，变化 4.4 天，有升有降，年复合增速约 7.67%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": 17.063214,
+     "change": {
+      "fraction": "38911133/21757620",
+      "value": 1.788391056
+     },
+     "change_rate_pct": {
+      "fraction": "778222660/8864187",
+      "value": 87.794025555
+     },
+     "change_unit": "ratio",
+     "company": "TSLA",
+     "comparability": {
+      "accounting_standards": [
+       "US GAAP"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "ratio"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "14747/3855",
+      "value": 3.82542153
+     },
+     "end_year": 2025,
+     "metric_id": "ocf_to_profit",
+     "name": "特斯拉（Tesla）",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "11497/5644",
+        "value": 2.037030475
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "14724/12587",
+        "value": 1.169778343
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "6628/7487",
+        "value": 0.885267798
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "14923/7153",
+        "value": 2.086257514
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "11497/5644",
+      "value": 2.037030475
+     },
+     "start_year": 2021,
+     "unit": "ratio",
+     "values": [
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "V2c37f77b23c0",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "11497/5644",
+        "value": 2.037030475
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "Ve8a344683489",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14724/12587",
+        "value": 1.169778343
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V5fb8452aa7ec",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "6628/7487",
+        "value": 0.885267798
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "Va2313b3d6010",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14923/7153",
+        "value": 2.086257514
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "V9f1568e39fe7",
+       "metric_id": "ocf_to_profit",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "ratio",
+       "value": {
+        "fraction": "14747/3855",
+        "value": 3.82542153
+       }
+      }
+     ],
+     "yearly_directions": [
+      "decrease",
+      "decrease",
+      "increase",
+      "increase"
+     ],
+     "zh_name": "净现比"
+    },
+    "result_id": "R5",
+    "signals": [],
+    "summary": [
+     "R5 特斯拉（Tesla） 净现比 2021→2025：2.037 → 3.825，变化 1.788，有升有降，年复合增速约 17.06%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": 6.387684,
+     "change": {
+      "fraction": "78608166235/6252376122",
+      "value": 12.57252678
+     },
+     "change_rate_pct": {
+      "fraction": "10768241950/383145957",
+      "value": 28.104803805
+     },
+     "change_unit": "天",
+     "company": "TSLA",
+     "comparability": {
+      "accounting_standards": [
+       "US GAAP"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "天"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "8909285/155466",
+      "value": 57.30696744
+     },
+     "end_year": 2025,
+     "metric_id": "inventory_turnover_days",
+     "name": "特斯拉（Tesla）",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1799085/40217",
+        "value": 44.734440659
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "3393770/60609",
+        "value": 55.994489267
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "9659725/158226",
+        "value": 61.050175066
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1871939/32096",
+        "value": 58.323124377
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "8909285/155466",
+        "value": 57.30696744
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "1799085/40217",
+      "value": 44.734440659
+     },
+     "start_year": 2021,
+     "unit": "天",
+     "values": [
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2022-02-07",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-22-000796"
+       ],
+       "id": "Ve83057f62654",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1799085/40217",
+        "value": 44.734440659
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2023-01-31",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0000950170-23-001409"
+       ],
+       "id": "V6b9ccebd777c",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "3393770/60609",
+        "value": 55.994489267
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2024-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-24-002390"
+       ],
+       "id": "V100e4a5f80fe",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "9659725/158226",
+        "value": 61.050175066
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2025-01-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-25-003063"
+       ],
+       "id": "Va47c6a407f9e",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "1871939/32096",
+        "value": 58.323124377
+       }
+      },
+      {
+       "accounting_standard": "US GAAP",
+       "available_on": "2026-01-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "TSLA",
+       "currency": null,
+       "evidence": [
+        "0001628280-26-003952"
+       ],
+       "id": "Ve3d291e73fb4",
+       "metric_id": "inventory_turnover_days",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "天",
+       "value": {
+        "fraction": "8909285/155466",
+        "value": 57.30696744
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "decrease",
+      "decrease"
+     ],
+     "zh_name": "存货周转天数"
+    },
+    "result_id": "R6",
+    "signals": [],
+    "summary": [
+     "R6 特斯拉（Tesla） 存货周转天数 2021→2025：44.7 天 → 57.3 天，变化 12.6 天，有升有降，年复合增速约 6.39%"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "company": "TSLA",
+     "end_year": 2025,
+     "start_year": 2021
+    },
+    "op": "cash_quality",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "ocf_to_profit",
+      "ar_turnover_days",
+      "inventory_turnover_days",
+      "revenue_growth_pct",
+      "profit_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "op": "series",
+    "sub_question": "Q2"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "metric": "ocf_to_profit",
+     "peers": "美股·汽车整车（SIC 3711）",
+     "target": "TSLA",
+     "year": 2025
+    },
+    "op": "cross_section",
+    "sub_question": "Q3"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "TSLA",
+     "end_year": 2025,
+     "metric": "ar_turnover_days",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "TSLA",
+     "end_year": 2025,
+     "metric": "ocf_to_profit",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "TSLA",
+     "end_year": 2025,
+     "metric": "inventory_turnover_days",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H2"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "检查特斯拉（Tesla） 2021–2025 年利润是否收回了现金",
+   "reason": null,
+   "source": "rule_topic"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

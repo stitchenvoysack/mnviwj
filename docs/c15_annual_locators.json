@@ -1,0 +1,82 @@
+{
+  "002304_2022": {
+    "pdf_sha256": "7ca5721d6ca076ab0fc5f29445d6b586e12ea7e70da94f695a359b5af1672d30",
+    "txt_sha256": "b461c8ad7b3c2ca65d9aa79a9d425d3352d3ec9ebe61e6a104b000de5742c6cf",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216585677.PDF"
+  },
+  "002568_2024": {
+    "pdf_sha256": "96c6dd1c24f994d11331e7003dc6a8b0f11faa487c07ecbe34ddcf6dcb743cf2",
+    "txt_sha256": "8d74ba14c5452232bb37b68be42da50e72e9b11b02ca04e779a9cd80650525a8",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223367524.PDF"
+  },
+  "002646_2022": {
+    "pdf_sha256": "0e57366cf2bee883cd0457376ab52d69d1accfb7c4f5a50f06321a99172b543d",
+    "txt_sha256": "e370dbcbd96ae1089d8497f55d849049976d66076086021b3e0e79fd7a3ec2b6",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-27/1216618908.PDF"
+  },
+  "002646_2023": {
+    "pdf_sha256": "b42cc0e4a1c0a864c653439a99db2ebe7f2240a0b8337e739e2036e57aeccd9b",
+    "txt_sha256": "5345e736f29a0e4071923d0c1623667d318535f022d0bf91a162b493d39a769f",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-19/1219667599.PDF"
+  },
+  "002646_2024": {
+    "pdf_sha256": "f1be581d179fe140447857b997e15c955da16a0b6aec814b066aa72d00262932",
+    "txt_sha256": "ba8f728961f0113ec7c8d0d84ede302ad19ce38f5f2c8121d03ba0bfadbd0067",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223216499.PDF"
+  },
+  "600519_2023": {
+    "pdf_sha256": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+    "txt_sha256": "40d3dc9ea61f8f842ac7b22d54bfe40319433a6724cbf8a80a7504c361e0ec05",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF"
+  },
+  "600519_2024": {
+    "pdf_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+    "txt_sha256": "075e0fa2540d5888e74a47d792ebd05eb1ea9a75b3d55d657c12711aaef94be5",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF"
+  },
+  "600600_2023": {
+    "pdf_sha256": "0f0c794232d7ffe19f7e9ad42da0cd6e2573acc312bfcd8033022434df1aaa4d",
+    "txt_sha256": "bc2ad43feae29e4811b67a94e266e87bfe7935278bb72d7407c447a17b53c457",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-27/1219412625.PDF"
+  },
+  "600600_2024": {
+    "pdf_sha256": "30587da5c430903d58bf32d0d554f587987f227f960c45bc0b16daf6a2f2f83d",
+    "txt_sha256": "9fdab7facb71a1e01b19c6e65f59db946306b7df064324c21060c8c27827664b",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962014.PDF"
+  },
+  "600616_2022": {
+    "pdf_sha256": "15b962daa4501bdc47f7a30a826d644c9208e8b62e7eda403d64a379c804a3f0",
+    "txt_sha256": "f76ef5140ce1fb8842fdcc5e93893742e0aab1c0d02cafcf6fa6b6a9305aae6c",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-07-07/1217226908.PDF"
+  },
+  "600616_2023": {
+    "pdf_sha256": "23940afd25a05349f0d319ded73f4ff89a674fcbcb6c8bd290f293008efaaf39",
+    "txt_sha256": "e6c87c905908d604bf1729e02b3a8ee4e926bbe6753d9462a03932200217ef33",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-30/1219464271.PDF"
+  },
+  "600616_2024": {
+    "pdf_sha256": "4f2b7cd66c6977a9ae4bcfba656588ccc1dbedf5474b4d9ac9d2f53be03228fa",
+    "txt_sha256": "6a9711498b3d845da4a523159f91d1f1769a1f9535842370d0f2fbdb8aefd0a1",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222952111.PDF"
+  },
+  "600809_2023": {
+    "pdf_sha256": "9b7e133cdb27b568f99a936c0a6f590f12d2d601f047727a7934aa6711c1a53b",
+    "txt_sha256": "2a40cdfbb8361e796ccc8e476d7e90bce3cb18ba6efc4b560901d2c715ea25df",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219833278.PDF"
+  },
+  "600809_2024": {
+    "pdf_sha256": "78de5a7c9d36eca230c96dce5dbba261747ca9044588dcd7537cc96399888daf",
+    "txt_sha256": "a0661998af5bd992b1eef17ebb135676c62f945e993a17a3e59c17b84da2bd2b",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414537.PDF"
+  },
+  "603711_2024": {
+    "pdf_sha256": "d512ac4ce2bb722e6fa83da2e6625ee37cd9e6238eaf24c049e31a33db3d7c4a",
+    "txt_sha256": "22ee0190a3bbbf0ad4bcc97313e0c8745e27f3b306236feb6963d845e5f64e86",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223315192.PDF"
+  },
+  "603919_2024": {
+    "pdf_sha256": "74877b59b0b0afe32c4e2f512e894793bfafe84395275df76baac7414c387c59",
+    "txt_sha256": "1fd4bc66d844d7cb31b32bbc13630371b6b71a06ac2f745cf30f0abdd6ba9e82",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222870156.PDF"
+  }
+}

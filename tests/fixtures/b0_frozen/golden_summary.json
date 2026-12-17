@@ -1,0 +1,151 @@
+{
+  "git_commit": "f6ae763",
+  "demo": {
+    "snapshot_id": "1ce3835271d9558d",
+    "dataset_sha256": "9372c73ad6288b66de146edcc404b88cc524cd0f88a20fd6a2e63463a6d693d0",
+    "gt0_id": "ea6adbd58d620bf1",
+    "ge10_id": "bd5fbc9266b3ae57",
+    "gt0_rates": [
+      "2/3",
+      "1/3"
+    ],
+    "ge10_rates": [
+      "1/2",
+      "1/2"
+    ],
+    "gt0_members": [
+      [
+        "001",
+        true,
+        true
+      ],
+      [
+        "002",
+        true,
+        false
+      ],
+      [
+        "003",
+        true,
+        true
+      ],
+      [
+        "004",
+        false,
+        false
+      ],
+      [
+        "005",
+        false,
+        true
+      ],
+      [
+        "006",
+        false,
+        false
+      ]
+    ],
+    "ge10_members": [
+      [
+        "001",
+        true,
+        true
+      ],
+      [
+        "002",
+        true,
+        false
+      ],
+      [
+        "003",
+        false,
+        true
+      ],
+      [
+        "004",
+        false,
+        false
+      ],
+      [
+        "005",
+        false,
+        true
+      ],
+      [
+        "006",
+        false,
+        false
+      ]
+    ],
+    "study_id": "ST_b5fa8561e247",
+    "result_ids": [
+      "RS_2bcea158634f",
+      "RS_f3415b489695"
+    ]
+  },
+  "annual": {
+    "snapshot_id": "654f42e9329b3b7e",
+    "dataset_sha256": "4b40c642c5aaa73b4cefe89a51bbb55f6165fdb36285df7de21583011619ff2a",
+    "gt0_id": "bbaea5a9811bed40",
+    "gt0_rates": [
+      "0",
+      "1"
+    ],
+    "gt0_members": [
+      [
+        "600519",
+        true,
+        false
+      ],
+      [
+        "600809",
+        false,
+        true
+      ]
+    ],
+    "study_id": "ST_f2a4c61ce520",
+    "result_ids": [
+      "RS_4aadf2c0a96a"
+    ]
+  },
+  "private": {
+    "snapshot_id": "d1a113ce14a25d7e",
+    "dataset_sha256": "bc03e09a7c0ce602f052701c157dffeb72c4ab3f0f229bebfab7b8f3c41d4c26",
+    "result_id_v01": "fe85e614b5e731c1",
+    "excluded": {
+      "902": "基准年行业为 制造，与所选 制造业 不符"
+    },
+    "members": [
+      [
+        "901",
+        true,
+        true
+      ],
+      [
+        "903",
+        true,
+        true
+      ],
+      [
+        "904",
+        false,
+        false
+      ],
+      [
+        "905",
+        false,
+        true
+      ],
+      [
+        "906",
+        false,
+        false
+      ]
+    ],
+    "shareable": false,
+    "study_id": "ST_1c12e6fb1493",
+    "result_ids": [
+      "RS_a201e384590c"
+    ]
+  }
+}

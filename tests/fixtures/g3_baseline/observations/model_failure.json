@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "model",
+  "export_limited": null,
+  "facts": [],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": null,
+   "ops_version": null,
+   "program_digest": null
+  },
+  "q": "筛选2024年毛利率高于60%的公司",
+  "results": [],
+  "status": "failed",
+  "steps": [],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": null,
+   "reason": "模型服务不可用：模型服务超时。问题已保留，请稍后重试；如需离线回答，可在“模型设置”里关闭模型后用内置规则。",
+   "source": "model"
+  },
+  "unfinished": [],
+  "usage_model_calls": 1
+ }
+]

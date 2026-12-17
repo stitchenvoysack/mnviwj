@@ -1,0 +1,1113 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "贵州茅台销售净利率在 2021–2022 年上升，2022 年为高点 52.68%，此后连续 2 年下降，2024 年为 52.27%，比 2022 年减少 0.41 个百分点。",
+   "贵州茅台资产负债率在 2021–2023 年下降，2023 年为低点 17.98%，此后回升，2024 年为 19.04%，比 2023 年增加 1.06 个百分点。",
+   "贵州茅台 ROE 从 2023 年的 36.18%变为 2024 年的 38.43%，变化 2.25 个百分点；连环替代的三项贡献：归母净利率 -0.10 个百分点，总资产周转率 2.42 个百分点，权益乘数 -0.07 个百分点，三项相加等于 ROE 的变化。",
+   "贵州茅台净资产收益率（ROE）从 2022 年的 32.41%上升到 2024 年的 38.43%。",
+   "贵州茅台销售净利率从 2021 年的 52.47%下降到 2024 年的 52.27%。",
+   "贵州茅台总资产周转率从 2022 年的 0.487上升到 2024 年的 0.5979。",
+   "贵州茅台资产负债率从 2021 年的 22.81%下降到 2024 年的 19.04%。",
+   "贵州茅台净利润 2023→2024 年变化 118.13 亿元，其中营收变化贡献 121.80 亿元，净利率变化贡献 -3.67 亿元。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "2f42e0cd503e3efd52af934e7f97b9b476e53c66586f71bc351affc5f77f0502"
+  },
+  "q": "贵州茅台2024年ROE变化做杜邦分解",
+  "results": [
+   {
+    "currency": null,
+    "op": "decompose",
+    "output": {
+     "available": true,
+     "base_factors_fraction": {
+      "asset_turnover": "29538720998828/52720048618827",
+      "equity_multiplier": "52720048618827/41314861284689",
+      "net_profit_margin_parent": "373670357753750/7384680249707"
+     },
+     "base_year": 2023,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "company": "600519",
+     "contributions_fraction": {
+      "asset_turnover": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+      "equity_multiplier": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+      "net_profit_margin_parent": "-36643677210902494264948200/353033738498396472556947913"
+     },
+     "curr_factors_fraction": {
+      "asset_turnover": "34179830455268/57164424001095",
+      "equity_multiplier": "11432884800219/8975491120138",
+      "net_profit_margin_parent": "431140732108100/8544957613817"
+     },
+     "delta_roe": {
+      "fraction": "417257860735019380749117360/185410585295229681159483541",
+      "value": 2.250453285
+     },
+     "delta_roe_fraction": "417257860735019380749117360/185410585295229681159483541",
+     "dominant_factors": [
+      "asset_turnover"
+     ],
+     "factor_tree": {
+      "base": {
+       "fraction": "1494681431015000/41314861284689",
+       "value": 36.17781555
+      },
+      "children": [
+       {
+        "base": {
+         "fraction": "373670357753750/7384680249707",
+         "value": 50.600749812
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-36643677210902494264948200/353033738498396472556947913",
+         "value": -0.103796531
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "431140732108100/8544957613817",
+         "value": 50.455572935
+        },
+        "id": "net_profit_margin_parent",
+        "label": "归母净利率",
+        "op": "mul",
+        "value_unit": "%"
+       },
+       {
+        "base": {
+         "fraction": "29538720998828/52720048618827",
+         "value": 0.560293888
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+         "value": 2.422611383
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "34179830455268/57164424001095",
+         "value": 0.597921365
+        },
+        "id": "asset_turnover",
+        "label": "总资产周转率",
+        "op": "mul",
+        "value_unit": "次"
+       },
+       {
+        "base": {
+         "fraction": "52720048618827/41314861284689",
+         "value": 1.276055322
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+         "value": -0.068361567
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "11432884800219/8975491120138",
+         "value": 1.273789328
+        },
+        "id": "equity_multiplier",
+        "label": "权益乘数",
+        "op": "mul",
+        "value_unit": "次"
+       }
+      ],
+      "contribution": {
+       "fraction": "417257860735019380749117360/185410585295229681159483541",
+       "value": 2.250453285
+      },
+      "contribution_unit": "percentage_point",
+      "curr": {
+       "fraction": "172456292843240/4487745560069",
+       "value": 38.428268835
+      },
+      "id": "roe",
+      "label": "ROE（归母）",
+      "op": "mul",
+      "value_unit": "%"
+     },
+     "identity_exact": true,
+     "kind": "dupont",
+     "name": "贵州茅台",
+     "order_sensitive": false,
+     "reverse_contributions_fraction": {
+      "asset_turnover": "1412453422335841135614230243930715547000/582390750313869774538405821550283254847",
+      "equity_multiplier": "-209324810021610503613528011002275587500/3258285023736559742747921946536563075469",
+      "net_profit_margin_parent": "-3664367721090249426494820/33140566003151823488149783"
+     },
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "roe_base": {
+      "fraction": "1494681431015000/41314861284689",
+      "value": 36.17781555
+     },
+     "roe_base_fraction": "1494681431015000/41314861284689",
+     "roe_curr": {
+      "fraction": "172456292843240/4487745560069",
+      "value": 38.428268835
+     },
+     "roe_curr_fraction": "172456292843240/4487745560069",
+     "year": 2024
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 贵州茅台 ROE 2023→2024：36.18% → 38.43%；贡献：归母净利率 -0.10 个百分点，总资产周转率 +2.42 个百分点，权益乘数 -0.07 个百分点"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "600519",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 2,
+      "n_values": 16,
+      "units": [
+       "%",
+       "次"
+      ]
+     },
+     "metrics": [
+      {
+       "available_n": 3,
+       "metric_id": "roe",
+       "points": [
+        {
+         "reason": "缺归母净利润或相邻两年归母所有者权益",
+         "value": null,
+         "year": 2021
+        },
+        {
+         "reason": null,
+         "value": {
+          "fraction": "50173974296096/1548077640147",
+          "value": 32.410502545
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "240952114352484523921930856/63958612960601999862809283",
+          "value": 3.767313004
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "1494681431015000/41314861284689",
+          "value": 36.17781555
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "417257860735019380749117360/185410585295229681159483541",
+          "value": 2.250453285
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "172456292843240/4487745560069",
+          "value": 38.428268835
+         },
+         "year": 2024
+        }
+       ],
+       "unit": "%",
+       "zh_name": "净资产收益率（ROE）"
+      },
+      {
+       "available_n": 4,
+       "metric_id": "net_margin",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "69650662445575/1327376935547",
+          "value": 52.47240673
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "3422842963742928939159175/16472727032792553959392853",
+          "value": 0.207788483
+         },
+         "direction": "increase",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "653760399578800/12409984377199",
+          "value": 52.680195213
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-17609963285616453074000600/91643766529473880197230693",
+          "value": -0.192156695
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "387607381389000/7384680249707",
+          "value": 52.488038518
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-13546636442554579234756500/63101779725337854433401619",
+          "value": -0.21467915
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "446673640129500/8544957613817",
+          "value": 52.273359368
+         },
+         "year": 2024
+        }
+       ],
+       "unit": "%",
+       "zh_name": "销售净利率"
+      },
+      {
+       "available_n": 3,
+       "metric_id": "asset_turnover",
+       "points": [
+        {
+         "reason": "缺当年营业收入或相邻两年总资产",
+         "value": null,
+         "year": 2021
+        },
+        {
+         "reason": null,
+         "value": {
+          "fraction": "12409984377199/25483451062796",
+          "value": 0.486982095
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "98493571306403131529477515/1343488779006103705044860292",
+          "value": 0.073311793
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "29538720998828/52720048618827",
+          "value": 0.560293888
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "37799450585980186480137992/1004570404201656487961871855",
+          "value": 0.037627478
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "34179830455268/57164424001095",
+          "value": 0.597921365
+         },
+         "year": 2024
+        }
+       ],
+       "unit": "次",
+       "zh_name": "总资产周转率"
+      },
+      {
+       "available_n": 4,
+       "metric_id": "debt_to_assets",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "58210688454560/2551681951599",
+          "value": 22.812673977
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-15484515380790326586460480/4638608318687500155475257",
+          "value": -3.338181264
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "35401960594400/1817863043543",
+          "value": 19.474492713
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-2954888847537975482335804/1982922536273756644587367",
+          "value": -1.490168574
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "19617276318972/1090798640369",
+          "value": 17.984324139
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "3457943550294269224223136/3260883413209998205580003",
+          "value": 1.060431519
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "56933264798100/2989445799187",
+          "value": 19.044755658
+         },
+         "year": 2024
+        }
+       ],
+       "unit": "%",
+       "zh_name": "资产负债率"
+      }
+     ],
+     "name": "贵州茅台",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [],
+       "id": "V9e36d7179b82",
+       "metric_id": "roe",
+       "missing_reason": "缺归母净利润或相邻两年归母所有者权益",
+       "period": {
+        "end": null,
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": null
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2022"
+       ],
+       "id": "V3564499c3779",
+       "metric_id": "roe",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "50173974296096/1548077640147",
+        "value": 32.410502545
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2023"
+       ],
+       "id": "V7e0668f2a553",
+       "metric_id": "roe",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "1494681431015000/41314861284689",
+        "value": 36.17781555
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "V0523eb296af9",
+       "metric_id": "roe",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "172456292843240/4487745560069",
+        "value": 38.428268835
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2021"
+       ],
+       "id": "V9f305530343a",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "69650662445575/1327376935547",
+        "value": 52.47240673
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2022"
+       ],
+       "id": "V462eb07f49ca",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "653760399578800/12409984377199",
+        "value": 52.680195213
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2023"
+       ],
+       "id": "Vde4e147aab26",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "387607381389000/7384680249707",
+        "value": 52.488038518
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "V083d3e54cf8b",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "446673640129500/8544957613817",
+        "value": 52.273359368
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [],
+       "id": "V7307a0ed5a90",
+       "metric_id": "asset_turnover",
+       "missing_reason": "缺当年营业收入或相邻两年总资产",
+       "period": {
+        "end": null,
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": null
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2022"
+       ],
+       "id": "V5b8557a6e270",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "12409984377199/25483451062796",
+        "value": 0.486982095
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2023"
+       ],
+       "id": "V21584037c83b",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "29538720998828/52720048618827",
+        "value": 0.560293888
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "V48ef6704dd75",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "34179830455268/57164424001095",
+        "value": 0.597921365
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2021"
+       ],
+       "id": "V4a0635087d93",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "58210688454560/2551681951599",
+        "value": 22.812673977
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2022"
+       ],
+       "id": "V1a5517a0da7a",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "35401960594400/1817863043543",
+        "value": 19.474492713
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2023"
+       ],
+       "id": "V6f87a76ae192",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "19617276318972/1090798640369",
+        "value": 17.984324139
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "Vb543d5ce2743",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "56933264798100/2989445799187",
+        "value": 19.044755658
+       }
+      }
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "result_id": "R2",
+    "signals": [],
+    "summary": [
+     "R2 贵州茅台 净资产收益率（ROE）：2021 年 无法计算，2022 年 32.41%，2023 年 36.18%，2024 年 38.43%",
+     "R2 贵州茅台 销售净利率：2021 年 52.47%，2022 年 52.68%，2023 年 52.49%，2024 年 52.27%",
+     "R2 贵州茅台 总资产周转率：2021 年 无法计算，2022 年 0.487，2023 年 0.5603，2024 年 0.5979",
+     "R2 贵州茅台 资产负债率：2021 年 22.81%，2022 年 19.47%，2023 年 17.98%，2024 年 19.04%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "decompose",
+    "output": {
+     "available": true,
+     "base_year": 2023,
+     "company": "600519",
+     "factor_tree": {
+      "base": {
+       "fraction": "387607381389/5",
+       "value": 77521476277.8
+      },
+      "children": [
+       {
+        "base": {
+         "fraction": "7384680249707/50",
+         "value": 147693604994.14
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "89946414157521678109758/7384680249707",
+         "value": 12180136595.770746
+        },
+        "contribution_unit": "元",
+        "curr": {
+         "fraction": "8544957613817/50",
+         "value": 170899152276.34
+        },
+        "id": "revenue",
+        "label": "营业收入",
+        "op": "mul",
+        "value_unit": "元"
+       },
+       {
+        "base": {
+         "fraction": "387607381389000/7384680249707",
+         "value": 52.488038518
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-27093272885109158469513/73846802497070",
+         "value": -366884847.67074555
+        },
+        "contribution_unit": "元",
+        "curr": {
+         "fraction": "446673640129500/8544957613817",
+         "value": 52.273359368
+        },
+        "id": "net_margin",
+        "label": "合并净利率",
+        "op": "mul",
+        "value_unit": "%"
+       }
+      ],
+      "contribution": {
+       "fraction": "118132517481/10",
+       "value": 11813251748.1
+      },
+      "contribution_unit": "元",
+      "curr": {
+       "fraction": "893347280259/10",
+       "value": 89334728025.9
+      },
+      "id": "profit",
+      "label": "合并净利润",
+      "op": "mul",
+      "value_unit": "元"
+     },
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)",
+     "identity_exact": true,
+     "kind": "profit",
+     "margin_effect": {
+      "fraction": "-27093272885109158469513/73846802497070",
+      "value": -366884847.67074555
+     },
+     "name": "贵州茅台",
+     "net_margin_base_pct": {
+      "fraction": "387607381389000/7384680249707",
+      "value": 52.488038518
+     },
+     "net_margin_curr_pct": {
+      "fraction": "446673640129500/8544957613817",
+      "value": 52.273359368
+     },
+     "profit_base": {
+      "fraction": "387607381389/5",
+      "value": 77521476277.8
+     },
+     "profit_change": {
+      "fraction": "118132517481/10",
+      "value": 11813251748.1
+     },
+     "profit_curr": {
+      "fraction": "893347280259/10",
+      "value": 89334728025.9
+     },
+     "revenue_base": {
+      "fraction": "7384680249707/50",
+      "value": 147693604994.14
+     },
+     "revenue_curr": {
+      "fraction": "8544957613817/50",
+      "value": 170899152276.34
+     },
+     "revenue_effect": {
+      "fraction": "89946414157521678109758/7384680249707",
+      "value": 12180136595.770746
+     },
+     "year": 2024
+    },
+    "result_id": "R3",
+    "signals": [],
+    "summary": [
+     "R3 贵州茅台 净利润 2023→2024 变化 118.13 亿元：营收变化贡献 121.80 亿元，净利率变化贡献 -3.67 亿元"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "base_year": 2023,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "company": "600519",
+     "kind": "dupont",
+     "year": 2024
+    },
+    "op": "decompose",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "roe",
+      "net_margin",
+      "asset_turnover",
+      "debt_to_assets"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "op": "series",
+    "sub_question": "Q2"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "base_year": 2023,
+     "company": "600519",
+     "kind": "profit",
+     "year": 2024
+    },
+    "op": "decompose",
+    "sub_question": "Q2"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "对企业 `600519`（酒、饮料和精制茶制造业）进行 2023→2024 年 ROE 杜邦三因子连环替代拆解（默认正序（净利率→周转率→权益乘数））。",
+   "reason": null,
+   "source": "rule_only"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

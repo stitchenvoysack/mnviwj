@@ -1,0 +1,629 @@
+{
+ "case": {
+  "id": "W04",
+  "category": "value_rank",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "2024年青岛啤酒的ROE与行业中位数相比处于什么位置？",
+  "source": "开发题库 intent_benchmark_m2_50 M2_PC05",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "rule",
+  "parse_rule": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "company_code": "600600",
+    "industry": "酒、饮料和精制茶制造业",
+    "metric": "roe",
+    "order": "desc",
+    "sample": "c15",
+    "task": "peer_compare",
+    "year": 2024
+   },
+   "parent_plan_id": "PL_385aa5587202",
+   "diff": [
+    {
+     "field": "company_code",
+     "new": "600600",
+     "old": "600809"
+    },
+    {
+     "field": "metric",
+     "new": "roe",
+     "old": "net_margin"
+    }
+   ],
+   "same_universe": false,
+   "mode": "rule",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "0cc33d51e0bf3531",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "company_code": "600600",
+     "industry": "酒、饮料和精制茶制造业",
+     "metric": "roe",
+     "order": "desc",
+     "sample": "c15",
+     "task": "peer_compare",
+     "year": 2024
+    },
+    "groups": [
+     {
+      "company_code": "600600",
+      "diff_vs_median": 3.3587856611792897,
+      "diff_vs_median_fraction": "9326896032307300446269579448667600/2776865502347229701123139843550647",
+      "formula": "100 * parent_profit[t] / ((parent_equity[t-1] + parent_equity[t]) / 2)",
+      "low_sample_warning": false,
+      "matched": 1,
+      "median": 12.019003797487278,
+      "median_fraction": "590607646130887558481600/49139484110518496877729",
+      "metric_id": "roe",
+      "n": 36,
+      "order": "desc",
+      "percentile": 56.94444444444444,
+      "percentile_fraction": "1025/18",
+      "q1": 3.470487101760953,
+      "q1_fraction": "24924328272200795137862/7181795391071757848957",
+      "q3": 21.245519213639195,
+      "q3_fraction": "830372418567175487796325/39084590506693434429504",
+      "rank": 16,
+      "rate": 0.027777777777777776,
+      "scope_note": "排名仅适用于本次同业快照中的有效样本（含目标公司，按未舍入精确分数排序）",
+      "target_available": true,
+      "target_fraction": "868996771600/56509862743",
+      "target_name": "青岛啤酒",
+      "target_value": 15.377789458666568,
+      "tie_count": 1,
+      "unit": "%",
+      "zh_name": "净资产收益率（ROE）"
+     }
+    ],
+    "records": [
+     {
+      "code": "600132",
+      "is_target": false,
+      "metric_fraction": "11145930435800/166271044179",
+      "metric_value": 67.03470523587251,
+      "name": "重庆啤酒",
+      "observed": false,
+      "percentile": 98.61111111111111,
+      "percentile_fraction": "1775/18",
+      "rank": 1,
+      "tie_count": 1
+     },
+     {
+      "code": "600809",
+      "is_target": false,
+      "metric_fraction": "244857686475400/6259073832861",
+      "metric_value": 39.12043427094012,
+      "name": "山西汾酒",
+      "observed": false,
+      "percentile": 95.83333333333333,
+      "percentile_fraction": "575/6",
+      "rank": 2,
+      "tie_count": 1
+     },
+     {
+      "code": "600519",
+      "is_target": false,
+      "metric_fraction": "172456292843240/4487745560069",
+      "metric_value": 38.42826883451664,
+      "name": "贵州茅台",
+      "observed": false,
+      "percentile": 93.05555555555556,
+      "percentile_fraction": "1675/18",
+      "rank": 3,
+      "tie_count": 1
+     },
+     {
+      "code": "000568",
+      "is_target": false,
+      "metric_fraction": "53891945904040/1775598220967",
+      "metric_value": 30.351430446179524,
+      "name": "泸州老窖",
+      "observed": false,
+      "percentile": 90.27777777777777,
+      "percentile_fraction": "1625/18",
+      "rank": 4,
+      "tie_count": 1
+     },
+     {
+      "code": "603198",
+      "is_target": false,
+      "metric_fraction": "25892701507600/917352565189",
+      "metric_value": 28.22546367684205,
+      "name": "迎驾贡酒",
+      "observed": false,
+      "percentile": 87.5,
+      "percentile_fraction": "175/2",
+      "rank": 5,
+      "tie_count": 1
+     },
+     {
+      "code": "600779",
+      "is_target": false,
+      "metric_fraction": "1676286221750/59888207933",
+      "metric_value": 27.990255170522836,
+      "name": "水井坊",
+      "observed": false,
+      "percentile": 84.72222222222223,
+      "percentile_fraction": "1525/18",
+      "rank": 6,
+      "tie_count": 1
+     },
+     {
+      "code": "000858",
+      "is_target": false,
+      "metric_fraction": "39816465667475/1642772019103",
+      "metric_value": 24.237365382699856,
+      "name": "五粮液",
+      "observed": false,
+      "percentile": 81.94444444444444,
+      "percentile_fraction": "1475/18",
+      "rank": 7,
+      "tie_count": 1
+     },
+     {
+      "code": "000596",
+      "is_target": false,
+      "metric_fraction": "110345021462000/4618233338863",
+      "metric_value": 23.893340454115453,
+      "name": "古井贡酒",
+      "observed": false,
+      "percentile": 79.16666666666667,
+      "percentile_fraction": "475/6",
+      "rank": 8,
+      "tie_count": 1
+     },
+     {
+      "code": "603369",
+      "is_target": false,
+      "metric_fraction": "5686542114350/239503902639",
+      "metric_value": 23.74300398320116,
+      "name": "今世缘",
+      "observed": false,
+      "percentile": 76.38888888888889,
+      "percentile_fraction": "1375/18",
+      "rank": 9,
+      "tie_count": 1
+     },
+     {
+      "code": "000848",
+      "is_target": false,
+      "metric_fraction": "832799264025/40797446384",
+      "metric_value": 20.413024290451876,
+      "name": "承德露露",
+      "observed": false,
+      "percentile": 73.61111111111111,
+      "percentile_fraction": "1325/18",
+      "rank": 10,
+      "tie_count": 1
+     },
+     {
+      "code": "000995",
+      "is_target": false,
+      "metric_fraction": "22160270056/1093292831",
+      "metric_value": 20.26929055752676,
+      "name": "皇台酒业",
+      "observed": false,
+      "percentile": 70.83333333333333,
+      "percentile_fraction": "425/6",
+      "rank": 11,
+      "tie_count": 1
+     },
+     {
+      "code": "002568",
+      "is_target": false,
+      "metric_fraction": "14382847706600/873067837793",
+      "metric_value": 16.473917700322048,
+      "name": "百润股份",
+      "observed": false,
+      "percentile": 68.05555555555556,
+      "percentile_fraction": "1225/18",
+      "rank": 12,
+      "tie_count": 1
+     },
+     {
+      "code": "603156",
+      "is_target": false,
+      "metric_fraction": "17219878002900/1053269133059",
+      "metric_value": 16.348981910149085,
+      "name": "养元饮品",
+      "observed": false,
+      "percentile": 65.27777777777777,
+      "percentile_fraction": "1175/18",
+      "rank": 13,
+      "tie_count": 1
+     },
+     {
+      "code": "603589",
+      "is_target": false,
+      "metric_fraction": "8276373774750/506593415903",
+      "metric_value": 16.337310187889845,
+      "name": "口子窖",
+      "observed": false,
+      "percentile": 62.5,
+      "percentile_fraction": "125/2",
+      "rank": 14,
+      "tie_count": 1
+     },
+     {
+      "code": "600559",
+      "is_target": false,
+      "metric_fraction": "2623661642600/168599713481",
+      "metric_value": 15.561483400122553,
+      "name": "老白干酒",
+      "observed": false,
+      "percentile": 59.72222222222222,
+      "percentile_fraction": "1075/18",
+      "rank": 15,
+      "tie_count": 1
+     },
+     {
+      "code": "600600",
+      "is_target": true,
+      "metric_fraction": "868996771600/56509862743",
+      "metric_value": 15.377789458666568,
+      "name": "青岛啤酒",
+      "observed": true,
+      "percentile": 56.94444444444444,
+      "percentile_fraction": "1025/18",
+      "rank": 16,
+      "tie_count": 1
+     },
+     {
+      "code": "002304",
+      "is_target": false,
+      "metric_fraction": "26693554408480/2070535169477",
+      "metric_value": 12.892103839618706,
+      "name": "洋河股份",
+      "observed": false,
+      "percentile": 54.166666666666664,
+      "percentile_fraction": "325/6",
+      "rank": 17,
+      "tie_count": 1
+     },
+     {
+      "code": "600300",
+      "is_target": false,
+      "metric_fraction": "8222859722000/665031194649",
+      "metric_value": 12.364622574344024,
+      "name": "维维股份",
+      "observed": false,
+      "percentile": 51.388888888888886,
+      "percentile_fraction": "925/18",
+      "rank": 18,
+      "tie_count": 1
+     },
+     {
+      "code": "603919",
+      "is_target": false,
+      "metric_fraction": "7762969769200/665014454289",
+      "metric_value": 11.673385020630532,
+      "name": "金徽酒",
+      "observed": false,
+      "percentile": 48.611111111111114,
+      "percentile_fraction": "875/18",
+      "rank": 19,
+      "tie_count": 1
+     },
+     {
+      "code": "002461",
+      "is_target": false,
+      "metric_fraction": "2700910657100/341426730069",
+      "metric_value": 7.910659650327215,
+      "name": "珠江啤酒",
+      "observed": false,
+      "percentile": 45.833333333333336,
+      "percentile_fraction": "275/6",
+      "rank": 20,
+      "tie_count": 1
+     },
+     {
+      "code": "600197",
+      "is_target": false,
+      "metric_fraction": "1143180768960/153866699773",
+      "metric_value": 7.429682775067887,
+      "name": "伊力特",
+      "observed": false,
+      "percentile": 43.05555555555556,
+      "percentile_fraction": "775/18",
+      "rank": 21,
+      "tie_count": 1
+     },
+     {
+      "code": "000729",
+      "is_target": false,
+      "metric_fraction": "10556785392800/1423210933047",
+      "metric_value": 7.417583119740813,
+      "name": "燕京啤酒",
+      "observed": false,
+      "percentile": 40.27777777777778,
+      "percentile_fraction": "725/18",
+      "rank": 22,
+      "tie_count": 1
+     },
+     {
+      "code": "603711",
+      "is_target": false,
+      "metric_fraction": "2531915622700/342192164069",
+      "metric_value": 7.399104621780474,
+      "name": "香飘飘",
+      "observed": false,
+      "percentile": 37.5,
+      "percentile_fraction": "75/2",
+      "rank": 23,
+      "tie_count": 1
+     },
+     {
+      "code": "601579",
+      "is_target": false,
+      "metric_fraction": "122618261675/22978186197",
+      "metric_value": 5.3362898456714944,
+      "name": "会稽山",
+      "observed": false,
+      "percentile": 34.72222222222222,
+      "percentile_fraction": "625/18",
+      "rank": 24,
+      "tie_count": 1
+     },
+     {
+      "code": "600573",
+      "is_target": false,
+      "metric_fraction": "1296603883800/254535927143",
+      "metric_value": 5.093991635497331,
+      "name": "惠泉啤酒",
+      "observed": false,
+      "percentile": 31.944444444444443,
+      "percentile_fraction": "575/18",
+      "rank": 25,
+      "tie_count": 1
+     },
+     {
+      "code": "600702",
+      "is_target": false,
+      "metric_fraction": "6915490387200/1404470008141",
+      "metric_value": 4.923914606303026,
+      "name": "舍得酒业",
+      "observed": false,
+      "percentile": 29.166666666666668,
+      "percentile_fraction": "175/6",
+      "rank": 26,
+      "tie_count": 1
+     },
+     {
+      "code": "600059",
+      "is_target": false,
+      "metric_fraction": "54817919376/15616419877",
+      "metric_value": 3.5102744295916577,
+      "name": "古越龙山",
+      "observed": false,
+      "percentile": 26.38888888888889,
+      "percentile_fraction": "475/18",
+      "rank": 27,
+      "tie_count": 1
+     },
+     {
+      "code": "000860",
+      "is_target": false,
+      "metric_fraction": "1541140358600/459887442041",
+      "metric_value": 3.351125118268839,
+      "name": "顺鑫农业",
+      "observed": false,
+      "percentile": 23.61111111111111,
+      "percentile_fraction": "425/18",
+      "rank": 28,
+      "tie_count": 1
+     },
+     {
+      "code": "000869",
+      "is_target": false,
+      "metric_fraction": "61042199800/21460709407",
+      "metric_value": 2.844370083129191,
+      "name": "张裕A",
+      "observed": false,
+      "percentile": 20.833333333333332,
+      "percentile_fraction": "125/6",
+      "rank": 29,
+      "tie_count": 1
+     },
+     {
+      "code": "603779",
+      "is_target": false,
+      "metric_fraction": "205231617400/111342921769",
+      "metric_value": 1.8432390145624902,
+      "name": "威龙股份",
+      "observed": false,
+      "percentile": 18.055555555555557,
+      "percentile_fraction": "325/18",
+      "rank": 30,
+      "tie_count": 1
+     },
+     {
+      "code": "002646",
+      "is_target": false,
+      "metric_fraction": "52669175875/35225962241",
+      "metric_value": 1.4951806146461373,
+      "name": "天佑德酒",
+      "observed": false,
+      "percentile": 15.277777777777779,
+      "percentile_fraction": "275/18",
+      "rank": 31,
+      "tie_count": 1
+     },
+     {
+      "code": "600189",
+      "is_target": false,
+      "metric_fraction": "122824651400/240426150201",
+      "metric_value": 0.5108622805685517,
+      "name": "泉阳泉",
+      "observed": false,
+      "percentile": 12.5,
+      "percentile_fraction": "25/2",
+      "rank": 32,
+      "tie_count": 1
+     },
+     {
+      "code": "000799",
+      "is_target": false,
+      "metric_fraction": "249865788200/824575690481",
+      "metric_value": 0.3030234714465639,
+      "name": "酒鬼酒",
+      "observed": false,
+      "percentile": 9.722222222222221,
+      "percentile_fraction": "175/18",
+      "rank": 33,
+      "tie_count": 1
+     },
+     {
+      "code": "600616",
+      "is_target": false,
+      "metric_fraction": "3600869025/12371320513",
+      "metric_value": 0.2910658584276548,
+      "name": "金枫酒业",
+      "observed": false,
+      "percentile": 6.944444444444445,
+      "percentile_fraction": "125/18",
+      "rank": 34,
+      "tie_count": 1
+     },
+     {
+      "code": "600199",
+      "is_target": false,
+      "metric_fraction": "-5151792458000/469114571993",
+      "metric_value": -10.981949326606877,
+      "name": "金种子酒",
+      "observed": false,
+      "percentile": 4.166666666666667,
+      "percentile_fraction": "25/6",
+      "rank": 35,
+      "tie_count": 1
+     },
+     {
+      "code": "000929",
+      "is_target": false,
+      "metric_fraction": "-1997399084600/107267127151",
+      "metric_value": -18.620794064786132,
+      "name": "兰州黄河",
+      "observed": false,
+      "percentile": 1.3888888888888888,
+      "percentile_fraction": "25/18",
+      "rank": 36,
+      "tie_count": 1
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "a71d6042de5cc0f4",
+   "moved_companies": [
+    {
+     "code": "600600",
+     "from_observed": false,
+     "name": "青岛啤酒",
+     "to_observed": true
+    },
+    {
+     "code": "600809",
+     "from_observed": true,
+     "name": "山西汾酒",
+     "to_observed": false
+    }
+   ],
+   "universe_changes": {
+    "added": [],
+    "removed": []
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_3b37e6a7b6cc",
+    "call_id": "CL_c5f5ad7bd594",
+    "result_id": "RS_0a11f5473763",
+    "member_count": 36
+   },
+   "origin": "user",
+   "summary_zh": "在 2024 年酒、饮料和精制茶制造业同业中，按净资产收益率（ROE）降序计算企业 `600600` 的行业排名、分位数与中位数对比。",
+   "step_comparison": {
+    "version": "f1-step-compare-v2",
+    "task": "peer_compare",
+    "changed_fields": [
+     "company_code",
+     "metric"
+    ],
+    "base_label": "山西汾酒 · 销售净利率",
+    "target_label": "青岛啤酒 · 净资产收益率（ROE）",
+    "base_result_id": "RS_e3144d1d883c",
+    "target_result_id": "RS_0a11f5473763",
+    "snapshot_id": "4b7984eb2d8bd4fa",
+    "summary_zh": "青岛啤酒按山西汾酒 · 销售净利率排第 5 位，按青岛啤酒 · 净资产收益率（ROE）排第 16 位（共 36 家）。不同指标的数值不能直接相减，只比较排名。",
+    "items": [
+     {
+      "label": "行业排名",
+      "unit": "rank",
+      "kind": "rank",
+      "base": 5,
+      "base_fraction": "5/1",
+      "target": 16,
+      "target_fraction": "16/1",
+      "delta": 11,
+      "delta_fraction": "11/1",
+      "base_total": 36,
+      "target_total": 36
+     },
+     {
+      "label": "百分位",
+      "unit": "",
+      "kind": "number",
+      "base": 87.5,
+      "base_fraction": "175/2",
+      "target": 56.94444444444444,
+      "target_fraction": "1025/18",
+      "delta": -30.555555555555557,
+      "delta_fraction": "-275/9"
+     }
+    ],
+    "method": "两步结果中存储的精确分数直接相减，仅在展示时四舍五入"
+   }
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "peer_headline",
+     "peer_stats",
+     "rank_strip",
+     "peer_notes"
+    ],
+    "detail": [
+     "peer_table",
+     "excluded"
+    ]
+   },
+   "summary": "2024 年 青岛啤酒 的净资产收益率（ROE）为 15.38%，在 36 家同业中（从高到低）排第 16 位；行业中位数为 12.02%，青岛啤酒比中位数高 3.36 个百分点。\n同业排名\n16 / 36\n数值越大越靠前\n百分位\n56.9\n0–100，数值越高百分位越高\n行业中位数\n12.02%\n与中位数差 +3.36 个百分点\n四分位区间\n3.5 – 21.2\n中间 50% 公司的范围\n[图：净资产收益率（ROE）同业分布]\n青岛啤酒 15.38%目标公司 同业公司 中间 50%（四分位区间）\n排名仅适用于本次同业快照中的有效样本（含目标公司，按未舍入精确分数排序）",
+   "detail": "同业排名明细排名 公司 净资产收益率（ROE） 百分位\n1 重庆啤酒600132 67.03% 98.6\n2 山西汾酒600809 39.12% 95.8\n3 贵州茅台600519 38.43% 93.1\n4 泸州老窖000568 30.35% 90.3\n5 迎驾贡酒603198 28.23% 87.5\n6 水井坊600779 27.99% 84.7\n7 五粮液000858 24.24% 81.9\n8 古井贡酒000596 23.89% 79.2\n9 今世缘603369 23.74% 76.4\n10 承德露露000848 20.41% 73.6\n11 皇台酒业000995 20.27% 70.8\n12 百润股份002568 16.47% 68.1\n13 养元饮品603156 16.35% 65.3\n14 口子窖603589 16.34% 62.5\n15 老白干酒600559 15.56% 59.7\n16 青岛啤酒600600目标 15.38% 56.9\n17 洋河股份002304 12.89% 54.2\n18 维维股份600300 12.36% 51.4\n19 金徽酒603919 11.67% 48.6\n20 珠江啤酒002461 7.91% 45.8\n21 伊力特600197 7.43% 43.1\n22 燕京啤酒000729 7.42% 40.3\n23 香飘飘603711 7.40% 37.5\n24 会稽山601579 5.34% 34.7\n25 惠泉啤酒600573 5.09% 31.9\n26 舍得酒业600702 4.92% 29.2\n27 古越龙山600059 3.51% 26.4\n28 顺鑫农业000860 3.35% 23.6\n29 张裕A000869 2.84% 20.8\n30 威龙股份603779 1.84% 18.1\n31 天佑德酒002646 1.50% 15.3\n32 泉阳泉600189 0.51% 12.5\n33 酒鬼酒000799 0.30% 9.7\n34 金枫酒业600616 0.29% 6.9\n35 金种子酒600199 -10.98% 4.2\n36 兰州黄河000929 -18.62% 1.4"
+  }
+ }
+}

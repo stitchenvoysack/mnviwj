@@ -1,0 +1,98 @@
+{
+  "alternative_perspective_evidence": [],
+  "budget": {
+    "max_calls": 12,
+    "remaining_calls": 12,
+    "used_calls": 0
+  },
+  "contrary_evidence": [],
+  "created_at": "2026-12-21T09:54:24.101469",
+  "degraded_mode": false,
+  "failed_checks": [],
+  "inconclusive_evidence": [],
+  "mandatory_checks": {
+    "batch_no": 1,
+    "checks": [
+      {
+        "check_id": "compare_threshold_ge_10",
+        "check_type": "mandatory_threshold_sensitivity",
+        "details": {
+          "comparison_status": "compared",
+          "empty_group": false,
+          "group_diff_pp": 0.0,
+          "moved_companies": [
+            {
+              "code": "003",
+              "from_observed": true,
+              "name": "丙",
+              "to_observed": false
+            }
+          ],
+          "threshold_pp": 10
+        },
+        "plan_id": "PL_9057faba84f3",
+        "reason": "门槛调整为 >= 10",
+        "reason_code": "threshold_adjusted",
+        "ref_result_id": "RS_eb6918f29f90",
+        "result_id": "RS_aad1912671fb",
+        "status": "completed",
+        "summary_zh": "门槛 ≥ 10：组间差 +0.00 pp，换组 1 家",
+        "task_id": "compare"
+      },
+      {
+        "check_id": "compare_threshold_ge_20",
+        "check_type": "mandatory_threshold_sensitivity",
+        "details": {
+          "comparison_status": "compared",
+          "empty_group": false,
+          "group_diff_pp": 60.0,
+          "moved_companies": [
+            {
+              "code": "002",
+              "from_observed": true,
+              "name": "乙",
+              "to_observed": false
+            },
+            {
+              "code": "003",
+              "from_observed": true,
+              "name": "丙",
+              "to_observed": false
+            }
+          ],
+          "threshold_pp": 20
+        },
+        "plan_id": "PL_796574c7e09a",
+        "reason": "门槛调整为 >= 20",
+        "reason_code": "threshold_adjusted",
+        "ref_result_id": "RS_eb6918f29f90",
+        "result_id": "RS_072aac71e528",
+        "status": "completed",
+        "summary_zh": "门槛 ≥ 20：组间差 +60.00 pp，换组 2 家",
+        "task_id": "compare"
+      }
+    ],
+    "checks_version": "a4-mandatory-v1",
+    "completed_count": 2,
+    "failed_count": 0,
+    "next_round_no": 4,
+    "primary_plan_id": "PL_652ecdaf4da8",
+    "primary_result_id": "RS_eb6918f29f90",
+    "reused_existing": false,
+    "run_id": "MC_1735bf9ee6ce",
+    "skipped_count": 0,
+    "task_id": "compare"
+  },
+  "primary_plan_id": "PL_652ecdaf4da8",
+  "primary_result_id": "RS_eb6918f29f90",
+  "run_id": "AR_bb2d85ccc653",
+  "run_mode": "mandatory_only",
+  "session_id": "fixture",
+  "skipped_checks": [],
+  "snapshot_id": "f304def328e85a9c",
+  "steps": [],
+  "stop_explanation": "已完成当前结果的必跑稳健性检查（未启用模型探索）。",
+  "stop_reason": "mandatory_checks_completed",
+  "study_id": "ST_a98b8a7d5d44",
+  "supporting_evidence": []
+}

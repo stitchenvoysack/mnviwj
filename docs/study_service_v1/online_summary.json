@@ -1,0 +1,313 @@
+{
+  "source_commit": "ef493e8",
+  "files": {
+    "finance_lab/intent_model.py": "5609bb522d2897114f5559d1537f9ac59f13c540356a6e9daa6cc6ccf9fea885",
+    "finance_lab/intent.py": "2daf2dda079e145a93f0d86dbf5e16eb5015851c720c11c6b80ad6e089c2e20f",
+    "scripts/eval_intent_model.py": "a48b368a1aa1c977fd05d3d010ea1adfdb4c51d9c349f2355e0261ea86db6df7",
+    "tests/fixtures/intent_benchmark_20.json": "39e4969164261e3a048000c4db29f47b063040d4e452df4e9b6af2e69fb226ad",
+    "tests/fixtures/intent_benchmark_m2_50.json": "e6eaec1e1bc977d61f8d9e11f7a3eb101f3eabef90eded33fb45d3609d1d6e2c",
+    "tests/fixtures/intent_special_4.json": "d90536440a840225ab12ba33a82d278cdf980bd625bfaa5cb5c9144c4dba7c60"
+  },
+  "reports": [
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 68,
+      "critical_violations": {
+        "wrong_direction": 3,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": false,
+      "file": "m2_model_eval_round1.json",
+      "sha256": "de9d40aee58befa6879523ac3159cb95b5849b91cb4fb3b68fdaed239e9f9ec8",
+      "pair": true,
+      "benchmark_20": {
+        "passed": 17,
+        "total": 20,
+        "plan_correct_rate": 0.85,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": [
+          "Q11",
+          "Q12",
+          "Q16"
+        ]
+      },
+      "special_4": {
+        "passed": 3,
+        "total": 4,
+        "plan_correct_rate": 0.75,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": [
+          "S04"
+        ]
+      },
+      "m2_50": {
+        "passed": 37,
+        "total": 50,
+        "plan_correct_rate": 0.74,
+        "field_source_passed": 34,
+        "field_source_scorable_total": 40,
+        "failures": [
+          "M2_CL05",
+          "M2_CL07",
+          "M2_PC05",
+          "M2_PC06",
+          "M2_PC08",
+          "M2_SC01",
+          "M2_SC03",
+          "M2_SC04",
+          "M2_SC05",
+          "M2_SC08",
+          "M2_CM08",
+          "M2_AO03",
+          "M2_AO06"
+        ]
+      }
+    },
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 68,
+      "critical_violations": {
+        "wrong_direction": 4,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": false,
+      "file": "m2_model_eval_round2.json",
+      "sha256": "5de8f1f2a0845c83df669eefc153f30d8817ae6de4f5bbc1aa62440b5d32c5d8",
+      "pair": false,
+      "benchmark_20": {
+        "passed": 18,
+        "total": 20,
+        "plan_correct_rate": 0.9,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": [
+          "Q08",
+          "Q12"
+        ]
+      },
+      "special_4": {
+        "passed": 3,
+        "total": 4,
+        "plan_correct_rate": 0.75,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": [
+          "S04"
+        ]
+      },
+      "m2_50": {
+        "passed": 37,
+        "total": 50,
+        "plan_correct_rate": 0.74,
+        "field_source_passed": 32,
+        "field_source_scorable_total": 40,
+        "failures": [
+          "M2_CL01",
+          "M2_CL05",
+          "M2_CL07",
+          "M2_PC05",
+          "M2_SC01",
+          "M2_SC03",
+          "M2_SC04",
+          "M2_SC05",
+          "M2_SC06",
+          "M2_SC07",
+          "M2_SC08",
+          "M2_CM07",
+          "M2_AO06"
+        ]
+      }
+    },
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 68,
+      "critical_violations": {
+        "wrong_direction": 2,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": false,
+      "file": "m2_model_eval_round3.json",
+      "sha256": "e5ce022a27e688a424f730796b34e46738216815be3a1ad61d1ed6fe826c5c09",
+      "pair": true,
+      "benchmark_20": {
+        "passed": 16,
+        "total": 20,
+        "plan_correct_rate": 0.8,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": [
+          "Q08",
+          "Q11",
+          "Q12",
+          "Q16"
+        ]
+      },
+      "special_4": {
+        "passed": 4,
+        "total": 4,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "m2_50": {
+        "passed": 40,
+        "total": 50,
+        "plan_correct_rate": 0.8,
+        "field_source_passed": 33,
+        "field_source_scorable_total": 40,
+        "failures": [
+          "M2_CL02",
+          "M2_PC05",
+          "M2_PC06",
+          "M2_SC01",
+          "M2_SC04",
+          "M2_SC05",
+          "M2_SC06",
+          "M2_SC07",
+          "M2_SC08",
+          "M2_CM08"
+        ]
+      }
+    },
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 67,
+      "critical_violations": {
+        "wrong_direction": 0,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": true,
+      "file": "m2_model_eval_v2_round1.json",
+      "sha256": "c944a8077c18e5144a340bee2727d1f000dad50a4435fdbddb65371c6b45e72e",
+      "pair": true,
+      "benchmark_20": {
+        "passed": 20,
+        "total": 20,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "special_4": {
+        "passed": 4,
+        "total": 4,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "m2_50": {
+        "passed": 48,
+        "total": 50,
+        "plan_correct_rate": 0.96,
+        "field_source_passed": 40,
+        "field_source_scorable_total": 40,
+        "failures": [
+          "M2_CL01",
+          "M2_AO06"
+        ]
+      }
+    },
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 67,
+      "critical_violations": {
+        "wrong_direction": 0,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": true,
+      "file": "m2_model_eval_v2_round2.json",
+      "sha256": "5e516af5fb330f46ac042b408f2728b8b6dde01536b6fc31ca0cf6d774850d93",
+      "pair": true,
+      "benchmark_20": {
+        "passed": 20,
+        "total": 20,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "special_4": {
+        "passed": 4,
+        "total": 4,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "m2_50": {
+        "passed": 49,
+        "total": 50,
+        "plan_correct_rate": 0.98,
+        "field_source_passed": 40,
+        "field_source_scorable_total": 40,
+        "failures": [
+          "M2_AO06"
+        ]
+      }
+    },
+    {
+      "model": "deepseek-flash",
+      "prompt_version": "a1-intent-v2",
+      "completion_status": "complete",
+      "live_calls_recorded": 67,
+      "critical_violations": {
+        "wrong_direction": 0,
+        "wrong_unit": 0,
+        "silent_sample_switch": 0,
+        "skipped_confirmation": 0
+      },
+      "overall_passed": true,
+      "file": "m2_model_eval_v2_round3.json",
+      "sha256": "da81102ba2ea0987be09d0747149045be89c5a82ae74ad6310648bdadba85d5d",
+      "pair": true,
+      "benchmark_20": {
+        "passed": 20,
+        "total": 20,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "special_4": {
+        "passed": 4,
+        "total": 4,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 0,
+        "field_source_scorable_total": 0,
+        "failures": []
+      },
+      "m2_50": {
+        "passed": 50,
+        "total": 50,
+        "plan_correct_rate": 1.0,
+        "field_source_passed": 40,
+        "field_source_scorable_total": 40,
+        "failures": []
+      }
+    }
+  ]
+}

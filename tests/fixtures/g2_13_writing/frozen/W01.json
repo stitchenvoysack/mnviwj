@@ -1,0 +1,155 @@
+{
+ "case": {
+  "id": "W01",
+  "category": "value_rank",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "山西汾酒2024年ROA是多少？",
+  "source": "开发题库 intent_benchmark_m2_50 M2_CL03",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "rule",
+  "parse_rule": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "company_code": "600809",
+    "industry": "酒、饮料和精制茶制造业",
+    "metrics": [
+     "roa"
+    ],
+    "sample": "c15",
+    "task": "company_lookup",
+    "year": 2024,
+    "years": [
+     2024
+    ]
+   },
+   "parent_plan_id": null,
+   "diff": [],
+   "same_universe": null,
+   "mode": "rule",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "305fa896c9a0bd3d",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "company_code": "600809",
+     "industry": "酒、饮料和精制茶制造业",
+     "metrics": [
+      "roa"
+     ],
+     "sample": "c15",
+     "task": "company_lookup",
+     "year": 2024,
+     "years": [
+      2024
+     ]
+    },
+    "groups": [
+     {
+      "available_points": 1,
+      "company_code": "600809",
+      "metrics_count": 1,
+      "missing_points": 0,
+      "n": 1,
+      "rate": 1,
+      "years_count": 1
+     }
+    ],
+    "records": [
+     {
+      "code": "600809",
+      "metric_fraction": "24506189251480/975910358837",
+      "metric_value": 25.11110680358411,
+      "metrics": {
+       "roa": {
+        "depends_on": [
+         "profit",
+         "assets"
+        ],
+        "formula": "200 * profit[t] / (assets[t-1] + assets[t])",
+        "metric_id": "roa",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "assets@2023": "4409583799519/100",
+           "assets@2024": "5349519788851/100",
+           "profit@2024": "612654731287/50"
+          },
+          "reason": null,
+          "value": 25.11110680358411,
+          "value_fraction": "24506189251480/975910358837",
+          "year": 2024
+         }
+        ],
+        "trend": null,
+        "unit": "%",
+        "zh_name": "总资产收益率（ROA）"
+       }
+      },
+      "name": "山西汾酒",
+      "observed": true,
+      "outcome_check": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "39a19f783a7f3b0b",
+   "moved_companies": [],
+   "universe_changes": {
+    "added": [],
+    "removed": []
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_45dffa5b942f",
+    "call_id": "CL_fb3e3f104695",
+    "result_id": "RS_1e51252b3987",
+    "member_count": 1
+   },
+   "origin": "user",
+   "summary_zh": "查询企业 `600809` 在 2024 年的总资产收益率（ROA）。"
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "lookup_headline",
+     "lookup_stats"
+    ],
+    "detail": [
+     "lookup_table"
+    ]
+   },
+   "summary": "山西汾酒 2024 年：总资产收益率（ROA） 25.11%。\n总资产收益率（ROA）\n25.11%\n2024 年\n只有一个年份的数据，看不出变化方向；可以追问更多年份，或和同行比较。",
+   "detail": "单公司指标逐年明细指标 2024 公式\n总资产收益率（ROA） 25.11% 200 × 净利润 ÷ (总资产（上年） + 总资产)"
+  }
+ }
+}

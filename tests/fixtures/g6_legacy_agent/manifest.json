@@ -1,0 +1,16 @@
+{
+  "continue_research": "covered by tests/test_g6_4b_continue_research.py using the current ResearchEngine path",
+  "full_report_replay_ok": true,
+  "full_report_sha256": "42d3466fedd29303e76e4da1f4cd5a448d136e2b3d24f3d62fb75611de6f7d36",
+  "primary_result_id": "RS_eb6918f29f90",
+  "report_replay_ok": true,
+  "report_sha256": "7c59aca52a0f623f9777c49ec95a20a5e42d9b9b6274e47a1161621b4b6ce479",
+  "scenarios": [
+    "cancelled",
+    "degraded",
+    "mandatory_only",
+    "model"
+  ],
+  "source": "built-in synthetic demo; MockAgent; no network",
+  "study_id": "ST_a98b8a7d5d44"
+}

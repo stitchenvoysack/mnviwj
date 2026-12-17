@@ -1,0 +1,1595 @@
+{
+  "study_id": "ST_cccb203f9531",
+  "snapshot_id": "4b7984eb2d8bd4fa",
+  "dataset_key": "c15",
+  "revision": 1,
+  "last_result_id": "RS_5d0216310c83",
+  "executions": [
+    {
+      "plan": {
+        "group_by": {
+          "metric": "ar_minus_revenue_growth_pp",
+          "op": "gt",
+          "threshold_pp": 0
+        },
+        "industry": "酒、饮料和精制茶制造业",
+        "outcome": {
+          "event": "decrease",
+          "horizon": 1,
+          "metric": "roa"
+        },
+        "sample": "c15",
+        "summary": "event_rate",
+        "task": "compare",
+        "year": 2023
+      },
+      "parent_plan_id": null,
+      "diff": [],
+      "same_universe": null,
+      "mode": "rule",
+      "model_version": null,
+      "prompt_version": null,
+      "confirmed": true,
+      "snapshot_id": "4b7984eb2d8bd4fa",
+      "result": {
+        "id": "89821e8386af279d",
+        "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+        "version": "0.1",
+        "params": {
+          "industry": "酒、饮料和精制茶制造业",
+          "op": "gt",
+          "threshold_pp": 0,
+          "year": 2023
+        },
+        "groups": [
+          {
+            "down": 8,
+            "n": 13,
+            "rate": 0.6153846153846154
+          },
+          {
+            "down": 13,
+            "n": 22,
+            "rate": 0.5909090909090909
+          }
+        ],
+        "records": [
+          {
+            "code": "000568",
+            "down": true,
+            "gap_pp": 173.6528475522004,
+            "name": "泸州老窖",
+            "next_roa_pct": 20.508813962150125,
+            "observed": true,
+            "roa_pct": 23.175213419667415
+          },
+          {
+            "code": "000596",
+            "down": false,
+            "gap_pp": -11.740272488097439,
+            "name": "古井贡酒",
+            "next_roa_pct": 15.028606875204414,
+            "observed": false,
+            "roa_pct": 14.495374769738783
+          },
+          {
+            "code": "000729",
+            "down": false,
+            "gap_pp": 1.227544004426512,
+            "name": "燕京啤酒",
+            "next_roa_pct": 5.966809557217548,
+            "observed": true,
+            "roa_pct": 4.077809411698591
+          },
+          {
+            "code": "000799",
+            "down": true,
+            "gap_pp": -38.86388531350198,
+            "name": "酒鬼酒",
+            "next_roa_pct": 0.23245675452164086,
+            "observed": false,
+            "roa_pct": 9.522871407470772
+          },
+          {
+            "code": "000848",
+            "down": true,
+            "gap_pp": -46.28923977186915,
+            "name": "承德露露",
+            "next_roa_pct": 15.187431542783818,
+            "observed": false,
+            "roa_pct": 15.963959373113866
+          },
+          {
+            "code": "000858",
+            "down": true,
+            "gap_pp": 6.926858341722255,
+            "name": "五粮液",
+            "next_roa_pct": 18.770059051280484,
+            "observed": true,
+            "roa_pct": 19.8091323361882
+          },
+          {
+            "code": "000860",
+            "down": false,
+            "gap_pp": 85.76581243961644,
+            "name": "顺鑫农业",
+            "next_roa_pct": 1.6628396331066102,
+            "observed": true,
+            "roa_pct": -1.6769511129543777
+          },
+          {
+            "code": "000869",
+            "down": true,
+            "gap_pp": -0.7959793429222266,
+            "name": "张裕A",
+            "next_roa_pct": 2.4312985141473176,
+            "observed": false,
+            "roa_pct": 3.968893935001772
+          },
+          {
+            "code": "000929",
+            "down": true,
+            "gap_pp": -66.6540358484483,
+            "name": "兰州黄河",
+            "next_roa_pct": -14.282543446966324,
+            "observed": false,
+            "roa_pct": -4.719219096211395
+          },
+          {
+            "code": "000995",
+            "down": false,
+            "gap_pp": -35.29201483407754,
+            "name": "皇台酒业",
+            "next_roa_pct": 5.643441434999811,
+            "observed": false,
+            "roa_pct": -3.0807540145858234
+          },
+          {
+            "code": "002304",
+            "down": true,
+            "gap_pp": -102.21927157756201,
+            "name": "洋河股份",
+            "next_roa_pct": 9.722290780167206,
+            "observed": false,
+            "roa_pct": 14.547614274067218
+          },
+          {
+            "code": "002461",
+            "down": false,
+            "gap_pp": 11.714774809613608,
+            "name": "珠江啤酒",
+            "next_roa_pct": 5.460988337945625,
+            "observed": true,
+            "roa_pct": 4.521240450758444
+          },
+          {
+            "code": "002568",
+            "down": true,
+            "gap_pp": 43.85753824144064,
+            "name": "百润股份",
+            "next_roa_pct": 9.406923399671063,
+            "observed": true,
+            "roa_pct": 11.889955883991163
+          },
+          {
+            "code": "002646",
+            "down": true,
+            "gap_pp": -34.586622586685614,
+            "name": "天佑德酒",
+            "next_roa_pct": 1.2639985366632605,
+            "observed": false,
+            "roa_pct": 2.8455742588429223
+          },
+          {
+            "code": "600059",
+            "down": true,
+            "gap_pp": 8.867879026968723,
+            "name": "古越龙山",
+            "next_roa_pct": 3.0024161686249795,
+            "observed": true,
+            "roa_pct": 6.05383832561419
+          },
+          {
+            "code": "600132",
+            "down": true,
+            "gap_pp": -6.874458590604643,
+            "name": "重庆啤酒",
+            "next_roa_pct": 19.26231032311953,
+            "observed": false,
+            "roa_pct": 21.79323838696487
+          },
+          {
+            "code": "600189",
+            "down": false,
+            "gap_pp": 15.164561003590979,
+            "name": "泉阳泉",
+            "next_roa_pct": 0.804892432189972,
+            "observed": true,
+            "roa_pct": -9.351906446671757
+          },
+          {
+            "code": "600197",
+            "down": true,
+            "gap_pp": -58.17243291191355,
+            "name": "伊力特",
+            "next_roa_pct": 5.762919743629109,
+            "observed": false,
+            "roa_pct": 7.184204043081923
+          },
+          {
+            "code": "600199",
+            "down": true,
+            "gap_pp": 59.50348874833929,
+            "name": "金种子酒",
+            "next_roa_pct": -7.707303231958116,
+            "observed": true,
+            "roa_pct": -0.5737050002618671
+          },
+          {
+            "code": "600300",
+            "down": false,
+            "gap_pp": -40.82829241841165,
+            "name": "维维股份",
+            "next_roa_pct": 8.979874474525179,
+            "observed": false,
+            "roa_pct": 4.319727011910675
+          },
+          {
+            "code": "600519",
+            "down": false,
+            "gap_pp": 169.34360123532707,
+            "name": "贵州茅台",
+            "next_roa_pct": 31.255358411094555,
+            "observed": true,
+            "roa_pct": 29.408727157401024
+          },
+          {
+            "code": "600559",
+            "down": false,
+            "gap_pp": -51.33882164060524,
+            "name": "老白干酒",
+            "next_roa_pct": 8.236136683011505,
+            "observed": false,
+            "roa_pct": 7.2312955521976106
+          },
+          {
+            "code": "600600",
+            "down": false,
+            "gap_pp": -21.546655287512834,
+            "name": "青岛啤酒",
+            "next_roa_pct": 8.923197118237171,
+            "observed": false,
+            "roa_pct": 8.73415462502244
+          },
+          {
+            "code": "600616",
+            "down": true,
+            "gap_pp": 3.9098895285810835,
+            "name": "金枫酒业",
+            "next_roa_pct": 0.19916940758809118,
+            "observed": true,
+            "roa_pct": 4.5472354229429985
+          },
+          {
+            "code": "600702",
+            "down": true,
+            "gap_pp": 5.438127471206544,
+            "name": "舍得酒业",
+            "next_roa_pct": 2.9699815841588206,
+            "observed": true,
+            "roa_pct": 16.925828387439502
+          },
+          {
+            "code": "600779",
+            "down": true,
+            "gap_pp": -42.50587012685563,
+            "name": "水井坊",
+            "next_roa_pct": 15.24099965533056,
+            "observed": false,
+            "roa_pct": 16.40080771250559
+          },
+          {
+            "code": "600809",
+            "down": true,
+            "gap_pp": -79.22657584987475,
+            "name": "山西汾酒",
+            "next_roa_pct": 25.11110680358411,
+            "observed": false,
+            "roa_pct": 25.8918137563239
+          },
+          {
+            "code": "601579",
+            "down": false,
+            "gap_pp": -33.90303035713564,
+            "name": "会稽山",
+            "next_roa_pct": 4.344079871595721,
+            "observed": false,
+            "roa_pct": 3.702726909847221
+          },
+          {
+            "code": "603156",
+            "down": false,
+            "gap_pp": -66.70236531318251,
+            "name": "养元饮品",
+            "next_roa_pct": 11.500575475496733,
+            "observed": false,
+            "roa_pct": 9.4108652513429
+          },
+          {
+            "code": "603198",
+            "down": true,
+            "gap_pp": -3.0889004264961586,
+            "name": "迎驾贡酒",
+            "next_roa_pct": 20.533663668735652,
+            "observed": false,
+            "roa_pct": 20.850230514226244
+          },
+          {
+            "code": "603369",
+            "down": true,
+            "gap_pp": -24.174152843263492,
+            "name": "今世缘",
+            "next_roa_pct": 14.882162747976626,
+            "observed": false,
+            "roa_pct": 15.753326664650245
+          },
+          {
+            "code": "603589",
+            "down": true,
+            "gap_pp": 49.702822558712604,
+            "name": "口子窖",
+            "next_roa_pct": 12.639852689683272,
+            "observed": true,
+            "roa_pct": 14.319600662796166
+          },
+          {
+            "code": "603711",
+            "down": true,
+            "gap_pp": -8.913541434114757,
+            "name": "香飘飘",
+            "next_roa_pct": 4.993674879712345,
+            "observed": false,
+            "roa_pct": 5.443453604226216
+          },
+          {
+            "code": "603779",
+            "down": false,
+            "gap_pp": -53.05404340564516,
+            "name": "威龙股份",
+            "next_roa_pct": 0.9207471477808693,
+            "observed": false,
+            "roa_pct": -12.003050378311682
+          },
+          {
+            "code": "603919",
+            "down": false,
+            "gap_pp": -15.842393700728325,
+            "name": "金徽酒",
+            "next_roa_pct": 8.44850043380115,
+            "observed": false,
+            "roa_pct": 7.592242791551438
+          }
+        ],
+        "excluded": {
+          "600573": "缺相邻年份或必要字段"
+        }
+      },
+      "universe_digest": "b56a5c4af17032bb",
+      "moved_companies": [],
+      "universe_changes": {
+        "added": [],
+        "removed": []
+      },
+      "group_diff_pp": 2.4475524475524475,
+      "exclude_codes": [],
+      "e1": {
+        "study_id": "ST_cccb203f9531",
+        "plan_id": "PL_614d177aa705",
+        "call_id": "CL_7c3518722464",
+        "result_id": "RS_5d0216310c83",
+        "member_count": 36
+      }
+    },
+    {
+      "plan": {
+        "group_by": {
+          "metric": "ar_minus_revenue_growth_pp",
+          "op": "ge",
+          "threshold_pp": 10
+        },
+        "industry": "酒、饮料和精制茶制造业",
+        "outcome": {
+          "event": "decrease",
+          "horizon": 1,
+          "metric": "roa"
+        },
+        "sample": "c15",
+        "summary": "event_rate",
+        "task": "compare",
+        "year": 2023
+      },
+      "parent_plan_id": "PL_614d177aa705",
+      "diff": [],
+      "same_universe": null,
+      "mode": "tool",
+      "model_version": null,
+      "prompt_version": null,
+      "confirmed": true,
+      "snapshot_id": "4b7984eb2d8bd4fa",
+      "result": {
+        "id": "1e50412bb6652c1b",
+        "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+        "version": "0.1",
+        "params": {
+          "industry": "酒、饮料和精制茶制造业",
+          "op": "ge",
+          "threshold_pp": 10,
+          "year": 2023
+        },
+        "groups": [
+          {
+            "down": 4,
+            "n": 8,
+            "rate": 0.5
+          },
+          {
+            "down": 17,
+            "n": 27,
+            "rate": 0.6296296296296297
+          }
+        ],
+        "records": [
+          {
+            "code": "000568",
+            "down": true,
+            "gap_pp": 173.6528475522004,
+            "name": "泸州老窖",
+            "next_roa_pct": 20.508813962150125,
+            "observed": true,
+            "roa_pct": 23.175213419667415
+          },
+          {
+            "code": "000596",
+            "down": false,
+            "gap_pp": -11.740272488097439,
+            "name": "古井贡酒",
+            "next_roa_pct": 15.028606875204414,
+            "observed": false,
+            "roa_pct": 14.495374769738783
+          },
+          {
+            "code": "000729",
+            "down": false,
+            "gap_pp": 1.227544004426512,
+            "name": "燕京啤酒",
+            "next_roa_pct": 5.966809557217548,
+            "observed": false,
+            "roa_pct": 4.077809411698591
+          },
+          {
+            "code": "000799",
+            "down": true,
+            "gap_pp": -38.86388531350198,
+            "name": "酒鬼酒",
+            "next_roa_pct": 0.23245675452164086,
+            "observed": false,
+            "roa_pct": 9.522871407470772
+          },
+          {
+            "code": "000848",
+            "down": true,
+            "gap_pp": -46.28923977186915,
+            "name": "承德露露",
+            "next_roa_pct": 15.187431542783818,
+            "observed": false,
+            "roa_pct": 15.963959373113866
+          },
+          {
+            "code": "000858",
+            "down": true,
+            "gap_pp": 6.926858341722255,
+            "name": "五粮液",
+            "next_roa_pct": 18.770059051280484,
+            "observed": false,
+            "roa_pct": 19.8091323361882
+          },
+          {
+            "code": "000860",
+            "down": false,
+            "gap_pp": 85.76581243961644,
+            "name": "顺鑫农业",
+            "next_roa_pct": 1.6628396331066102,
+            "observed": true,
+            "roa_pct": -1.6769511129543777
+          },
+          {
+            "code": "000869",
+            "down": true,
+            "gap_pp": -0.7959793429222266,
+            "name": "张裕A",
+            "next_roa_pct": 2.4312985141473176,
+            "observed": false,
+            "roa_pct": 3.968893935001772
+          },
+          {
+            "code": "000929",
+            "down": true,
+            "gap_pp": -66.6540358484483,
+            "name": "兰州黄河",
+            "next_roa_pct": -14.282543446966324,
+            "observed": false,
+            "roa_pct": -4.719219096211395
+          },
+          {
+            "code": "000995",
+            "down": false,
+            "gap_pp": -35.29201483407754,
+            "name": "皇台酒业",
+            "next_roa_pct": 5.643441434999811,
+            "observed": false,
+            "roa_pct": -3.0807540145858234
+          },
+          {
+            "code": "002304",
+            "down": true,
+            "gap_pp": -102.21927157756201,
+            "name": "洋河股份",
+            "next_roa_pct": 9.722290780167206,
+            "observed": false,
+            "roa_pct": 14.547614274067218
+          },
+          {
+            "code": "002461",
+            "down": false,
+            "gap_pp": 11.714774809613608,
+            "name": "珠江啤酒",
+            "next_roa_pct": 5.460988337945625,
+            "observed": true,
+            "roa_pct": 4.521240450758444
+          },
+          {
+            "code": "002568",
+            "down": true,
+            "gap_pp": 43.85753824144064,
+            "name": "百润股份",
+            "next_roa_pct": 9.406923399671063,
+            "observed": true,
+            "roa_pct": 11.889955883991163
+          },
+          {
+            "code": "002646",
+            "down": true,
+            "gap_pp": -34.586622586685614,
+            "name": "天佑德酒",
+            "next_roa_pct": 1.2639985366632605,
+            "observed": false,
+            "roa_pct": 2.8455742588429223
+          },
+          {
+            "code": "600059",
+            "down": true,
+            "gap_pp": 8.867879026968723,
+            "name": "古越龙山",
+            "next_roa_pct": 3.0024161686249795,
+            "observed": false,
+            "roa_pct": 6.05383832561419
+          },
+          {
+            "code": "600132",
+            "down": true,
+            "gap_pp": -6.874458590604643,
+            "name": "重庆啤酒",
+            "next_roa_pct": 19.26231032311953,
+            "observed": false,
+            "roa_pct": 21.79323838696487
+          },
+          {
+            "code": "600189",
+            "down": false,
+            "gap_pp": 15.164561003590979,
+            "name": "泉阳泉",
+            "next_roa_pct": 0.804892432189972,
+            "observed": true,
+            "roa_pct": -9.351906446671757
+          },
+          {
+            "code": "600197",
+            "down": true,
+            "gap_pp": -58.17243291191355,
+            "name": "伊力特",
+            "next_roa_pct": 5.762919743629109,
+            "observed": false,
+            "roa_pct": 7.184204043081923
+          },
+          {
+            "code": "600199",
+            "down": true,
+            "gap_pp": 59.50348874833929,
+            "name": "金种子酒",
+            "next_roa_pct": -7.707303231958116,
+            "observed": true,
+            "roa_pct": -0.5737050002618671
+          },
+          {
+            "code": "600300",
+            "down": false,
+            "gap_pp": -40.82829241841165,
+            "name": "维维股份",
+            "next_roa_pct": 8.979874474525179,
+            "observed": false,
+            "roa_pct": 4.319727011910675
+          },
+          {
+            "code": "600519",
+            "down": false,
+            "gap_pp": 169.34360123532707,
+            "name": "贵州茅台",
+            "next_roa_pct": 31.255358411094555,
+            "observed": true,
+            "roa_pct": 29.408727157401024
+          },
+          {
+            "code": "600559",
+            "down": false,
+            "gap_pp": -51.33882164060524,
+            "name": "老白干酒",
+            "next_roa_pct": 8.236136683011505,
+            "observed": false,
+            "roa_pct": 7.2312955521976106
+          },
+          {
+            "code": "600600",
+            "down": false,
+            "gap_pp": -21.546655287512834,
+            "name": "青岛啤酒",
+            "next_roa_pct": 8.923197118237171,
+            "observed": false,
+            "roa_pct": 8.73415462502244
+          },
+          {
+            "code": "600616",
+            "down": true,
+            "gap_pp": 3.9098895285810835,
+            "name": "金枫酒业",
+            "next_roa_pct": 0.19916940758809118,
+            "observed": false,
+            "roa_pct": 4.5472354229429985
+          },
+          {
+            "code": "600702",
+            "down": true,
+            "gap_pp": 5.438127471206544,
+            "name": "舍得酒业",
+            "next_roa_pct": 2.9699815841588206,
+            "observed": false,
+            "roa_pct": 16.925828387439502
+          },
+          {
+            "code": "600779",
+            "down": true,
+            "gap_pp": -42.50587012685563,
+            "name": "水井坊",
+            "next_roa_pct": 15.24099965533056,
+            "observed": false,
+            "roa_pct": 16.40080771250559
+          },
+          {
+            "code": "600809",
+            "down": true,
+            "gap_pp": -79.22657584987475,
+            "name": "山西汾酒",
+            "next_roa_pct": 25.11110680358411,
+            "observed": false,
+            "roa_pct": 25.8918137563239
+          },
+          {
+            "code": "601579",
+            "down": false,
+            "gap_pp": -33.90303035713564,
+            "name": "会稽山",
+            "next_roa_pct": 4.344079871595721,
+            "observed": false,
+            "roa_pct": 3.702726909847221
+          },
+          {
+            "code": "603156",
+            "down": false,
+            "gap_pp": -66.70236531318251,
+            "name": "养元饮品",
+            "next_roa_pct": 11.500575475496733,
+            "observed": false,
+            "roa_pct": 9.4108652513429
+          },
+          {
+            "code": "603198",
+            "down": true,
+            "gap_pp": -3.0889004264961586,
+            "name": "迎驾贡酒",
+            "next_roa_pct": 20.533663668735652,
+            "observed": false,
+            "roa_pct": 20.850230514226244
+          },
+          {
+            "code": "603369",
+            "down": true,
+            "gap_pp": -24.174152843263492,
+            "name": "今世缘",
+            "next_roa_pct": 14.882162747976626,
+            "observed": false,
+            "roa_pct": 15.753326664650245
+          },
+          {
+            "code": "603589",
+            "down": true,
+            "gap_pp": 49.702822558712604,
+            "name": "口子窖",
+            "next_roa_pct": 12.639852689683272,
+            "observed": true,
+            "roa_pct": 14.319600662796166
+          },
+          {
+            "code": "603711",
+            "down": true,
+            "gap_pp": -8.913541434114757,
+            "name": "香飘飘",
+            "next_roa_pct": 4.993674879712345,
+            "observed": false,
+            "roa_pct": 5.443453604226216
+          },
+          {
+            "code": "603779",
+            "down": false,
+            "gap_pp": -53.05404340564516,
+            "name": "威龙股份",
+            "next_roa_pct": 0.9207471477808693,
+            "observed": false,
+            "roa_pct": -12.003050378311682
+          },
+          {
+            "code": "603919",
+            "down": false,
+            "gap_pp": -15.842393700728325,
+            "name": "金徽酒",
+            "next_roa_pct": 8.44850043380115,
+            "observed": false,
+            "roa_pct": 7.592242791551438
+          }
+        ],
+        "excluded": {
+          "600573": "缺相邻年份或必要字段"
+        }
+      },
+      "universe_digest": "b56a5c4af17032bb",
+      "moved_companies": [
+        {
+          "code": "000729",
+          "name": "燕京啤酒",
+          "from_observed": true,
+          "to_observed": false
+        },
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "from_observed": true,
+          "to_observed": false
+        },
+        {
+          "code": "600059",
+          "name": "古越龙山",
+          "from_observed": true,
+          "to_observed": false
+        },
+        {
+          "code": "600616",
+          "name": "金枫酒业",
+          "from_observed": true,
+          "to_observed": false
+        },
+        {
+          "code": "600702",
+          "name": "舍得酒业",
+          "from_observed": true,
+          "to_observed": false
+        }
+      ],
+      "universe_changes": {
+        "added": [],
+        "removed": []
+      },
+      "group_diff_pp": -12.962962962962964,
+      "exclude_codes": [],
+      "e1": {
+        "study_id": "ST_cccb203f9531",
+        "plan_id": "PL_ad02e29b8e44",
+        "call_id": "CL_61d2361c2458",
+        "result_id": "RS_7ae07f705ee2",
+        "member_count": 36
+      }
+    },
+    {
+      "plan": {
+        "group_by": {
+          "metric": "ar_minus_revenue_growth_pp",
+          "op": "ge",
+          "threshold_pp": 20
+        },
+        "industry": "酒、饮料和精制茶制造业",
+        "outcome": {
+          "event": "decrease",
+          "horizon": 1,
+          "metric": "roa"
+        },
+        "sample": "c15",
+        "summary": "event_rate",
+        "task": "compare",
+        "year": 2023
+      },
+      "parent_plan_id": "PL_614d177aa705",
+      "diff": [],
+      "same_universe": null,
+      "mode": "tool",
+      "model_version": null,
+      "prompt_version": null,
+      "confirmed": true,
+      "snapshot_id": "4b7984eb2d8bd4fa",
+      "result": {
+        "id": "e52154ca7d9b141d",
+        "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+        "version": "0.1",
+        "params": {
+          "industry": "酒、饮料和精制茶制造业",
+          "op": "ge",
+          "threshold_pp": 20,
+          "year": 2023
+        },
+        "groups": [
+          {
+            "down": 4,
+            "n": 6,
+            "rate": 0.6666666666666666
+          },
+          {
+            "down": 17,
+            "n": 29,
+            "rate": 0.5862068965517241
+          }
+        ],
+        "records": [
+          {
+            "code": "000568",
+            "down": true,
+            "gap_pp": 173.6528475522004,
+            "name": "泸州老窖",
+            "next_roa_pct": 20.508813962150125,
+            "observed": true,
+            "roa_pct": 23.175213419667415
+          },
+          {
+            "code": "000596",
+            "down": false,
+            "gap_pp": -11.740272488097439,
+            "name": "古井贡酒",
+            "next_roa_pct": 15.028606875204414,
+            "observed": false,
+            "roa_pct": 14.495374769738783
+          },
+          {
+            "code": "000729",
+            "down": false,
+            "gap_pp": 1.227544004426512,
+            "name": "燕京啤酒",
+            "next_roa_pct": 5.966809557217548,
+            "observed": false,
+            "roa_pct": 4.077809411698591
+          },
+          {
+            "code": "000799",
+            "down": true,
+            "gap_pp": -38.86388531350198,
+            "name": "酒鬼酒",
+            "next_roa_pct": 0.23245675452164086,
+            "observed": false,
+            "roa_pct": 9.522871407470772
+          },
+          {
+            "code": "000848",
+            "down": true,
+            "gap_pp": -46.28923977186915,
+            "name": "承德露露",
+            "next_roa_pct": 15.187431542783818,
+            "observed": false,
+            "roa_pct": 15.963959373113866
+          },
+          {
+            "code": "000858",
+            "down": true,
+            "gap_pp": 6.926858341722255,
+            "name": "五粮液",
+            "next_roa_pct": 18.770059051280484,
+            "observed": false,
+            "roa_pct": 19.8091323361882
+          },
+          {
+            "code": "000860",
+            "down": false,
+            "gap_pp": 85.76581243961644,
+            "name": "顺鑫农业",
+            "next_roa_pct": 1.6628396331066102,
+            "observed": true,
+            "roa_pct": -1.6769511129543777
+          },
+          {
+            "code": "000869",
+            "down": true,
+            "gap_pp": -0.7959793429222266,
+            "name": "张裕A",
+            "next_roa_pct": 2.4312985141473176,
+            "observed": false,
+            "roa_pct": 3.968893935001772
+          },
+          {
+            "code": "000929",
+            "down": true,
+            "gap_pp": -66.6540358484483,
+            "name": "兰州黄河",
+            "next_roa_pct": -14.282543446966324,
+            "observed": false,
+            "roa_pct": -4.719219096211395
+          },
+          {
+            "code": "000995",
+            "down": false,
+            "gap_pp": -35.29201483407754,
+            "name": "皇台酒业",
+            "next_roa_pct": 5.643441434999811,
+            "observed": false,
+            "roa_pct": -3.0807540145858234
+          },
+          {
+            "code": "002304",
+            "down": true,
+            "gap_pp": -102.21927157756201,
+            "name": "洋河股份",
+            "next_roa_pct": 9.722290780167206,
+            "observed": false,
+            "roa_pct": 14.547614274067218
+          },
+          {
+            "code": "002461",
+            "down": false,
+            "gap_pp": 11.714774809613608,
+            "name": "珠江啤酒",
+            "next_roa_pct": 5.460988337945625,
+            "observed": false,
+            "roa_pct": 4.521240450758444
+          },
+          {
+            "code": "002568",
+            "down": true,
+            "gap_pp": 43.85753824144064,
+            "name": "百润股份",
+            "next_roa_pct": 9.406923399671063,
+            "observed": true,
+            "roa_pct": 11.889955883991163
+          },
+          {
+            "code": "002646",
+            "down": true,
+            "gap_pp": -34.586622586685614,
+            "name": "天佑德酒",
+            "next_roa_pct": 1.2639985366632605,
+            "observed": false,
+            "roa_pct": 2.8455742588429223
+          },
+          {
+            "code": "600059",
+            "down": true,
+            "gap_pp": 8.867879026968723,
+            "name": "古越龙山",
+            "next_roa_pct": 3.0024161686249795,
+            "observed": false,
+            "roa_pct": 6.05383832561419
+          },
+          {
+            "code": "600132",
+            "down": true,
+            "gap_pp": -6.874458590604643,
+            "name": "重庆啤酒",
+            "next_roa_pct": 19.26231032311953,
+            "observed": false,
+            "roa_pct": 21.79323838696487
+          },
+          {
+            "code": "600189",
+            "down": false,
+            "gap_pp": 15.164561003590979,
+            "name": "泉阳泉",
+            "next_roa_pct": 0.804892432189972,
+            "observed": false,
+            "roa_pct": -9.351906446671757
+          },
+          {
+            "code": "600197",
+            "down": true,
+            "gap_pp": -58.17243291191355,
+            "name": "伊力特",
+            "next_roa_pct": 5.762919743629109,
+            "observed": false,
+            "roa_pct": 7.184204043081923
+          },
+          {
+            "code": "600199",
+            "down": true,
+            "gap_pp": 59.50348874833929,
+            "name": "金种子酒",
+            "next_roa_pct": -7.707303231958116,
+            "observed": true,
+            "roa_pct": -0.5737050002618671
+          },
+          {
+            "code": "600300",
+            "down": false,
+            "gap_pp": -40.82829241841165,
+            "name": "维维股份",
+            "next_roa_pct": 8.979874474525179,
+            "observed": false,
+            "roa_pct": 4.319727011910675
+          },
+          {
+            "code": "600519",
+            "down": false,
+            "gap_pp": 169.34360123532707,
+            "name": "贵州茅台",
+            "next_roa_pct": 31.255358411094555,
+            "observed": true,
+            "roa_pct": 29.408727157401024
+          },
+          {
+            "code": "600559",
+            "down": false,
+            "gap_pp": -51.33882164060524,
+            "name": "老白干酒",
+            "next_roa_pct": 8.236136683011505,
+            "observed": false,
+            "roa_pct": 7.2312955521976106
+          },
+          {
+            "code": "600600",
+            "down": false,
+            "gap_pp": -21.546655287512834,
+            "name": "青岛啤酒",
+            "next_roa_pct": 8.923197118237171,
+            "observed": false,
+            "roa_pct": 8.73415462502244
+          },
+          {
+            "code": "600616",
+            "down": true,
+            "gap_pp": 3.9098895285810835,
+            "name": "金枫酒业",
+            "next_roa_pct": 0.19916940758809118,
+            "observed": false,
+            "roa_pct": 4.5472354229429985
+          },
+          {
+            "code": "600702",
+            "down": true,
+            "gap_pp": 5.438127471206544,
+            "name": "舍得酒业",
+            "next_roa_pct": 2.9699815841588206,
+            "observed": false,
+            "roa_pct": 16.925828387439502
+          },
+          {
+            "code": "600779",
+            "down": true,
+            "gap_pp": -42.50587012685563,
+            "name": "水井坊",
+            "next_roa_pct": 15.24099965533056,
+            "observed": false,
+            "roa_pct": 16.40080771250559
+          },
+          {
+            "code": "600809",
+            "down": true,
+            "gap_pp": -79.22657584987475,
+            "name": "山西汾酒",
+            "next_roa_pct": 25.11110680358411,
+            "observed": false,
+            "roa_pct": 25.8918137563239
+          },
+          {
+            "code": "601579",
+            "down": false,
+            "gap_pp": -33.90303035713564,
+            "name": "会稽山",
+            "next_roa_pct": 4.344079871595721,
+            "observed": false,
+            "roa_pct": 3.702726909847221
+          },
+          {
+            "code": "603156",
+            "down": false,
+            "gap_pp": -66.70236531318251,
+            "name": "养元饮品",
+            "next_roa_pct": 11.500575475496733,
+            "observed": false,
+            "roa_pct": 9.4108652513429
+          },
+          {
+            "code": "603198",
+            "down": true,
+            "gap_pp": -3.0889004264961586,
+            "name": "迎驾贡酒",
+            "next_roa_pct": 20.533663668735652,
+            "observed": false,
+            "roa_pct": 20.850230514226244
+          },
+          {
+            "code": "603369",
+            "down": true,
+            "gap_pp": -24.174152843263492,
+            "name": "今世缘",
+            "next_roa_pct": 14.882162747976626,
+            "observed": false,
+            "roa_pct": 15.753326664650245
+          },
+          {
+            "code": "603589",
+            "down": true,
+            "gap_pp": 49.702822558712604,
+            "name": "口子窖",
+            "next_roa_pct": 12.639852689683272,
+            "observed": true,
+            "roa_pct": 14.319600662796166
+          },
+          {
+            "code": "603711",
+            "down": true,
+            "gap_pp": -8.913541434114757,
+            "name": "香飘飘",
+            "next_roa_pct": 4.993674879712345,
+            "observed": false,
+            "roa_pct": 5.443453604226216
+          },
+          {
+            "code": "603779",
+            "down": false,
+            "gap_pp": -53.05404340564516,
+            "name": "威龙股份",
+            "next_roa_pct": 0.9207471477808693,
+            "observed": false,
+            "roa_pct": -12.003050378311682
+          },
+          {
+            "code": "603919",
+            "down": false,
+            "gap_pp": -15.842393700728325,
+            "name": "金徽酒",
+            "next_roa_pct": 8.44850043380115,
+            "observed": false,
+            "roa_pct": 7.592242791551438
+          }
+        ],
+        "excluded": {
+          "600573": "缺相邻年份或必要字段"
+        }
+      },
+      "universe_digest": "b56a5c4af17032bb",
+      "moved_companies": [
+        {
+          "code": "002461",
+          "name": "珠江啤酒",
+          "from_observed": true,
+          "to_observed": false
+        },
+        {
+          "code": "600189",
+          "name": "泉阳泉",
+          "from_observed": true,
+          "to_observed": false
+        }
+      ],
+      "universe_changes": {
+        "added": [],
+        "removed": []
+      },
+      "group_diff_pp": 8.045977011494253,
+      "exclude_codes": [],
+      "e1": {
+        "study_id": "ST_cccb203f9531",
+        "plan_id": "PL_cfd2f02672bd",
+        "call_id": "CL_a821ee35e9e7",
+        "result_id": "RS_1d970e525f51",
+        "member_count": 36
+      }
+    }
+  ],
+  "parent_execution": {
+    "plan": {
+      "group_by": {
+        "metric": "ar_minus_revenue_growth_pp",
+        "op": "gt",
+        "threshold_pp": 0
+      },
+      "industry": "酒、饮料和精制茶制造业",
+      "outcome": {
+        "event": "decrease",
+        "horizon": 1,
+        "metric": "roa"
+      },
+      "sample": "c15",
+      "summary": "event_rate",
+      "task": "compare",
+      "year": 2023
+    },
+    "parent_plan_id": null,
+    "diff": [],
+    "same_universe": null,
+    "mode": "rule",
+    "model_version": null,
+    "prompt_version": null,
+    "confirmed": true,
+    "snapshot_id": "4b7984eb2d8bd4fa",
+    "result": {
+      "id": "89821e8386af279d",
+      "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+      "version": "0.1",
+      "params": {
+        "industry": "酒、饮料和精制茶制造业",
+        "op": "gt",
+        "threshold_pp": 0,
+        "year": 2023
+      },
+      "groups": [
+        {
+          "down": 8,
+          "n": 13,
+          "rate": 0.6153846153846154
+        },
+        {
+          "down": 13,
+          "n": 22,
+          "rate": 0.5909090909090909
+        }
+      ],
+      "records": [
+        {
+          "code": "000568",
+          "down": true,
+          "gap_pp": 173.6528475522004,
+          "name": "泸州老窖",
+          "next_roa_pct": 20.508813962150125,
+          "observed": true,
+          "roa_pct": 23.175213419667415
+        },
+        {
+          "code": "000596",
+          "down": false,
+          "gap_pp": -11.740272488097439,
+          "name": "古井贡酒",
+          "next_roa_pct": 15.028606875204414,
+          "observed": false,
+          "roa_pct": 14.495374769738783
+        },
+        {
+          "code": "000729",
+          "down": false,
+          "gap_pp": 1.227544004426512,
+          "name": "燕京啤酒",
+          "next_roa_pct": 5.966809557217548,
+          "observed": true,
+          "roa_pct": 4.077809411698591
+        },
+        {
+          "code": "000799",
+          "down": true,
+          "gap_pp": -38.86388531350198,
+          "name": "酒鬼酒",
+          "next_roa_pct": 0.23245675452164086,
+          "observed": false,
+          "roa_pct": 9.522871407470772
+        },
+        {
+          "code": "000848",
+          "down": true,
+          "gap_pp": -46.28923977186915,
+          "name": "承德露露",
+          "next_roa_pct": 15.187431542783818,
+          "observed": false,
+          "roa_pct": 15.963959373113866
+        },
+        {
+          "code": "000858",
+          "down": true,
+          "gap_pp": 6.926858341722255,
+          "name": "五粮液",
+          "next_roa_pct": 18.770059051280484,
+          "observed": true,
+          "roa_pct": 19.8091323361882
+        },
+        {
+          "code": "000860",
+          "down": false,
+          "gap_pp": 85.76581243961644,
+          "name": "顺鑫农业",
+          "next_roa_pct": 1.6628396331066102,
+          "observed": true,
+          "roa_pct": -1.6769511129543777
+        },
+        {
+          "code": "000869",
+          "down": true,
+          "gap_pp": -0.7959793429222266,
+          "name": "张裕A",
+          "next_roa_pct": 2.4312985141473176,
+          "observed": false,
+          "roa_pct": 3.968893935001772
+        },
+        {
+          "code": "000929",
+          "down": true,
+          "gap_pp": -66.6540358484483,
+          "name": "兰州黄河",
+          "next_roa_pct": -14.282543446966324,
+          "observed": false,
+          "roa_pct": -4.719219096211395
+        },
+        {
+          "code": "000995",
+          "down": false,
+          "gap_pp": -35.29201483407754,
+          "name": "皇台酒业",
+          "next_roa_pct": 5.643441434999811,
+          "observed": false,
+          "roa_pct": -3.0807540145858234
+        },
+        {
+          "code": "002304",
+          "down": true,
+          "gap_pp": -102.21927157756201,
+          "name": "洋河股份",
+          "next_roa_pct": 9.722290780167206,
+          "observed": false,
+          "roa_pct": 14.547614274067218
+        },
+        {
+          "code": "002461",
+          "down": false,
+          "gap_pp": 11.714774809613608,
+          "name": "珠江啤酒",
+          "next_roa_pct": 5.460988337945625,
+          "observed": true,
+          "roa_pct": 4.521240450758444
+        },
+        {
+          "code": "002568",
+          "down": true,
+          "gap_pp": 43.85753824144064,
+          "name": "百润股份",
+          "next_roa_pct": 9.406923399671063,
+          "observed": true,
+          "roa_pct": 11.889955883991163
+        },
+        {
+          "code": "002646",
+          "down": true,
+          "gap_pp": -34.586622586685614,
+          "name": "天佑德酒",
+          "next_roa_pct": 1.2639985366632605,
+          "observed": false,
+          "roa_pct": 2.8455742588429223
+        },
+        {
+          "code": "600059",
+          "down": true,
+          "gap_pp": 8.867879026968723,
+          "name": "古越龙山",
+          "next_roa_pct": 3.0024161686249795,
+          "observed": true,
+          "roa_pct": 6.05383832561419
+        },
+        {
+          "code": "600132",
+          "down": true,
+          "gap_pp": -6.874458590604643,
+          "name": "重庆啤酒",
+          "next_roa_pct": 19.26231032311953,
+          "observed": false,
+          "roa_pct": 21.79323838696487
+        },
+        {
+          "code": "600189",
+          "down": false,
+          "gap_pp": 15.164561003590979,
+          "name": "泉阳泉",
+          "next_roa_pct": 0.804892432189972,
+          "observed": true,
+          "roa_pct": -9.351906446671757
+        },
+        {
+          "code": "600197",
+          "down": true,
+          "gap_pp": -58.17243291191355,
+          "name": "伊力特",
+          "next_roa_pct": 5.762919743629109,
+          "observed": false,
+          "roa_pct": 7.184204043081923
+        },
+        {
+          "code": "600199",
+          "down": true,
+          "gap_pp": 59.50348874833929,
+          "name": "金种子酒",
+          "next_roa_pct": -7.707303231958116,
+          "observed": true,
+          "roa_pct": -0.5737050002618671
+        },
+        {
+          "code": "600300",
+          "down": false,
+          "gap_pp": -40.82829241841165,
+          "name": "维维股份",
+          "next_roa_pct": 8.979874474525179,
+          "observed": false,
+          "roa_pct": 4.319727011910675
+        },
+        {
+          "code": "600519",
+          "down": false,
+          "gap_pp": 169.34360123532707,
+          "name": "贵州茅台",
+          "next_roa_pct": 31.255358411094555,
+          "observed": true,
+          "roa_pct": 29.408727157401024
+        },
+        {
+          "code": "600559",
+          "down": false,
+          "gap_pp": -51.33882164060524,
+          "name": "老白干酒",
+          "next_roa_pct": 8.236136683011505,
+          "observed": false,
+          "roa_pct": 7.2312955521976106
+        },
+        {
+          "code": "600600",
+          "down": false,
+          "gap_pp": -21.546655287512834,
+          "name": "青岛啤酒",
+          "next_roa_pct": 8.923197118237171,
+          "observed": false,
+          "roa_pct": 8.73415462502244
+        },
+        {
+          "code": "600616",
+          "down": true,
+          "gap_pp": 3.9098895285810835,
+          "name": "金枫酒业",
+          "next_roa_pct": 0.19916940758809118,
+          "observed": true,
+          "roa_pct": 4.5472354229429985
+        },
+        {
+          "code": "600702",
+          "down": true,
+          "gap_pp": 5.438127471206544,
+          "name": "舍得酒业",
+          "next_roa_pct": 2.9699815841588206,
+          "observed": true,
+          "roa_pct": 16.925828387439502
+        },
+        {
+          "code": "600779",
+          "down": true,
+          "gap_pp": -42.50587012685563,
+          "name": "水井坊",
+          "next_roa_pct": 15.24099965533056,
+          "observed": false,
+          "roa_pct": 16.40080771250559
+        },
+        {
+          "code": "600809",
+          "down": true,
+          "gap_pp": -79.22657584987475,
+          "name": "山西汾酒",
+          "next_roa_pct": 25.11110680358411,
+          "observed": false,
+          "roa_pct": 25.8918137563239
+        },
+        {
+          "code": "601579",
+          "down": false,
+          "gap_pp": -33.90303035713564,
+          "name": "会稽山",
+          "next_roa_pct": 4.344079871595721,
+          "observed": false,
+          "roa_pct": 3.702726909847221
+        },
+        {
+          "code": "603156",
+          "down": false,
+          "gap_pp": -66.70236531318251,
+          "name": "养元饮品",
+          "next_roa_pct": 11.500575475496733,
+          "observed": false,
+          "roa_pct": 9.4108652513429
+        },
+        {
+          "code": "603198",
+          "down": true,
+          "gap_pp": -3.0889004264961586,
+          "name": "迎驾贡酒",
+          "next_roa_pct": 20.533663668735652,
+          "observed": false,
+          "roa_pct": 20.850230514226244
+        },
+        {
+          "code": "603369",
+          "down": true,
+          "gap_pp": -24.174152843263492,
+          "name": "今世缘",
+          "next_roa_pct": 14.882162747976626,
+          "observed": false,
+          "roa_pct": 15.753326664650245
+        },
+        {
+          "code": "603589",
+          "down": true,
+          "gap_pp": 49.702822558712604,
+          "name": "口子窖",
+          "next_roa_pct": 12.639852689683272,
+          "observed": true,
+          "roa_pct": 14.319600662796166
+        },
+        {
+          "code": "603711",
+          "down": true,
+          "gap_pp": -8.913541434114757,
+          "name": "香飘飘",
+          "next_roa_pct": 4.993674879712345,
+          "observed": false,
+          "roa_pct": 5.443453604226216
+        },
+        {
+          "code": "603779",
+          "down": false,
+          "gap_pp": -53.05404340564516,
+          "name": "威龙股份",
+          "next_roa_pct": 0.9207471477808693,
+          "observed": false,
+          "roa_pct": -12.003050378311682
+        },
+        {
+          "code": "603919",
+          "down": false,
+          "gap_pp": -15.842393700728325,
+          "name": "金徽酒",
+          "next_roa_pct": 8.44850043380115,
+          "observed": false,
+          "roa_pct": 7.592242791551438
+        }
+      ],
+      "excluded": {
+        "600573": "缺相邻年份或必要字段"
+      }
+    },
+    "universe_digest": "b56a5c4af17032bb",
+    "moved_companies": [],
+    "universe_changes": {
+      "added": [],
+      "removed": []
+    },
+    "group_diff_pp": 2.4475524475524475,
+    "exclude_codes": [],
+    "e1": {
+      "study_id": "ST_cccb203f9531",
+      "plan_id": "PL_614d177aa705",
+      "call_id": "CL_7c3518722464",
+      "result_id": "RS_5d0216310c83",
+      "member_count": 36
+    }
+  },
+  "pending_candidate": null,
+  "pending_clarification": null
+}

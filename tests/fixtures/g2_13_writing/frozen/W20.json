@@ -1,0 +1,56 @@
+{
+ "case": {
+  "id": "W20",
+  "category": "screen_coverage",
+  "sample": "us_sic3674",
+  "mode": "research",
+  "question": "半导体行业里谁成长最快？",
+  "source": "测试报告 g2-12 新版本多轮评测",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "1f47d9f2b4e76e6bc66a1a10636c56bc97ca1df285881e89e3afc098e0d06dfd",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_062ff588a9d2",
+  "status": "missing_data",
+  "snapshot": "1f47d9f2b4e76e6bc66a1a10636c56bc97ca1df285881e89e3afc098e0d06dfd-7e166499755331ea",
+  "intent": null,
+  "sub_questions": [],
+  "clarification": null,
+  "steps": [],
+  "results": [],
+  "limitations": [],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": null,
+  "export": {
+   "sha256": "0e3a895867048a224f0bb8c9f1858399ead9b4e896ea2e2eb2a38bf2aac3cd4c",
+   "replay_ok": false
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 404,
+  "seconds": 59.8,
+  "error": "{\"detail\":{\"code\":\"not_found\",\"message\":\"'target'\"}}"
+ }
+}

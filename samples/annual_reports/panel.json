@@ -1,0 +1,52 @@
+{
+  "kind": "manual",
+  "source": "贵州茅台、山西汾酒 2023 和 2024 年度报告合并财务报表",
+  "as_of": "2026-12-13",
+  "unit": "元",
+  "scope": "合并",
+  "industry_version": "按年报主营业务选取两家白酒企业，样本标签仅用于本次计算",
+  "columns": {
+    "ar": "应收账款",
+    "revenue": "营业收入",
+    "assets": "总资产",
+    "profit": "净利润"
+  },
+  "reports": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "annual_report": 2023,
+      "covers": [2022, 2023],
+      "url": "https://www.moutai.com.cn/mtgf/attachDir/2024/05/2024050716531754477.pdf",
+      "balance_pages": "59–60",
+      "income_pages": "63–64"
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "annual_report": 2024,
+      "covers": [2024],
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+      "balance_pages": "59–60",
+      "income_pages": "63–64"
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "annual_report": 2023,
+      "covers": [2022, 2023],
+      "url": "https://notice.10jqka.com.cn/api/pdf/7477ee91e50ed320.pdf",
+      "balance_pages": "54–55",
+      "income_pages": "58–59"
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "annual_report": 2024,
+      "covers": [2024],
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414537.PDF",
+      "balance_pages": "50–51",
+      "income_pages": "54–55"
+    }
+  ]
+}

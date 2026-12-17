@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "id": "R1",
+      "op": "series",
+      "args": {"company": "001", "metrics": ["revenue", "net_margin"], "years": [2023, 2024]}
+    },
+    {
+      "id": "R2",
+      "op": "cross_section",
+      "args": {"metric": "net_margin", "year": 2024, "target": "001", "order": "desc"}
+    }
+  ]
+}

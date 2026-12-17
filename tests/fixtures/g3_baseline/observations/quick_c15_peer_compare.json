@@ -1,0 +1,888 @@
+{
+ "answer": {
+  "adds_to_page": false,
+  "answer": {
+   "answers": [],
+   "blocks": {
+    "items": [
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B1",
+      "source": "fact",
+      "text": "贵州茅台 2024 年资产负债率为 19.04%，低于同业中位数 28.18%，在 36 家中排第 7 位（从低到高）。",
+      "type": "answer"
+     },
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B2",
+      "kind": "interpretation",
+      "sub_question": null,
+      "text": "贵州茅台的资产负债率处于同业数值最低的四分之一，属于同业较好水平。",
+      "type": "paragraph"
+     },
+     {
+      "component": "rank_strip",
+      "fact": "F1",
+      "id": "B3",
+      "result": "R2",
+      "sub_question": null,
+      "type": "figure"
+     },
+     {
+      "facts": [
+       "F1"
+      ],
+      "id": "B4",
+      "interpretations": [],
+      "sub_question": null,
+      "type": "evidence"
+     }
+    ],
+    "version": "g2-13-blocks-v1"
+   },
+   "currency": "CNY",
+   "facts": [
+    {
+     "compare": {
+      "left": "R2:target.value",
+      "right": "R2:stats.median"
+     },
+     "id": "F1",
+     "refs": [
+      "R2:target.value",
+      "R2:stats.median",
+      "R2:n",
+      "R2:target.rank"
+     ],
+     "text": "贵州茅台 2024 年资产负债率为 19.04%，低于同业中位数 28.18%，在 36 家中排第 7 位（从低到高）。",
+     "values": {
+      "R2:n": "36",
+      "R2:stats.median": "28.18%",
+      "R2:target.rank": "7",
+      "R2:target.value": "19.04%"
+     }
+    }
+   ],
+   "findings": {
+    "items": [],
+    "version": "g2-13-findings-v2"
+   },
+   "format": "g2-13-quick-answer-v1",
+   "interpretations": [
+    {
+     "based_on": [
+      "F1"
+     ],
+     "id": "I1",
+     "text": "贵州茅台的资产负债率处于同业数值最低的四分之一，属于同业较好水平。"
+    }
+   ],
+   "plain": {},
+   "source": "rule",
+   "takeaway": {
+    "based_on": [
+     "I1"
+    ],
+    "text": "简单说：贵州茅台的资产负债率处于同业数值最低的四分之一，属于同业较好水平。"
+   },
+   "version": "g2-13-conclusion-v6"
+  },
+  "lead": "贵州茅台 2024 年资产负债率为 19.04%，低于同业中位数 28.18%，在 36 家中排第 7 位（从低到高）。",
+  "reason": null,
+  "status": "replayable"
+ },
+ "evidence": {
+  "currency": "CNY",
+  "entries": [
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "28.18%",
+    "exact": "180662722575108340490890/6411255460877610350161",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业中位数",
+    "ref": "R2:stats.median"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "22.22%",
+    "exact": "235428913641631446805825/10597509429366244043096",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业下四分位",
+    "ref": "R2:stats.q1"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "40.16%",
+    "exact": "101561704681219308729025/2528620803797480080872",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业上四分位",
+    "ref": "R2:stats.q3"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "13.67%",
+    "exact": "3087173385500/225820706721",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业最小值",
+    "ref": "R2:stats.min"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "77.63%",
+    "exact": "85146816139500/1096833971939",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业最大值",
+    "ref": "R2:stats.max"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "36",
+    "exact": "36",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "2024 年资产负债率同业有效样本家数",
+    "ref": "R2:n"
+   },
+   {
+    "company": "600519",
+    "definition": "合并负债合计除以总资产",
+    "display": "19.04%",
+    "exact": "56933264798100/2989445799187",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "569332647981/10",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "2989445799187/10",
+      "year": 2024
+     }
+    ],
+    "label": "贵州茅台 2024 年资产负债率",
+    "period": null,
+    "ref": "R2:target.value"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "7",
+    "exact": "7",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "贵州茅台资产负债率排名（从低到高）",
+    "ref": "R2:target.rank"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "18.06",
+    "exact": "325/18",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "贵州茅台资产负债率分位（0–100）",
+    "ref": "R2:target.percentile"
+   },
+   {
+    "definition": "合并负债合计除以总资产",
+    "display": "-9.13 个百分点",
+    "exact": "-175067712229434374490628491975412330/19166100705035285885631833559119107",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [],
+    "label": "贵州茅台与中位数之差",
+    "ref": "R2:target.diff_vs_median"
+   },
+   {
+    "company": "600616",
+    "definition": "合并负债合计除以总资产",
+    "display": "13.67%",
+    "exact": "3087173385500/225820706721",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "6174346771/20",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "225820706721/100",
+      "year": 2024
+     }
+    ],
+    "label": "金枫酒业 2024 年资产负债率（第 1 名）",
+    "period": null,
+    "ref": "R2:members[0].value"
+   },
+   {
+    "company": "000869",
+    "definition": "合并负债合计除以总资产",
+    "display": "13.96%",
+    "exact": "9710664750/695581901",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "1747919655",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "12520474218",
+      "year": 2024
+     }
+    ],
+    "label": "张裕A 2024 年资产负债率（第 2 名）",
+    "period": null,
+    "ref": "R2:members[1].value"
+   },
+   {
+    "company": "600059",
+    "definition": "合并负债合计除以总资产",
+    "display": "14.26%",
+    "exact": "9866388212200/692068031969",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "49331941061/50",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "692068031969/100",
+      "year": 2024
+     }
+    ],
+    "label": "古越龙山 2024 年资产负债率（第 3 名）",
+    "period": null,
+    "ref": "R2:members[2].value"
+   },
+   {
+    "company": "000995",
+    "definition": "合并负债合计除以总资产",
+    "display": "68.76%",
+    "exact": "3370853987300/49026529531",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "33708539873/100",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "49026529531/100",
+      "year": 2024
+     }
+    ],
+    "label": "皇台酒业 2024 年资产负债率（第 35 名）",
+    "period": null,
+    "ref": "R2:members[34].value"
+   },
+   {
+    "company": "600132",
+    "definition": "合并负债合计除以总资产",
+    "display": "77.63%",
+    "exact": "85146816139500/1096833971939",
+    "formula": "100 * total_liabilities[t] / assets[t]",
+    "inputs": [
+     {
+      "field": "total_liabilities",
+      "value": "170293632279/20",
+      "year": 2024
+     },
+     {
+      "field": "assets",
+      "value": "1096833971939/100",
+      "year": 2024
+     }
+    ],
+    "label": "重庆啤酒 2024 年资产负债率（第 36 名）",
+    "period": null,
+    "ref": "R2:members[35].value"
+   }
+  ],
+  "operation": "cross_section",
+  "ops_reason": null,
+  "ops_status": "replayable",
+  "ops_version": "g3-ops-v9",
+  "snapshot": "1c2bcb76d3d590b5",
+  "summary": [
+   "R2 2024 年资产负债率（R1 名单，有效 36 家）：中位数 28.18%，四分位 22.22%–40.16%",
+   "R2 贵州茅台为 19.04%，从低到高排第 7/36，比中位数低 9.13 个百分点"
+  ]
+ },
+ "execution": {
+  "confirmed": true,
+  "diff": [],
+  "e1": {
+   "member_count": 36,
+   "result_id": "<id>"
+  },
+  "exclude_codes": [],
+  "group_diff_pp": null,
+  "mode": "rule",
+  "model_version": null,
+  "moved_companies": [],
+  "origin": "user",
+  "parent_plan_id": null,
+  "plan": {
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "metric": "debt_to_assets",
+   "order": "asc",
+   "sample": "c15",
+   "task": "peer_compare",
+   "year": 2024
+  },
+  "prompt_version": null,
+  "result": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "excluded": {},
+   "groups": [
+    {
+     "company_code": "600519",
+     "diff_vs_median": -9.134237314,
+     "diff_vs_median_fraction": "-175067712229434374490628491975412330/19166100705035285885631833559119107",
+     "formula": "100 * total_liabilities[t] / assets[t]",
+     "low_sample_warning": false,
+     "matched": 1,
+     "median": 28.178992972,
+     "median_fraction": "180662722575108340490890/6411255460877610350161",
+     "metric_id": "debt_to_assets",
+     "n": 36,
+     "order": "asc",
+     "percentile": 18.055555556,
+     "percentile_fraction": "325/18",
+     "q1": 22.215494613,
+     "q1_fraction": "235428913641631446805825/10597509429366244043096",
+     "q3": 40.164861623,
+     "q3_fraction": "101561704681219308729025/2528620803797480080872",
+     "rank": 7,
+     "rate": 0.027777778,
+     "scope_note": "排名仅适用于本次同业快照中的有效样本（含目标公司，按未舍入精确分数排序）",
+     "target_available": true,
+     "target_fraction": "56933264798100/2989445799187",
+     "target_name": "贵州茅台",
+     "target_value": 19.044755658,
+     "tie_count": 1,
+     "unit": "%",
+     "zh_name": "资产负债率"
+    }
+   ],
+   "id": "6571c3d725fb67ae",
+   "params": {
+    "company_code": "600519",
+    "industry": "酒、饮料和精制茶制造业",
+    "metric": "debt_to_assets",
+    "order": "asc",
+    "sample": "c15",
+    "task": "peer_compare",
+    "year": 2024
+   },
+   "records": [
+    {
+     "code": "600616",
+     "is_target": false,
+     "metric_fraction": "3087173385500/225820706721",
+     "metric_value": 13.670904809,
+     "name": "金枫酒业",
+     "observed": false,
+     "percentile": 1.388888889,
+     "percentile_fraction": "25/18",
+     "rank": 1,
+     "tie_count": 1
+    },
+    {
+     "code": "000869",
+     "is_target": false,
+     "metric_fraction": "9710664750/695581901",
+     "metric_value": 13.960490829,
+     "name": "张裕A",
+     "observed": false,
+     "percentile": 4.166666667,
+     "percentile_fraction": "25/6",
+     "rank": 2,
+     "tie_count": 1
+    },
+    {
+     "code": "600059",
+     "is_target": false,
+     "metric_fraction": "9866388212200/692068031969",
+     "metric_value": 14.256384859,
+     "name": "古越龙山",
+     "observed": false,
+     "percentile": 6.944444444,
+     "percentile_fraction": "125/18",
+     "rank": 3,
+     "tie_count": 1
+    },
+    {
+     "code": "000929",
+     "is_target": false,
+     "metric_fraction": "311534980260/19258437587",
+     "metric_value": 16.176544896,
+     "name": "兰州黄河",
+     "observed": false,
+     "percentile": 9.722222222,
+     "percentile_fraction": "175/18",
+     "rank": 4,
+     "tie_count": 1
+    },
+    {
+     "code": "002646",
+     "is_target": false,
+     "metric_fraction": "2746025092900/167225876943",
+     "metric_value": 16.421053626,
+     "name": "天佑德酒",
+     "observed": false,
+     "percentile": 12.5,
+     "percentile_fraction": "25/2",
+     "rank": 5,
+     "tie_count": 1
+    },
+    {
+     "code": "601579",
+     "is_target": false,
+     "metric_fraction": "1646043251420/91262312603",
+     "metric_value": 18.036396454,
+     "name": "会稽山",
+     "observed": false,
+     "percentile": 15.277777778,
+     "percentile_fraction": "275/18",
+     "rank": 6,
+     "tie_count": 1
+    },
+    {
+     "code": "600519",
+     "is_target": true,
+     "metric_fraction": "56933264798100/2989445799187",
+     "metric_value": 19.044755658,
+     "name": "贵州茅台",
+     "observed": true,
+     "percentile": 18.055555556,
+     "percentile_fraction": "325/18",
+     "rank": 7,
+     "tie_count": 1
+    },
+    {
+     "code": "000799",
+     "is_target": false,
+     "metric_fraction": "2781446421675/126985089272",
+     "metric_value": 21.903724584,
+     "name": "酒鬼酒",
+     "observed": false,
+     "percentile": 20.833333333,
+     "percentile_fraction": "125/6",
+     "rank": 8,
+     "tie_count": 1
+    },
+    {
+     "code": "600197",
+     "is_target": false,
+     "metric_fraction": "1394192304175/63040663307",
+     "metric_value": 22.115761971,
+     "name": "伊力特",
+     "observed": false,
+     "percentile": 23.611111111,
+     "percentile_fraction": "425/18",
+     "rank": 9,
+     "tie_count": 1
+    },
+    {
+     "code": "600573",
+     "is_target": false,
+     "metric_fraction": "935036241475/42026482882",
+     "metric_value": 22.248738827,
+     "name": "惠泉啤酒",
+     "observed": false,
+     "percentile": 26.388888889,
+     "percentile_fraction": "475/18",
+     "rank": 10,
+     "tie_count": 1
+    },
+    {
+     "code": "603589",
+     "is_target": false,
+     "metric_fraction": "31445784627500/1365894841761",
+     "metric_value": 23.022112439,
+     "name": "口子窖",
+     "observed": false,
+     "percentile": 29.166666667,
+     "percentile_fraction": "175/6",
+     "rank": 11,
+     "tie_count": 1
+    },
+    {
+     "code": "002304",
+     "is_target": false,
+     "metric_fraction": "78261096828700/3367263260981",
+     "metric_value": 23.241751762,
+     "name": "洋河股份",
+     "observed": false,
+     "percentile": 31.944444444,
+     "percentile_fraction": "575/18",
+     "rank": 12,
+     "tie_count": 1
+    },
+    {
+     "code": "600300",
+     "is_target": false,
+     "metric_fraction": "11405848451500/468555000797",
+     "metric_value": 24.342603178,
+     "name": "维维股份",
+     "observed": false,
+     "percentile": 34.722222222,
+     "percentile_fraction": "625/18",
+     "rank": 13,
+     "tie_count": 1
+    },
+    {
+     "code": "000848",
+     "is_target": false,
+     "metric_fraction": "5762443760850/229567209943",
+     "metric_value": 25.10133639,
+     "name": "承德露露",
+     "observed": false,
+     "percentile": 37.5,
+     "percentile_fraction": "75/2",
+     "rank": 14,
+     "tie_count": 1
+    },
+    {
+     "code": "603198",
+     "is_target": false,
+     "metric_fraction": "35175979112000/1338929909001",
+     "metric_value": 26.271710622,
+     "name": "迎驾贡酒",
+     "observed": false,
+     "percentile": 40.277777778,
+     "percentile_fraction": "725/18",
+     "rank": 15,
+     "tie_count": 1
+    },
+    {
+     "code": "000858",
+     "is_target": false,
+     "metric_fraction": "518574249714800/18825221870417",
+     "metric_value": 27.546780234,
+     "name": "五粮液",
+     "observed": false,
+     "percentile": 43.055555556,
+     "percentile_fraction": "775/18",
+     "rank": 16,
+     "tie_count": 1
+    },
+    {
+     "code": "603156",
+     "is_target": false,
+     "metric_fraction": "38091820867000/1382466977417",
+     "metric_value": 27.5535123,
+     "name": "养元饮品",
+     "observed": false,
+     "percentile": 45.833333333,
+     "percentile_fraction": "275/6",
+     "rank": 17,
+     "tie_count": 1
+    },
+    {
+     "code": "603919",
+     "is_target": false,
+     "metric_fraction": "12913827817700/460459196593",
+     "metric_value": 28.045542175,
+     "name": "金徽酒",
+     "observed": false,
+     "percentile": 48.611111111,
+     "percentile_fraction": "875/18",
+     "rank": 18,
+     "tie_count": 1
+    },
+    {
+     "code": "603711",
+     "is_target": false,
+     "metric_fraction": "394211498160/13923612577",
+     "metric_value": 28.31244377,
+     "name": "香飘飘",
+     "observed": false,
+     "percentile": 51.388888889,
+     "percentile_fraction": "925/18",
+     "rank": 19,
+     "tie_count": 1
+    },
+    {
+     "code": "000568",
+     "is_target": false,
+     "metric_fraction": "104132944644350/3416729778229",
+     "metric_value": 30.47737205,
+     "name": "泸州老窖",
+     "observed": false,
+     "percentile": 54.166666667,
+     "percentile_fraction": "325/6",
+     "rank": 20,
+     "tie_count": 1
+    },
+    {
+     "code": "600199",
+     "is_target": false,
+     "metric_fraction": "5049901030400/159759938501",
+     "metric_value": 31.609307551,
+     "name": "金种子酒",
+     "observed": false,
+     "percentile": 56.944444444,
+     "percentile_fraction": "1025/18",
+     "rank": 21,
+     "tie_count": 1
+    },
+    {
+     "code": "000729",
+     "is_target": false,
+     "metric_fraction": "74231608956000/2314709247713",
+     "metric_value": 32.069517599,
+     "name": "燕京啤酒",
+     "observed": false,
+     "percentile": 59.722222222,
+     "percentile_fraction": "1075/18",
+     "rank": 22,
+     "tie_count": 1
+    },
+    {
+     "code": "002461",
+     "is_target": false,
+     "metric_fraction": "1480846617850/44188871237",
+     "metric_value": 33.511754802,
+     "name": "珠江啤酒",
+     "observed": false,
+     "percentile": 62.5,
+     "percentile_fraction": "125/2",
+     "rank": 23,
+     "tie_count": 1
+    },
+    {
+     "code": "600809",
+     "is_target": false,
+     "metric_fraction": "26129593184800/764217112693",
+     "metric_value": 34.191321747,
+     "name": "山西汾酒",
+     "observed": false,
+     "percentile": 65.277777778,
+     "percentile_fraction": "1175/18",
+     "rank": 24,
+     "tie_count": 1
+    },
+    {
+     "code": "603369",
+     "is_target": false,
+     "metric_fraction": "87682468573000/2422189838569",
+     "metric_value": 36.199668241,
+     "name": "今世缘",
+     "observed": false,
+     "percentile": 68.055555556,
+     "percentile_fraction": "1225/18",
+     "rank": 25,
+     "tie_count": 1
+    },
+    {
+     "code": "000596",
+     "is_target": false,
+     "metric_fraction": "148286269787600/4052241370209",
+     "metric_value": 36.593641948,
+     "name": "古井贡酒",
+     "observed": false,
+     "percentile": 70.833333333,
+     "percentile_fraction": "425/6",
+     "rank": 26,
+     "tie_count": 1
+    },
+    {
+     "code": "600702",
+     "is_target": false,
+     "metric_fraction": "5838548002250/147526361163",
+     "metric_value": 39.576303219,
+     "name": "舍得酒业",
+     "observed": false,
+     "percentile": 73.611111111,
+     "percentile_fraction": "1325/18",
+     "rank": 27,
+     "tie_count": 1
+    },
+    {
+     "code": "600600",
+     "is_target": false,
+     "metric_fraction": "539021095525/12855096458",
+     "metric_value": 41.930536833,
+     "name": "青岛啤酒",
+     "observed": false,
+     "percentile": 76.388888889,
+     "percentile_fraction": "1375/18",
+     "rank": 28,
+     "tie_count": 1
+    },
+    {
+     "code": "002568",
+     "is_target": false,
+     "metric_fraction": "17108392882550/405932427307",
+     "metric_value": 42.145913289,
+     "name": "百润股份",
+     "observed": false,
+     "percentile": 79.166666667,
+     "percentile_fraction": "475/6",
+     "rank": 29,
+     "tie_count": 1
+    },
+    {
+     "code": "600779",
+     "is_target": false,
+     "metric_fraction": "39849756907100/917273435367",
+     "metric_value": 43.443705411,
+     "name": "水井坊",
+     "observed": false,
+     "percentile": 81.944444444,
+     "percentile_fraction": "1475/18",
+     "rank": 30,
+     "tie_count": 1
+    },
+    {
+     "code": "600559",
+     "is_target": false,
+     "metric_fraction": "43070629775800/961276160411",
+     "metric_value": 44.80567765,
+     "name": "老白干酒",
+     "observed": false,
+     "percentile": 84.722222222,
+     "percentile_fraction": "1525/18",
+     "rank": 31,
+     "tie_count": 1
+    },
+    {
+     "code": "603779",
+     "is_target": false,
+     "metric_fraction": "5271547789700/108080232761",
+     "metric_value": 48.774393384,
+     "name": "威龙股份",
+     "observed": false,
+     "percentile": 87.5,
+     "percentile_fraction": "175/2",
+     "rank": 32,
+     "tie_count": 1
+    },
+    {
+     "code": "000860",
+     "is_target": false,
+     "metric_fraction": "79402123496000/1499454207957",
+     "metric_value": 52.954016918,
+     "name": "顺鑫农业",
+     "observed": false,
+     "percentile": 90.277777778,
+     "percentile_fraction": "1625/18",
+     "rank": 33,
+     "tie_count": 1
+    },
+    {
+     "code": "600189",
+     "is_target": false,
+     "metric_fraction": "4896949268650/72620489399",
+     "metric_value": 67.432060968,
+     "name": "泉阳泉",
+     "observed": false,
+     "percentile": 93.055555556,
+     "percentile_fraction": "1675/18",
+     "rank": 34,
+     "tie_count": 1
+    },
+    {
+     "code": "000995",
+     "is_target": false,
+     "metric_fraction": "3370853987300/49026529531",
+     "metric_value": 68.755712867,
+     "name": "皇台酒业",
+     "observed": false,
+     "percentile": 95.833333333,
+     "percentile_fraction": "575/6",
+     "rank": 35,
+     "tie_count": 1
+    },
+    {
+     "code": "600132",
+     "is_target": false,
+     "metric_fraction": "85146816139500/1096833971939",
+     "metric_value": 77.629630662,
+     "name": "重庆啤酒",
+     "observed": false,
+     "percentile": 98.611111111,
+     "percentile_fraction": "1775/18",
+     "rank": 36,
+     "tie_count": 1
+    }
+   ],
+   "version": "0.1",
+   "view_stats": {
+    "max": 77.629630662,
+    "max_fraction": "85146816139500/1096833971939",
+    "min": 13.670904809,
+    "min_fraction": "3087173385500/225820706721"
+   }
+  },
+  "same_universe": null,
+  "summary_zh": "在 2024 年酒、饮料和精制茶制造业同业中，按资产负债率升序计算企业 `600519` 的行业排名、分位数与中位数对比。",
+  "universe_changes": {
+   "added": [],
+   "removed": []
+  },
+  "universe_digest": "a71d6042de5cc0f4"
+ },
+ "export": {
+  "files": [
+   "calls.jsonl",
+   "claims.json",
+   "dataset.csv",
+   "dataset.json",
+   "env/requirements.lock.txt",
+   "env/source.lock.txt",
+   "evidence.json",
+   "manifest.json",
+   "members.csv",
+   "ops.json",
+   "plans.json",
+   "provenance.json",
+   "report.md",
+   "results.json"
+  ],
+  "manifest_replay_status": null,
+  "packaging": {
+   "included_dataset_file": "dataset.csv",
+   "shareable": true
+  },
+  "replay": {
+   "mismatches": 0,
+   "ok": true,
+   "status": null
+  }
+ },
+ "parse": {
+  "defaults_used": [
+   "资产负债率越低越好，默认从低到高排名（第 1 名为最低值）"
+  ],
+  "plan": {
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "metric": "debt_to_assets",
+   "order": "asc",
+   "sample": "c15",
+   "task": "peer_compare",
+   "year": 2024
+  },
+  "reason": null,
+  "status": "executable_with_defaults",
+  "summary_zh": "在 2024 年酒、饮料和精制茶制造业同业中，按资产负债率升序计算企业 `600519` 的行业排名、分位数与中位数对比。"
+ }
+}

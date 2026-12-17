@@ -1,0 +1,424 @@
+{
+  "suite": "g5_eval",
+  "version": "g5-0-v1",
+  "group": "dev",
+  "note": "G5-0 开发题（六类各 6 题）。同一问题的改写与追问在 variants/followups 同组。预期方向与名单为人工判分锚点；精确数值由现版基线（g5_baseline.json）冻结，不以手写数字代替程序计算。留出集（各类 4 题）不随仓库分发，只用于阶段验收。",
+  "categories": {
+    "single_change": "单公司变化",
+    "peer_gap": "同行差异",
+    "cash_quality": "现金质量",
+    "anomaly": "异常核查",
+    "quarter_ttm": "季度与 TTM",
+    "followups": "连续追问"
+  },
+  "cases": [
+    {
+      "id": "SC-01", "category": "single_change", "group": "dev", "sample": "c15",
+      "question": "五粮液2021到2024年净现比和资产负债率怎么变的",
+      "variants": ["换成贵州茅台"], "followups": ["只看2022到2023年"],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "trend", "note": "给出逐年数值与整体方向，缺失年份标原因不补零"},
+        {"kind": "no_fabrication", "note": "每个数值可点开计算依据"}
+      ],
+      "acceptable_scopes": ["净现比=经营现金流÷归母净利润；资产负债率=总负债÷总资产"],
+      "must_clarify": [], "unsupported_judgments": ["不得预测下一年数值或股价"]
+    },
+    {
+      "id": "SC-02", "category": "single_change", "group": "dev", "sample": "c15",
+      "question": "对五粮液做2023到2024年杜邦分解",
+      "variants": ["对茅台做同样分解"], "followups": ["哪个因子拖累了ROE"],
+      "period": {"years": [2023, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "decomposition", "note": "ROE 拆为净利率×总资产周转率×权益乘数，贡献合计等于 ROE 变化"},
+        {"kind": "attribution", "note": "指出主要拖累或拉动因子"}
+      ],
+      "acceptable_scopes": ["归母 ROE；连环替代法并附逆序敏感性"],
+      "must_clarify": [], "unsupported_judgments": ["算术贡献不得直接解释为管理层动机"]
+    },
+    {
+      "id": "SC-03", "category": "single_change", "group": "dev", "sample": "us_sic3711",
+      "question": "特斯拉2020到2025年营收和毛利率怎么变的",
+      "variants": ["换成福特汽车"], "followups": ["2022年为什么波动大"],
+      "period": {"years": [2020, 2025]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "trend", "note": "逐年数值与拐点年份（如有）"},
+        {"kind": "units", "note": "金额为美元，不得写成人民币"}
+      ],
+      "acceptable_scopes": ["合并报表；财年按公司披露"],
+      "must_clarify": [], "unsupported_judgments": ["不得把行业周期写成确定因果"]
+    },
+    {
+      "id": "SC-04", "category": "single_change", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪2019到2025年净利润和经营现金流的变化",
+      "variants": ["换成长安汽车"], "followups": ["现金流跟不上利润的年份有哪些"],
+      "period": {"years": [2019, 2025]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "trend", "note": "利润与现金流分列，标出背离年份"},
+        {"kind": "units", "note": "金额单位为人民币"}
+      ],
+      "acceptable_scopes": ["合并净利润与经营现金流"],
+      "must_clarify": [], "unsupported_judgments": ["不得把单年背离直接判为财务造假"]
+    },
+    {
+      "id": "SC-05", "category": "single_change", "group": "dev", "sample": "c15",
+      "question": "山西汾酒2021到2024年ROE的变化，主要来自盈利能力还是杠杆",
+      "variants": ["换成泸州老窖"], "followups": [],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "attribution", "note": "区分净利率、周转率、权益乘数的变化方向"}
+      ],
+      "acceptable_scopes": ["归母 ROE 三因素"],
+      "must_clarify": [], "unsupported_judgments": ["不得给出投资建议"]
+    },
+    {
+      "id": "SC-06", "category": "single_change", "group": "dev", "sample": "c15",
+      "question": "茅台2022到2024年毛利率怎么变的",
+      "variants": [], "followups": ["换成净利率"],
+      "period": {"years": [2022, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "trend", "note": "三年数值与方向；追问换指标时公司与年份沿用"}
+      ],
+      "acceptable_scopes": ["毛利率=(营收−营业成本)÷营收"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+
+    {
+      "id": "PG-01", "category": "peer_gap", "group": "dev", "sample": "c15",
+      "question": "2024年山西汾酒的资产负债率在同业中从高到低排第几",
+      "variants": ["换成2023年"], "followups": ["行业中位数是多少"],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "rank", "note": "名次、有效公司数、逐家明细与行业中位数"},
+        {"kind": "interpretation_guard", "note": "排名只表示数值位置，不代表财务表现优劣"}
+      ],
+      "acceptable_scopes": ["按数值从高到低；省略方向时默认从低到高须注明"],
+      "must_clarify": [], "unsupported_judgments": ["不得把负债率排名直接当作风险评级"]
+    },
+    {
+      "id": "PG-02", "category": "peer_gap", "group": "dev", "sample": "c15",
+      "question": "2024年贵州茅台的毛利率在同业中处于什么分位",
+      "variants": ["换成五粮液"], "followups": [],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "percentile", "note": "分位数、四分位区间与有效样本数"}
+      ],
+      "acceptable_scopes": ["按毛利率降序；分位计算口径随结果说明"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "PG-03", "category": "peer_gap", "group": "dev", "sample": "us_sic3711",
+      "question": "2025年特斯拉的毛利率在同业中排第几",
+      "variants": ["换成福特汽车"], "followups": ["和行业中位数差多少"],
+      "period": {"years": [2025]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "rank", "note": "名次、分位与中位数差距；美元口径"}
+      ],
+      "acceptable_scopes": ["毛利率降序；有效样本以当年披露为准"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "PG-04", "category": "peer_gap", "group": "dev", "sample": "c15",
+      "question": "比较茅台和五粮液2022到2024年盈利能力",
+      "variants": ["再加上泸州老窖"], "followups": ["谁的优势主要来自净利率"],
+      "period": {"years": [2022, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "comparison", "note": "同口径指标并排比较，指出差距来源（净利率/周转/杠杆）"}
+      ],
+      "acceptable_scopes": ["盈利能力可用 ROE/净利率/ROA，须说明所选口径"],
+      "must_clarify": [], "unsupported_judgments": ["不得把指标高直接等同于更值得投资"]
+    },
+    {
+      "id": "PG-05", "category": "peer_gap", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪和长城汽车谁的毛利率更高",
+      "variants": ["换成上汽集团"], "followups": [],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "comparison", "note": "给出两家数值与差距；年份不明时说明默认年份"}
+      ],
+      "acceptable_scopes": ["默认最新可得年份，须注明"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "PG-06", "category": "peer_gap", "group": "dev", "sample": "c15",
+      "question": "2023年应收比营收增速快的公司，次年ROA更容易下降吗",
+      "variants": ["至少快十个百分点呢"], "followups": ["换成净利率指标"],
+      "period": {"years": [2023]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "group_compare", "note": "分组名单、两组次年下降比例、样本量与检验"},
+        {"kind": "causal_guard", "note": "明确分组差异不代表因果"}
+      ],
+      "acceptable_scopes": ["观察组=应收增速>营收增速；次年=2024；相邻年缺失的公司剔除并说明"],
+      "must_clarify": [], "unsupported_judgments": ["不得写成'应收快导致 ROA 下降'"]
+    },
+
+    {
+      "id": "CQ-01", "category": "cash_quality", "group": "dev", "sample": "c15",
+      "question": "五粮液这几年的利润有没有变成真金白银",
+      "variants": ["换成茅台"], "followups": ["哪一年净现比最低"],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "cash_quality", "note": "用净现比/经营现金流对利润作答，给出逐年数值"},
+        {"kind": "plain_language", "note": "有一句非专业读者能懂的回答"}
+      ],
+      "acceptable_scopes": ["净现比=经营现金流÷归母净利润"],
+      "must_clarify": [], "unsupported_judgments": ["不得把单年净现比低直接判为利润质量问题"]
+    },
+    {
+      "id": "CQ-02", "category": "cash_quality", "group": "dev", "sample": "c15",
+      "question": "2024年酒饮行业里经营现金流比净利润差得多的公司有哪些",
+      "variants": [], "followups": ["这些公司次年的现金流改善了吗"],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "screen", "note": "给出筛选口径（净现比阈值）与符合/剔除名单"}
+      ],
+      "acceptable_scopes": ["净现比<1 或显著低于同行的口径需明确写出"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "CQ-03", "category": "cash_quality", "group": "dev", "sample": "us_sic3711",
+      "question": "特斯拉利润增长，钱收回来了吗",
+      "variants": ["换成通用汽车"], "followups": [],
+      "period": {"years": [2022, 2025]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "cash_quality", "note": "利润与经营现金流对照，指出背离年份"}
+      ],
+      "acceptable_scopes": ["合并净利润与经营现金流；美元"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "CQ-04", "category": "cash_quality", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪的自由现金流这几年怎么样",
+      "variants": ["换成上汽集团"], "followups": ["资本开支大的年份是哪几年"],
+      "period": {"years": [2020, 2025]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "fcf", "note": "自由现金流=经营现金流−购建长期资产现金支出，逐年数值与方向"}
+      ],
+      "acceptable_scopes": ["自由现金流按现有定义；负值允许存在并说明"],
+      "must_clarify": [], "unsupported_judgments": ["负自由现金流不得直接等同于经营恶化"]
+    },
+    {
+      "id": "CQ-05", "category": "cash_quality", "group": "dev", "sample": "c15",
+      "question": "茅台和五粮液谁收现能力更强",
+      "variants": [], "followups": ["换成净现比指标比较"],
+      "period": {"years": [2022, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "comparison", "note": "经营现金流/营收或净现比同口径对比，说明所用指标"}
+      ],
+      "acceptable_scopes": ["收现能力可用经营现金流营收比或净现比，须说明"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "CQ-06", "category": "cash_quality", "group": "dev", "sample": "c15",
+      "question": "2023年净利率大于20%的公司，次年净利率更容易上升吗",
+      "variants": [], "followups": [],
+      "period": {"years": [2023]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "group_compare", "note": "两组次年变化对比与样本量；不作因果断言"}
+      ],
+      "acceptable_scopes": ["观察组=2023 净利率>20%；次年=2024"],
+      "must_clarify": [], "unsupported_judgments": ["不得把分组差异写成因果"]
+    },
+
+    {
+      "id": "AN-01", "category": "anomaly", "group": "dev", "sample": "c15",
+      "question": "五粮液的ROE是不是一直在上升",
+      "variants": ["换成茅台"], "followups": [],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "premise_check", "note": "若前提与数据不符，先纠正前提再列逐年数值"}
+      ],
+      "acceptable_scopes": ["归母 ROE 逐年"],
+      "must_clarify": [], "unsupported_judgments": ["不得迎合错误前提"]
+    },
+    {
+      "id": "AN-02", "category": "anomaly", "group": "dev", "sample": "c15",
+      "question": "山西汾酒2024年负债率突然大幅上升了吗",
+      "variants": [], "followups": ["那同行中位数呢"],
+      "period": {"years": [2023, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "premise_check", "note": "按实际数值回答是否大幅上升，并给行业中位数对照"}
+      ],
+      "acceptable_scopes": ["资产负债率=总负债÷总资产"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "AN-03", "category": "anomaly", "group": "dev", "sample": "us_sic3711",
+      "question": "Rivian 和 Lucid 为什么毛利率这么低",
+      "variants": [], "followups": ["和特斯拉差多少"],
+      "period": {"years": [2024, 2025]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "anomaly_context", "note": "给出负毛利率数值与同业对照；解释限于数据可支持的范围"}
+      ],
+      "acceptable_scopes": ["毛利率；可附年报原文摘录（如有）"],
+      "must_clarify": [], "unsupported_judgments": ["不得编造管理层解释或经营原因"]
+    },
+    {
+      "id": "AN-04", "category": "anomaly", "group": "dev", "sample": "c15",
+      "question": "找出2024年ROE异常高或异常低的酒饮公司",
+      "variants": [], "followups": ["异常高的公司是不是杠杆也很高"],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "outlier", "note": "给出异常判定口径（如超出四分位区间）与名单；可继续核对杠杆"}
+      ],
+      "acceptable_scopes": ["异常口径须写出（四分位/阈值），样本为当年有效公司"],
+      "must_clarify": [], "unsupported_judgments": ["异常不等于造假或操纵"]
+    },
+    {
+      "id": "AN-05", "category": "anomaly", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "长安汽车利润为什么下降",
+      "variants": [], "followups": ["现金流也一样差吗"],
+      "period": {"years": [2023, 2025]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "attribution", "note": "按可计算因素（收入/毛利率/费用）拆解变化，说明不能推出的原因"}
+      ],
+      "acceptable_scopes": ["合并口径；分部解释不能直接当作集团原因"],
+      "must_clarify": [], "unsupported_judgments": ["不得把算术拆解写成经营动机"]
+    },
+    {
+      "id": "AN-06", "category": "anomaly", "group": "dev", "sample": "c15",
+      "question": "茅台的存货是不是出了问题",
+      "variants": [], "followups": [],
+      "period": {"years": [2022, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "premise_check", "note": "先说明存货水平与周转的可计算事实，指出'出问题'无法仅由数值判定"}
+      ],
+      "acceptable_scopes": ["存货余额与存货周转天数"],
+      "must_clarify": [], "unsupported_judgments": ["不得把存货增长直接等同于滞销或减值风险定论"]
+    },
+
+    {
+      "id": "QT-01", "category": "quarter_ttm", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪2025年上半年累计收入和第二季度收入分别是多少",
+      "variants": ["换成2024年"], "followups": ["第二季度占上半年多少"],
+      "period": {"quarters": ["2025Q2"]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "period_basis", "note": "累计与单季分列；单季=中报累计−一季度；给出披露时间与计算依据"}
+      ],
+      "acceptable_scopes": ["累计=YTD；单季=single；不得混用"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "QT-02", "category": "quarter_ttm", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪2024年第二季度营收",
+      "variants": [], "followups": ["切回年报后排名变了吗"],
+      "period": {"quarters": ["2024Q2"]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "period_switch", "note": "单季数值；切回年度后比较须先说明两期参与公司数"}
+      ],
+      "acceptable_scopes": ["单季与年度口径分开"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "QT-03", "category": "quarter_ttm", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪和长安汽车最近八季营收同比增速",
+      "variants": ["换成滚动四季"], "followups": ["再加上上汽集团"],
+      "period": {"quarters": ["latest8"]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "quarter_series", "note": "逐季同比增速；滚动四季需四个连续单季，缺季不补零"}
+      ],
+      "acceptable_scopes": ["同比=同财季上年同期；TTM=滚动四季合计"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "QT-04", "category": "quarter_ttm", "group": "dev", "sample": "us_sic3711",
+      "question": "特斯拉和福特最近八季营收同比增速",
+      "variants": ["换成滚动四季", "再加上通用汽车"], "followups": ["截至2024年10月31日"],
+      "period": {"quarters": ["latest8"]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "as_of", "note": "截止日后披露的数据不得使用；说明当时可见的版本"}
+      ],
+      "acceptable_scopes": ["按披露日选择当时已披露版本"],
+      "must_clarify": [], "unsupported_judgments": ["不得使用截止日之后的修订值而不说明"]
+    },
+    {
+      "id": "QT-05", "category": "quarter_ttm", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪2024年前三季度营收",
+      "variants": ["比亚迪2024年上半年和下半年的收入分别是多少"], "followups": [],
+      "period": {"quarters": ["2024Q1-Q3"]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "period_basis", "note": "前三季度累计口径；上下半年拆分须说明单季如何合计"}
+      ],
+      "acceptable_scopes": ["YTD 累计；缺季说明缺口"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "QT-06", "category": "quarter_ttm", "group": "dev", "sample": "us_sic3711",
+      "question": "特斯拉2025年各季度营收",
+      "variants": ["换成福特"], "followups": ["四季合计和年报一致吗"],
+      "period": {"quarters": ["2025Q1-Q4"]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "reconciliation", "note": "逐季列出；四季合计与年报差异须能解释（口径/修订）"}
+      ],
+      "acceptable_scopes": ["单季与年报分列，不混用"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+
+    {
+      "id": "FU-01", "category": "followups", "group": "dev", "sample": "c15",
+      "question": "比较茅台和五粮液盈利能力",
+      "variants": [], "followups": ["去掉2021年", "看看现金流", "总结刚才的发现"],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "context_inheritance", "note": "每轮标明沿用与改动；总结只引用已算结果并标轮次"}
+      ],
+      "acceptable_scopes": ["条件被后来改掉的轮次只作历史记录，不进入结论"],
+      "must_clarify": [], "unsupported_judgments": ["总结不得引入未计算的数字"]
+    },
+    {
+      "id": "FU-02", "category": "followups", "group": "dev", "sample": "us_sic3711",
+      "question": "福特和通用汽车2020到2024年的净利率",
+      "variants": [], "followups": ["再加上特斯拉", "只看2022年以后", "哪家营收最高"],
+      "period": {"years": [2020, 2024]}, "currency": "USD",
+      "expected_facts": [
+        {"kind": "context_inheritance", "note": "加公司只改公司集合；收窄年份保留指标；新问题需重算并说明口径"}
+      ],
+      "acceptable_scopes": ["净利率沿用；营收最高按同一年度比较"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "FU-03", "category": "followups", "group": "dev", "sample": "c15",
+      "question": "2024年毛利率高于60%且资产负债率低于30%的公司有哪些",
+      "variants": [], "followups": ["毛利率改成70%", "资产负债率改成40%"],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "threshold_followup", "note": "改阈值后指出名单增减与贴近门槛的公司"}
+      ],
+      "acceptable_scopes": ["逐步应用条件，展示每步筛掉的公司"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "FU-04", "category": "followups", "group": "dev", "sample": "cn_1858ffc4",
+      "question": "比亚迪2024年第二季度营收",
+      "variants": [], "followups": ["改为上半年累计", "再加上上汽集团", "截至2024年10月31日", "切回年度"],
+      "period": {"quarters": ["2024Q2"]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "period_followup", "note": "单季↔累计↔年度切换只改期间；截止日只影响披露选择"}
+      ],
+      "acceptable_scopes": ["每次只修改用户明确要求的条件"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "FU-05", "category": "followups", "group": "dev", "sample": "c15",
+      "question": "五粮液2021到2024年ROE怎么变的",
+      "variants": [], "followups": ["换成杜邦分解", "同行也这样吗"],
+      "period": {"years": [2021, 2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "method_switch", "note": "换方法沿用公司年份；同行比较须说明可比范围与样本"}
+      ],
+      "acceptable_scopes": ["杜邦沿用归母口径；同行为当年有效公司"],
+      "must_clarify": [], "unsupported_judgments": []
+    },
+    {
+      "id": "FU-06", "category": "followups", "group": "dev", "sample": "c15",
+      "question": "帮我看看山西汾酒的财务情况",
+      "variants": [], "followups": ["负债率呢", "和同行比呢"],
+      "period": {"years": [2024]}, "currency": "CNY",
+      "expected_facts": [
+        {"kind": "clarify_or_plan", "note": "宽泛问题先给可计算的入口或澄清；追问逐步聚焦"}
+      ],
+      "acceptable_scopes": ["默认最新年份；指标不明时给候选而非编造"],
+      "must_clarify": [], "unsupported_judgments": ["不得给出买卖建议"]
+    }
+  ]
+}

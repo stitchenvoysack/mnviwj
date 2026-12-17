@@ -1,0 +1,2237 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "贵州茅台资产负债率在 2021–2023 年下降，2023 年为低点 17.98%，此后回升，2024 年为 19.04%，比 2023 年增加 1.06 个百分点。",
+   "贵州茅台 2024 年资产负债率为 19.04%，低于同业中位数 28.18%，在 36 家中排第 7 位（从低到高）。",
+   "贵州茅台资产负债率从 2021 年的 22.81%下降到 2024 年的 19.04%。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "40429d5acfdfd8315e6d1745bfd25a97279d23ac058d9dcbc09bbdc410cda9c1"
+  },
+  "q": "2024年贵州茅台的资产负债率在同业中排第几",
+  "results": [
+   {
+    "currency": null,
+    "op": "peer_set",
+    "output": {
+     "basis": "酒、饮料和精制茶制造业",
+     "members": [
+      {
+       "code": "000568",
+       "name": "泸州老窖"
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒"
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒"
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒"
+      },
+      {
+       "code": "000848",
+       "name": "承德露露"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业"
+      },
+      {
+       "code": "000869",
+       "name": "张裕A"
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河"
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业"
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份"
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒"
+      },
+      {
+       "code": "002568",
+       "name": "百润股份"
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒"
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山"
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒"
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉"
+      },
+      {
+       "code": "600197",
+       "name": "伊力特"
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒"
+      },
+      {
+       "code": "600300",
+       "name": "维维股份"
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒"
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒"
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒"
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业"
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业"
+      },
+      {
+       "code": "600779",
+       "name": "水井坊"
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒"
+      },
+      {
+       "code": "601579",
+       "name": "会稽山"
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品"
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒"
+      },
+      {
+       "code": "603369",
+       "name": "今世缘"
+      },
+      {
+       "code": "603589",
+       "name": "口子窖"
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘"
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份"
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒"
+      }
+     ],
+     "mode": "industry",
+     "n": 36,
+     "year": 2024
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 比较对象：酒、饮料和精制茶制造业，2024 年共 36 家"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "cross_section",
+    "output": {
+     "basis": "R1 名单",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 36,
+      "units": [
+       "%"
+      ]
+     },
+     "excluded": {},
+     "members": [
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "percentile": {
+        "fraction": "25/18",
+        "value": 1.388888889
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "value": {
+        "fraction": "3087173385500/225820706721",
+        "value": 13.670904809
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "percentile": {
+        "fraction": "25/6",
+        "value": 4.166666667
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "value": {
+        "fraction": "9710664750/695581901",
+        "value": 13.960490829
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "percentile": {
+        "fraction": "125/18",
+        "value": 6.944444444
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "value": {
+        "fraction": "9866388212200/692068031969",
+        "value": 14.256384859
+       }
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河",
+       "percentile": {
+        "fraction": "175/18",
+        "value": 9.722222222
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "value": {
+        "fraction": "311534980260/19258437587",
+        "value": 16.176544896
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "percentile": {
+        "fraction": "25/2",
+        "value": 12.5
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "value": {
+        "fraction": "2746025092900/167225876943",
+        "value": 16.421053626
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "percentile": {
+        "fraction": "275/18",
+        "value": 15.277777778
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "value": {
+        "fraction": "1646043251420/91262312603",
+        "value": 18.036396454
+       }
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "percentile": {
+        "fraction": "325/18",
+        "value": 18.055555556
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "value": {
+        "fraction": "56933264798100/2989445799187",
+        "value": 19.044755658
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "percentile": {
+        "fraction": "125/6",
+        "value": 20.833333333
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "value": {
+        "fraction": "2781446421675/126985089272",
+        "value": 21.903724584
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "percentile": {
+        "fraction": "425/18",
+        "value": 23.611111111
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "value": {
+        "fraction": "1394192304175/63040663307",
+        "value": 22.115761971
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "percentile": {
+        "fraction": "475/18",
+        "value": 26.388888889
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "value": {
+        "fraction": "935036241475/42026482882",
+        "value": 22.248738827
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "percentile": {
+        "fraction": "175/6",
+        "value": 29.166666667
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "value": {
+        "fraction": "31445784627500/1365894841761",
+        "value": 23.022112439
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "percentile": {
+        "fraction": "575/18",
+        "value": 31.944444444
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "value": {
+        "fraction": "78261096828700/3367263260981",
+        "value": 23.241751762
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "percentile": {
+        "fraction": "625/18",
+        "value": 34.722222222
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "value": {
+        "fraction": "11405848451500/468555000797",
+        "value": 24.342603178
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "percentile": {
+        "fraction": "75/2",
+        "value": 37.5
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "value": {
+        "fraction": "5762443760850/229567209943",
+        "value": 25.10133639
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "percentile": {
+        "fraction": "725/18",
+        "value": 40.277777778
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "value": {
+        "fraction": "35175979112000/1338929909001",
+        "value": 26.271710622
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "percentile": {
+        "fraction": "775/18",
+        "value": 43.055555556
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "value": {
+        "fraction": "518574249714800/18825221870417",
+        "value": 27.546780234
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "percentile": {
+        "fraction": "275/6",
+        "value": 45.833333333
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "value": {
+        "fraction": "38091820867000/1382466977417",
+        "value": 27.5535123
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "percentile": {
+        "fraction": "875/18",
+        "value": 48.611111111
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "value": {
+        "fraction": "12913827817700/460459196593",
+        "value": 28.045542175
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "percentile": {
+        "fraction": "925/18",
+        "value": 51.388888889
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "value": {
+        "fraction": "394211498160/13923612577",
+        "value": 28.31244377
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "percentile": {
+        "fraction": "325/6",
+        "value": 54.166666667
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "value": {
+        "fraction": "104132944644350/3416729778229",
+        "value": 30.47737205
+       }
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒",
+       "percentile": {
+        "fraction": "1025/18",
+        "value": 56.944444444
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "value": {
+        "fraction": "5049901030400/159759938501",
+        "value": 31.609307551
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "percentile": {
+        "fraction": "1075/18",
+        "value": 59.722222222
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "value": {
+        "fraction": "74231608956000/2314709247713",
+        "value": 32.069517599
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "percentile": {
+        "fraction": "125/2",
+        "value": 62.5
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "value": {
+        "fraction": "1480846617850/44188871237",
+        "value": 33.511754802
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "percentile": {
+        "fraction": "1175/18",
+        "value": 65.277777778
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "value": {
+        "fraction": "26129593184800/764217112693",
+        "value": 34.191321747
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "percentile": {
+        "fraction": "1225/18",
+        "value": 68.055555556
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "value": {
+        "fraction": "87682468573000/2422189838569",
+        "value": 36.199668241
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "percentile": {
+        "fraction": "425/6",
+        "value": 70.833333333
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "value": {
+        "fraction": "148286269787600/4052241370209",
+        "value": 36.593641948
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "percentile": {
+        "fraction": "1325/18",
+        "value": 73.611111111
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "value": {
+        "fraction": "5838548002250/147526361163",
+        "value": 39.576303219
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "percentile": {
+        "fraction": "1375/18",
+        "value": 76.388888889
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "value": {
+        "fraction": "539021095525/12855096458",
+        "value": 41.930536833
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "percentile": {
+        "fraction": "475/6",
+        "value": 79.166666667
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "value": {
+        "fraction": "17108392882550/405932427307",
+        "value": 42.145913289
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "percentile": {
+        "fraction": "1475/18",
+        "value": 81.944444444
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "value": {
+        "fraction": "39849756907100/917273435367",
+        "value": 43.443705411
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "percentile": {
+        "fraction": "1525/18",
+        "value": 84.722222222
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "value": {
+        "fraction": "43070629775800/961276160411",
+        "value": 44.80567765
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "percentile": {
+        "fraction": "175/2",
+        "value": 87.5
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "value": {
+        "fraction": "5271547789700/108080232761",
+        "value": 48.774393384
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "percentile": {
+        "fraction": "1625/18",
+        "value": 90.277777778
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "value": {
+        "fraction": "79402123496000/1499454207957",
+        "value": 52.954016918
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "percentile": {
+        "fraction": "1675/18",
+        "value": 93.055555556
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "value": {
+        "fraction": "4896949268650/72620489399",
+        "value": 67.432060968
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "percentile": {
+        "fraction": "575/6",
+        "value": 95.833333333
+       },
+       "rank": 35,
+       "tie_count": 1,
+       "value": {
+        "fraction": "3370853987300/49026529531",
+        "value": 68.755712867
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "percentile": {
+        "fraction": "1775/18",
+        "value": 98.611111111
+       },
+       "rank": 36,
+       "tie_count": 1,
+       "value": {
+        "fraction": "85146816139500/1096833971939",
+        "value": 77.629630662
+       }
+      }
+     ],
+     "metric_id": "debt_to_assets",
+     "n": 36,
+     "order": "asc",
+     "order_default": false,
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "histogram": [
+       {
+        "count": 7,
+        "hi": 20.066777394,
+        "lo": 13.670904809
+       },
+       {
+        "count": 8,
+        "hi": 26.46264998,
+        "lo": 20.066777394
+       },
+       {
+        "count": 7,
+        "hi": 32.858522565,
+        "lo": 26.46264998
+       },
+       {
+        "count": 4,
+        "hi": 39.25439515,
+        "lo": 32.858522565
+       },
+       {
+        "count": 5,
+        "hi": 45.650267736,
+        "lo": 39.25439515
+       },
+       {
+        "count": 1,
+        "hi": 52.046140321,
+        "lo": 45.650267736
+       },
+       {
+        "count": 1,
+        "hi": 58.442012906,
+        "lo": 52.046140321
+       },
+       {
+        "count": 0,
+        "hi": 64.837885492,
+        "lo": 58.442012906
+       },
+       {
+        "count": 2,
+        "hi": 71.233758077,
+        "lo": 64.837885492
+       },
+       {
+        "count": 1,
+        "hi": 77.629630662,
+        "lo": 71.233758077
+       }
+      ],
+      "max": {
+       "fraction": "85146816139500/1096833971939",
+       "value": 77.629630662
+      },
+      "median": {
+       "fraction": "180662722575108340490890/6411255460877610350161",
+       "value": 28.178992972
+      },
+      "min": {
+       "fraction": "3087173385500/225820706721",
+       "value": 13.670904809
+      },
+      "q1": {
+       "fraction": "235428913641631446805825/10597509429366244043096",
+       "value": 22.215494613
+      },
+      "q3": {
+       "fraction": "101561704681219308729025/2528620803797480080872",
+       "value": 40.164861623
+      }
+     },
+     "target": {
+      "available": true,
+      "code": "600519",
+      "diff_vs_median": {
+       "fraction": "-175067712229434374490628491975412330/19166100705035285885631833559119107",
+       "value": -9.134237314
+      },
+      "name": "贵州茅台",
+      "percentile": {
+       "fraction": "325/18",
+       "value": 18.055555556
+      },
+      "rank": 7,
+      "tie_count": 1,
+      "value": {
+       "fraction": "56933264798100/2989445799187",
+       "value": 19.044755658
+      }
+     },
+     "unit": "%",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600616",
+       "currency": null,
+       "evidence": [
+        "row:600616:2024"
+       ],
+       "id": "V4cf97afaabf1",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3087173385500/225820706721",
+        "value": 13.670904809
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000869",
+       "currency": null,
+       "evidence": [
+        "row:000869:2024"
+       ],
+       "id": "V0464813b2f98",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "9710664750/695581901",
+        "value": 13.960490829
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600059",
+       "currency": null,
+       "evidence": [
+        "row:600059:2024"
+       ],
+       "id": "V4675a9eb00f0",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "9866388212200/692068031969",
+        "value": 14.256384859
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000929",
+       "currency": null,
+       "evidence": [
+        "row:000929:2024"
+       ],
+       "id": "V5994f6fcce94",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "311534980260/19258437587",
+        "value": 16.176544896
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002646",
+       "currency": null,
+       "evidence": [
+        "row:002646:2024"
+       ],
+       "id": "V31d0a33292ae",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "2746025092900/167225876943",
+        "value": 16.421053626
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "601579",
+       "currency": null,
+       "evidence": [
+        "row:601579:2024"
+       ],
+       "id": "V8b8ea4274e6e",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "1646043251420/91262312603",
+        "value": 18.036396454
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "Vb543d5ce2743",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "56933264798100/2989445799187",
+        "value": 19.044755658
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000799",
+       "currency": null,
+       "evidence": [
+        "row:000799:2024"
+       ],
+       "id": "Va1059b488db9",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "2781446421675/126985089272",
+        "value": 21.903724584
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600197",
+       "currency": null,
+       "evidence": [
+        "row:600197:2024"
+       ],
+       "id": "V6c3c9f9323b2",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "1394192304175/63040663307",
+        "value": 22.115761971
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600573",
+       "currency": null,
+       "evidence": [
+        "row:600573:2024"
+       ],
+       "id": "V7dc458d1455b",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "935036241475/42026482882",
+        "value": 22.248738827
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603589",
+       "currency": null,
+       "evidence": [
+        "row:603589:2024"
+       ],
+       "id": "V5222e7a4faa0",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "31445784627500/1365894841761",
+        "value": 23.022112439
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002304",
+       "currency": null,
+       "evidence": [
+        "row:002304:2024"
+       ],
+       "id": "V5cb6275f4581",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "78261096828700/3367263260981",
+        "value": 23.241751762
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600300",
+       "currency": null,
+       "evidence": [
+        "row:600300:2024"
+       ],
+       "id": "V456cc3a3e6f0",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "11405848451500/468555000797",
+        "value": 24.342603178
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000848",
+       "currency": null,
+       "evidence": [
+        "row:000848:2024"
+       ],
+       "id": "V172ed0b54009",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5762443760850/229567209943",
+        "value": 25.10133639
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603198",
+       "currency": null,
+       "evidence": [
+        "row:603198:2024"
+       ],
+       "id": "Vae8d87d45a58",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "35175979112000/1338929909001",
+        "value": 26.271710622
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000858",
+       "currency": null,
+       "evidence": [
+        "row:000858:2024"
+       ],
+       "id": "Vcd8ef3e027ab",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "518574249714800/18825221870417",
+        "value": 27.546780234
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603156",
+       "currency": null,
+       "evidence": [
+        "row:603156:2024"
+       ],
+       "id": "Vd7ad41819651",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "38091820867000/1382466977417",
+        "value": 27.5535123
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603919",
+       "currency": null,
+       "evidence": [
+        "row:603919:2024"
+       ],
+       "id": "V51d21016448b",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "12913827817700/460459196593",
+        "value": 28.045542175
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603711",
+       "currency": null,
+       "evidence": [
+        "row:603711:2024"
+       ],
+       "id": "V9ac00011a9ee",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "394211498160/13923612577",
+        "value": 28.31244377
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000568",
+       "currency": null,
+       "evidence": [
+        "row:000568:2024"
+       ],
+       "id": "Vc9b99426dbcf",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "104132944644350/3416729778229",
+        "value": 30.47737205
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600199",
+       "currency": null,
+       "evidence": [
+        "row:600199:2024"
+       ],
+       "id": "Vad7961e88f0f",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5049901030400/159759938501",
+        "value": 31.609307551
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000729",
+       "currency": null,
+       "evidence": [
+        "row:000729:2024"
+       ],
+       "id": "V02b6bbe53801",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "74231608956000/2314709247713",
+        "value": 32.069517599
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002461",
+       "currency": null,
+       "evidence": [
+        "row:002461:2024"
+       ],
+       "id": "Vbfa69f3f7b3e",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "1480846617850/44188871237",
+        "value": 33.511754802
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600809",
+       "currency": null,
+       "evidence": [
+        "row:600809:2024"
+       ],
+       "id": "V9055a3610322",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "26129593184800/764217112693",
+        "value": 34.191321747
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603369",
+       "currency": null,
+       "evidence": [
+        "row:603369:2024"
+       ],
+       "id": "Va3ae70d3c6a9",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "87682468573000/2422189838569",
+        "value": 36.199668241
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000596",
+       "currency": null,
+       "evidence": [
+        "row:000596:2024"
+       ],
+       "id": "Vbee8ad7bb2d2",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "148286269787600/4052241370209",
+        "value": 36.593641948
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600702",
+       "currency": null,
+       "evidence": [
+        "row:600702:2024"
+       ],
+       "id": "Ve3e3f608252f",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5838548002250/147526361163",
+        "value": 39.576303219
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600600",
+       "currency": null,
+       "evidence": [
+        "row:600600:2024"
+       ],
+       "id": "V26e96be61541",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "539021095525/12855096458",
+        "value": 41.930536833
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002568",
+       "currency": null,
+       "evidence": [
+        "row:002568:2024"
+       ],
+       "id": "V316422f48d64",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "17108392882550/405932427307",
+        "value": 42.145913289
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600779",
+       "currency": null,
+       "evidence": [
+        "row:600779:2024"
+       ],
+       "id": "Vcd57f0dd0c06",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "39849756907100/917273435367",
+        "value": 43.443705411
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600559",
+       "currency": null,
+       "evidence": [
+        "row:600559:2024"
+       ],
+       "id": "Vfdf47466ae6a",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "43070629775800/961276160411",
+        "value": 44.80567765
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "603779",
+       "currency": null,
+       "evidence": [
+        "row:603779:2024"
+       ],
+       "id": "V0ecc51d20061",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5271547789700/108080232761",
+        "value": 48.774393384
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000860",
+       "currency": null,
+       "evidence": [
+        "row:000860:2024"
+       ],
+       "id": "V1fc39b1333ad",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "79402123496000/1499454207957",
+        "value": 52.954016918
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600189",
+       "currency": null,
+       "evidence": [
+        "row:600189:2024"
+       ],
+       "id": "V2193a7ef9549",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "4896949268650/72620489399",
+        "value": 67.432060968
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000995",
+       "currency": null,
+       "evidence": [
+        "row:000995:2024"
+       ],
+       "id": "V097fbd1c50a3",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3370853987300/49026529531",
+        "value": 68.755712867
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600132",
+       "currency": null,
+       "evidence": [
+        "row:600132:2024"
+       ],
+       "id": "V54073d5b9365",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "85146816139500/1096833971939",
+        "value": 77.629630662
+       }
+      }
+     ],
+     "year": 2024,
+     "zh_name": "资产负债率"
+    },
+    "result_id": "R2",
+    "signals": [],
+    "summary": [
+     "R2 2024 年资产负债率（R1 名单，有效 36 家）：中位数 28.18%，四分位 22.22%–40.16%",
+     "R2 贵州茅台为 19.04%，从低到高排第 7/36，比中位数低 9.13 个百分点"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "600519",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 4,
+      "units": [
+       "%"
+      ]
+     },
+     "metrics": [
+      {
+       "available_n": 4,
+       "metric_id": "debt_to_assets",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "58210688454560/2551681951599",
+          "value": 22.812673977
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-15484515380790326586460480/4638608318687500155475257",
+          "value": -3.338181264
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "35401960594400/1817863043543",
+          "value": 19.474492713
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-2954888847537975482335804/1982922536273756644587367",
+          "value": -1.490168574
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "19617276318972/1090798640369",
+          "value": 17.984324139
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "3457943550294269224223136/3260883413209998205580003",
+          "value": 1.060431519
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "56933264798100/2989445799187",
+          "value": 19.044755658
+         },
+         "year": 2024
+        }
+       ],
+       "unit": "%",
+       "zh_name": "资产负债率"
+      }
+     ],
+     "name": "贵州茅台",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2021"
+       ],
+       "id": "V4a0635087d93",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "58210688454560/2551681951599",
+        "value": 22.812673977
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2022"
+       ],
+       "id": "V1a5517a0da7a",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "35401960594400/1817863043543",
+        "value": 19.474492713
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2023"
+       ],
+       "id": "V6f87a76ae192",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "19617276318972/1090798640369",
+        "value": 17.984324139
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": null,
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600519",
+       "currency": null,
+       "evidence": [
+        "row:600519:2024"
+       ],
+       "id": "Vb543d5ce2743",
+       "metric_id": "debt_to_assets",
+       "missing_reason": null,
+       "period": {
+        "end": null,
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "56933264798100/2989445799187",
+        "value": 19.044755658
+       }
+      }
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "result_id": "R3",
+    "signals": [],
+    "summary": [
+     "R3 贵州茅台 资产负债率：2021 年 22.81%，2022 年 19.47%，2023 年 17.98%，2024 年 19.04%"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "industry": "酒、饮料和精制茶制造业",
+     "year": 2024
+    },
+    "op": "peer_set",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "metric": "debt_to_assets",
+     "order": "asc",
+     "peers": {
+      "ref": "R1"
+     },
+     "target": "600519",
+     "year": 2024
+    },
+    "op": "cross_section",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "debt_to_assets"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "op": "series",
+    "sub_question": "Q2"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "在 2024 年酒、饮料和精制茶制造业同业中，按资产负债率升序计算企业 `600519` 的行业排名、分位数与中位数对比。",
+   "reason": null,
+   "source": "rule_only"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

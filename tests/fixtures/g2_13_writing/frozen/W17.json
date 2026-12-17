@@ -1,0 +1,1063 @@
+{
+ "case": {
+  "id": "W17",
+  "category": "screen_coverage",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "筛选2024年酒、饮料和精制茶制造业中毛利率高于60%且资产负债率低于30%的公司",
+  "source": "开发题库 intent_benchmark_m2_50 M2_SC01",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "rule",
+  "parse_rule": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "conditions": [
+     {
+      "metric": "gross_margin_pct",
+      "op": "gt",
+      "threshold": 60
+     },
+     {
+      "metric": "debt_to_assets",
+      "op": "lt",
+      "threshold": 30
+     }
+    ],
+    "industry": "酒、饮料和精制茶制造业",
+    "sample": "c15",
+    "sort_by": {
+     "metric": "gross_margin_pct",
+     "order": "desc"
+    },
+    "task": "screen",
+    "year": 2024
+   },
+   "parent_plan_id": "PL_6737fce00cd7",
+   "diff": [],
+   "same_universe": null,
+   "mode": "rule",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "27d37236c2b6aead",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "conditions": [
+      {
+       "metric": "gross_margin_pct",
+       "op": "gt",
+       "threshold": 60
+      },
+      {
+       "metric": "debt_to_assets",
+       "op": "lt",
+       "threshold": 30
+      }
+     ],
+     "industry": "酒、饮料和精制茶制造业",
+     "sample": "c15",
+     "sort_by": {
+      "metric": "gross_margin_pct",
+      "order": "desc"
+     },
+     "task": "screen",
+     "year": 2024
+    },
+    "groups": [
+     {
+      "condition_count": 2,
+      "cutoff_tie_extended": false,
+      "funnel": [
+       {
+        "boundary_companies": [
+         {
+          "code": "603919",
+          "distance": 0.9236313978895541,
+          "fraction": "18406640646000/302126452801",
+          "name": "金徽酒",
+          "passed": true,
+          "value": 60.92363139788955
+         },
+         {
+          "code": "600702",
+          "distance": 5.517089089185396,
+          "fraction": "35097957414400/535706911011",
+          "name": "舍得酒业",
+          "passed": true,
+          "value": 65.51708908918539
+         },
+         {
+          "code": "002646",
+          "distance": 0.1566370410534555,
+          "fraction": "7509388951300/125484073421",
+          "name": "天佑德酒",
+          "passed": false,
+          "value": 59.84336295894654
+         },
+         {
+          "code": "000869",
+          "distance": 2.49264943500388,
+          "fraction": "188467594800/3277278347",
+          "name": "张裕A",
+          "passed": false,
+          "value": 57.50735056499612
+         }
+        ],
+        "filtered_out_codes": [
+         "000729",
+         "000848",
+         "000860",
+         "000869",
+         "000929",
+         "002461",
+         "002646",
+         "600059",
+         "600132",
+         "600189",
+         "600197",
+         "600199",
+         "600300",
+         "600573",
+         "600600",
+         "600616",
+         "601579",
+         "603156",
+         "603711",
+         "603779"
+        ],
+        "filtered_out_count": 20,
+        "filtered_out_names": [
+         "燕京啤酒(000729)",
+         "承德露露(000848)",
+         "顺鑫农业(000860)",
+         "张裕A(000869)",
+         "兰州黄河(000929)",
+         "珠江啤酒(002461)",
+         "天佑德酒(002646)",
+         "古越龙山(600059)",
+         "重庆啤酒(600132)",
+         "泉阳泉(600189)",
+         "伊力特(600197)",
+         "金种子酒(600199)",
+         "维维股份(600300)",
+         "惠泉啤酒(600573)",
+         "青岛啤酒(600600)",
+         "金枫酒业(600616)",
+         "会稽山(601579)",
+         "养元饮品(603156)",
+         "香飘飘(603711)",
+         "威龙股份(603779)"
+        ],
+        "input_count": 36,
+        "metric": "gross_margin_pct",
+        "op": "gt",
+        "passed_count": 16,
+        "step": 1,
+        "threshold": 60,
+        "threshold_fraction": "60/1",
+        "unit": "%",
+        "zh_name": "毛利率"
+       },
+       {
+        "boundary_companies": [
+         {
+          "code": "603919",
+          "distance": 1.9544578254682234,
+          "fraction": "12913827817700/460459196593",
+          "name": "金徽酒",
+          "passed": true,
+          "value": 28.045542174531775
+         },
+         {
+          "code": "000858",
+          "distance": 2.453219766311684,
+          "fraction": "518574249714800/18825221870417",
+          "name": "五粮液",
+          "passed": true,
+          "value": 27.546780233688317
+         },
+         {
+          "code": "000568",
+          "distance": 0.47737204969291597,
+          "fraction": "104132944644350/3416729778229",
+          "name": "泸州老窖",
+          "passed": false,
+          "value": 30.477372049692917
+         },
+         {
+          "code": "600809",
+          "distance": 4.191321747196645,
+          "fraction": "26129593184800/764217112693",
+          "name": "山西汾酒",
+          "passed": false,
+          "value": 34.191321747196646
+         }
+        ],
+        "filtered_out_codes": [
+         "000568",
+         "000596",
+         "000995",
+         "002568",
+         "600559",
+         "600702",
+         "600779",
+         "600809",
+         "603369"
+        ],
+        "filtered_out_count": 9,
+        "filtered_out_names": [
+         "泸州老窖(000568)",
+         "古井贡酒(000596)",
+         "皇台酒业(000995)",
+         "百润股份(002568)",
+         "老白干酒(600559)",
+         "舍得酒业(600702)",
+         "水井坊(600779)",
+         "山西汾酒(600809)",
+         "今世缘(603369)"
+        ],
+        "input_count": 16,
+        "metric": "debt_to_assets",
+        "op": "lt",
+        "passed_count": 7,
+        "step": 2,
+        "threshold": 30,
+        "threshold_fraction": "30/1",
+        "unit": "%",
+        "zh_name": "资产负债率"
+       }
+      ],
+      "matched": 7,
+      "n": 7,
+      "rate": 0.19444444444444445,
+      "sort_by": {
+       "metric": "gross_margin_pct",
+       "order": "desc"
+      },
+      "tie_policy": "include_ties",
+      "top_n": null
+     },
+     {
+      "matched": 0,
+      "n": 29,
+      "rate": 0.8055555555555556
+     }
+    ],
+    "records": [
+     {
+      "code": "600519",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "56933264798100/2989445799187",
+        "value": 19.044755657916056
+       },
+       "gross_margin_pct": {
+        "fraction": "785548349541800/8544957613817",
+        "value": 91.93121663606458
+       }
+      },
+      "matched": true,
+      "metric_fraction": "785548349541800/8544957613817",
+      "metric_value": 91.93121663606458,
+      "name": "贵州茅台",
+      "observed": true,
+      "rank": 1,
+      "tie_count": 1
+     },
+     {
+      "code": "000858",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "518574249714800/18825221870417",
+        "value": 27.546780233688317
+       },
+       "gross_margin_pct": {
+        "fraction": "68713755238960/891751783227",
+        "value": 77.05479992459803
+       }
+      },
+      "matched": true,
+      "metric_fraction": "68713755238960/891751783227",
+      "metric_value": 77.05479992459803,
+      "name": "五粮液",
+      "observed": true,
+      "rank": 2,
+      "tie_count": 1
+     },
+     {
+      "code": "603589",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "31445784627500/1365894841761",
+        "value": 23.022112439459878
+       },
+       "gross_margin_pct": {
+        "fraction": "14954100390200/200490178757",
+        "value": 74.58769543182866
+       }
+      },
+      "matched": true,
+      "metric_fraction": "14954100390200/200490178757",
+      "metric_value": 74.58769543182866,
+      "name": "口子窖",
+      "observed": true,
+      "rank": 3,
+      "tie_count": 1
+     },
+     {
+      "code": "603198",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "35175979112000/1338929909001",
+        "value": 26.27171062169
+       },
+       "gross_margin_pct": {
+        "fraction": "27149745949550/367188452969",
+        "value": 73.93954175307938
+       }
+      },
+      "matched": true,
+      "metric_fraction": "27149745949550/367188452969",
+      "metric_value": 73.93954175307938,
+      "name": "迎驾贡酒",
+      "observed": true,
+      "rank": 4,
+      "tie_count": 1
+     },
+     {
+      "code": "002304",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "78261096828700/3367263260981",
+        "value": 23.24175176190407
+       },
+       "gross_margin_pct": {
+        "fraction": "52812696592250/721907424839",
+        "value": 73.15715945715381
+       }
+      },
+      "matched": true,
+      "metric_fraction": "52812696592250/721907424839",
+      "metric_value": 73.15715945715381,
+      "name": "洋河股份",
+      "observed": true,
+      "rank": 5,
+      "tie_count": 1
+     },
+     {
+      "code": "000799",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "2781446421675/126985089272",
+        "value": 21.903724583893364
+       },
+       "gross_margin_pct": {
+        "fraction": "2539495387850/35583228311",
+        "value": 71.36776252156285
+       }
+      },
+      "matched": true,
+      "metric_fraction": "2539495387850/35583228311",
+      "metric_value": 71.36776252156285,
+      "name": "酒鬼酒",
+      "observed": true,
+      "rank": 6,
+      "tie_count": 1
+     },
+     {
+      "code": "603919",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "12913827817700/460459196593",
+        "value": 28.045542174531775
+       },
+       "gross_margin_pct": {
+        "fraction": "18406640646000/302126452801",
+        "value": 60.92363139788955
+       }
+      },
+      "matched": true,
+      "metric_fraction": "18406640646000/302126452801",
+      "metric_value": 60.92363139788955,
+      "name": "金徽酒",
+      "observed": true,
+      "rank": 7,
+      "tie_count": 1
+     },
+     {
+      "code": "000568",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "104132944644350/3416729778229",
+        "value": 30.477372049692917
+       },
+       "gross_margin_pct": {
+        "fraction": "273081320244000/3119624820833",
+        "value": 87.53659043239757
+       }
+      },
+      "matched": false,
+      "metric_fraction": "273081320244000/3119624820833",
+      "metric_value": 87.53659043239757,
+      "name": "泸州老窖",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000596",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "148286269787600/4052241370209",
+        "value": 36.593641947826995
+       },
+       "gross_margin_pct": {
+        "fraction": "20933192818500/261976978511",
+        "value": 79.90470360211842
+       }
+      },
+      "matched": false,
+      "metric_fraction": "20933192818500/261976978511",
+      "metric_value": 79.90470360211842,
+      "name": "古井贡酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000729",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "74231608956000/2314709247713",
+        "value": 32.06951759895675
+       },
+       "gross_margin_pct": {
+        "fraction": "1194433368500/29334033843",
+        "value": 40.71834698537475
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1194433368500/29334033843",
+      "metric_value": 40.71834698537475,
+      "name": "燕京啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000848",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "5762443760850/229567209943",
+        "value": 25.101336389812708
+       },
+       "gross_margin_pct": {
+        "fraction": "13458982067300/328729224227",
+        "value": 40.94245681669623
+       }
+      },
+      "matched": false,
+      "metric_fraction": "13458982067300/328729224227",
+      "metric_value": 40.94245681669623,
+      "name": "承德露露",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000860",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "79402123496000/1499454207957",
+        "value": 52.95401691805251
+       },
+       "gross_margin_pct": {
+        "fraction": "32881404622700/912583246181",
+        "value": 36.031128952128896
+       }
+      },
+      "matched": false,
+      "metric_fraction": "32881404622700/912583246181",
+      "metric_value": 36.031128952128896,
+      "name": "顺鑫农业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000869",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "9710664750/695581901",
+        "value": 13.960490829389766
+       },
+       "gross_margin_pct": {
+        "fraction": "188467594800/3277278347",
+        "value": 57.50735056499612
+       }
+      },
+      "matched": false,
+      "metric_fraction": "188467594800/3277278347",
+      "metric_value": 57.50735056499612,
+      "name": "张裕A",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000929",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "311534980260/19258437587",
+        "value": 16.176544896367663
+       },
+       "gross_margin_pct": {
+        "fraction": "83359367650/10526498833",
+        "value": 7.919002222151294
+       }
+      },
+      "matched": false,
+      "metric_fraction": "83359367650/10526498833",
+      "metric_value": 7.919002222151294,
+      "name": "兰州黄河",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000995",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "3370853987300/49026529531",
+        "value": 68.75571286702178
+       },
+       "gross_margin_pct": {
+        "fraction": "285086000675/4309854506",
+        "value": 66.14747673688639
+       }
+      },
+      "matched": false,
+      "metric_fraction": "285086000675/4309854506",
+      "metric_value": 66.14747673688639,
+      "name": "皇台酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002461",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "1480846617850/44188871237",
+        "value": 33.511754801513575
+       },
+       "gross_margin_pct": {
+        "fraction": "26536466370300/573107936633",
+        "value": 46.30273753701845
+       }
+      },
+      "matched": false,
+      "metric_fraction": "26536466370300/573107936633",
+      "metric_value": 46.30273753701845,
+      "name": "珠江啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002568",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "17108392882550/405932427307",
+        "value": 42.145913289186936
+       },
+       "gross_margin_pct": {
+        "fraction": "10618319335050/152406499513",
+        "value": 69.67104007361758
+       }
+      },
+      "matched": false,
+      "metric_fraction": "10618319335050/152406499513",
+      "metric_value": 69.67104007361758,
+      "name": "百润股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002646",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "2746025092900/167225876943",
+        "value": 16.42105362578544
+       },
+       "gross_margin_pct": {
+        "fraction": "7509388951300/125484073421",
+        "value": 59.84336295894654
+       }
+      },
+      "matched": false,
+      "metric_fraction": "7509388951300/125484073421",
+      "metric_value": 59.84336295894654,
+      "name": "天佑德酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600059",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "9866388212200/692068031969",
+        "value": 14.256384858767682
+       },
+       "gross_margin_pct": {
+        "fraction": "1798767027725/48406922103",
+        "value": 37.15929353858923
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1798767027725/48406922103",
+      "metric_value": 37.15929353858923,
+      "name": "古越龙山",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600132",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "85146816139500/1096833971939",
+        "value": 77.62963066231086
+       },
+       "gross_margin_pct": {
+        "fraction": "35566105100900/732229892123",
+        "value": 48.5723206379638
+       }
+      },
+      "matched": false,
+      "metric_fraction": "35566105100900/732229892123",
+      "metric_value": 48.5723206379638,
+      "name": "重庆啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600189",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "4896949268650/72620489399",
+        "value": 67.43206096759563
+       },
+       "gross_margin_pct": {
+        "fraction": "3822893527600/119790735839",
+        "value": 31.913098294495903
+       }
+      },
+      "matched": false,
+      "metric_fraction": "3822893527600/119790735839",
+      "metric_value": 31.913098294495903,
+      "name": "泉阳泉",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600197",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "1394192304175/63040663307",
+        "value": 22.11576197073722
+       },
+       "gross_margin_pct": {
+        "fraction": "2303599131980/44058753897",
+        "value": 52.284709126484266
+       }
+      },
+      "matched": false,
+      "metric_fraction": "2303599131980/44058753897",
+      "metric_value": 52.284709126484266,
+      "name": "伊力特",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600199",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "5049901030400/159759938501",
+        "value": 31.609307550956466
+       },
+       "gross_margin_pct": {
+        "fraction": "3233022657300/92518462987",
+        "value": 34.944621353624086
+       }
+      },
+      "matched": false,
+      "metric_fraction": "3233022657300/92518462987",
+      "metric_value": 34.944621353624086,
+      "name": "金种子酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600300",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "11405848451500/468555000797",
+        "value": 24.342603178066494
+       },
+       "gross_margin_pct": {
+        "fraction": "9875160528400/365639706341",
+        "value": 27.00789973611429
+       }
+      },
+      "matched": false,
+      "metric_fraction": "9875160528400/365639706341",
+      "metric_value": 27.00789973611429,
+      "name": "维维股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600559",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "43070629775800/961276160411",
+        "value": 44.80567764978679
+       },
+       "gross_margin_pct": {
+        "fraction": "35330141968200/535750386629",
+        "value": 65.94515440390275
+       }
+      },
+      "matched": false,
+      "metric_fraction": "35330141968200/535750386629",
+      "metric_value": 65.94515440390275,
+      "name": "老白干酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600573",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "935036241475/42026482882",
+        "value": 22.24873882738061
+       },
+       "gross_margin_pct": {
+        "fraction": "252205828750/8088295061",
+        "value": 31.181581142617024
+       }
+      },
+      "matched": false,
+      "metric_fraction": "252205828750/8088295061",
+      "metric_value": 31.181581142617024,
+      "name": "惠泉啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600600",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "539021095525/12855096458",
+        "value": 41.930536833082705
+       },
+       "gross_margin_pct": {
+        "fraction": "1292791428800/32137830111",
+        "value": 40.226469065735365
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1292791428800/32137830111",
+      "metric_value": 40.226469065735365,
+      "name": "青岛啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600616",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "3087173385500/225820706721",
+        "value": 13.670904809071306
+       },
+       "gross_margin_pct": {
+        "fraction": "12142969669/288884811",
+        "value": 42.033949888074936
+       }
+      },
+      "matched": false,
+      "metric_fraction": "12142969669/288884811",
+      "metric_value": 42.033949888074936,
+      "name": "金枫酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600702",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "5838548002250/147526361163",
+        "value": 39.57630321945691
+       },
+       "gross_margin_pct": {
+        "fraction": "35097957414400/535706911011",
+        "value": 65.51708908918539
+       }
+      },
+      "matched": false,
+      "metric_fraction": "35097957414400/535706911011",
+      "metric_value": 65.51708908918539,
+      "name": "舍得酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600779",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "39849756907100/917273435367",
+        "value": 43.443705410651255
+       },
+       "gross_margin_pct": {
+        "fraction": "10792972992575/130419092981",
+        "value": 82.75608076915061
+       }
+      },
+      "matched": false,
+      "metric_fraction": "10792972992575/130419092981",
+      "metric_value": 82.75608076915061,
+      "name": "水井坊",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600809",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "26129593184800/764217112693",
+        "value": 34.191321747196646
+       },
+       "gross_margin_pct": {
+        "fraction": "137206576894950/1800549616073",
+        "value": 76.20260817593999
+       }
+      },
+      "matched": false,
+      "metric_fraction": "137206576894950/1800549616073",
+      "metric_value": 76.20260817593999,
+      "name": "山西汾酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "601579",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "1646043251420/91262312603",
+        "value": 18.03639645403738
+       },
+       "gross_margin_pct": {
+        "fraction": "8496227250200/163145362053",
+        "value": 52.077651140581516
+       }
+      },
+      "matched": false,
+      "metric_fraction": "8496227250200/163145362053",
+      "metric_value": 52.077651140581516,
+      "name": "会稽山",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603156",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "38091820867000/1382466977417",
+        "value": 27.55351230028707
+       },
+       "gross_margin_pct": {
+        "fraction": "14093653329000/302877244613",
+        "value": 46.53255924527477
+       }
+      },
+      "matched": false,
+      "metric_fraction": "14093653329000/302877244613",
+      "metric_value": 46.53255924527477,
+      "name": "养元饮品",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603369",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "87682468573000/2422189838569",
+        "value": 36.19966824103338
+       },
+       "gross_margin_pct": {
+        "fraction": "43143983799950/577219467929",
+        "value": 74.74450568125478
+       }
+      },
+      "matched": false,
+      "metric_fraction": "43143983799950/577219467929",
+      "metric_value": 74.74450568125478,
+      "name": "今世缘",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603711",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "394211498160/13923612577",
+        "value": 28.312443769886716
+       },
+       "gross_margin_pct": {
+        "fraction": "12602339988200/328729826999",
+        "value": 38.336466463197866
+       }
+      },
+      "matched": false,
+      "metric_fraction": "12602339988200/328729826999",
+      "metric_value": 38.336466463197866,
+      "name": "香飘飘",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603779",
+      "condition_values": {
+       "debt_to_assets": {
+        "fraction": "5271547789700/108080232761",
+        "value": 48.77439338382144
+       },
+       "gross_margin_pct": {
+        "fraction": "2361502558200/44513002373",
+        "value": 53.05197206002
+       }
+      },
+      "matched": false,
+      "metric_fraction": "2361502558200/44513002373",
+      "metric_value": 53.05197206002,
+      "name": "威龙股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "a71d6042de5cc0f4",
+   "moved_companies": [],
+   "universe_changes": {
+    "added": [
+     "000568",
+     "000596",
+     "000729",
+     "000799",
+     "000848",
+     "000858",
+     "000860",
+     "000869",
+     "000929",
+     "000995",
+     "002304",
+     "002461",
+     "002568",
+     "002646",
+     "600059",
+     "600132",
+     "600189",
+     "600197",
+     "600199",
+     "600300",
+     "600559",
+     "600573",
+     "600600",
+     "600616",
+     "600702",
+     "600779",
+     "600809",
+     "601579",
+     "603156",
+     "603198",
+     "603369",
+     "603589",
+     "603711",
+     "603779",
+     "603919"
+    ],
+    "removed": []
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_35651d02323b",
+    "call_id": "CL_1393e71f81dc",
+    "result_id": "RS_da3dbae2d83a",
+    "member_count": 36
+   },
+   "origin": "user",
+   "summary_zh": "在 2024 年酒、饮料和精制茶制造业样本中，多条件筛选（毛利率大于 60% 且 资产负债率小于 30%）。按毛利率降序排序。",
+   "step_comparison": null
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "screen_headline",
+     "funnel",
+     "screen_notes"
+    ],
+    "detail": [
+     "screen_table",
+     "excluded"
+    ]
+   },
+   "summary": "2024 年 36 家公司中，7 家同时满足全部 2 个条件：贵州茅台、五粮液、口子窖、迎驾贡酒、洋河股份、酒鬼酒、金徽酒。\n全部样本36 家\n条件 1：毛利率 高于 60% · 筛掉 20 家\n16 家\n贴近门槛：金徽酒 60.9%舍得酒业 65.5%天佑德酒 59.8%张裕A 57.5%\n›查看被这一条筛掉的 20 家\n条件 2：资产负债率 低于 30% · 筛掉 9 家\n7 家\n贴近门槛：金徽酒 28.0%五粮液 27.5%泸州老窖 30.5%山西汾酒 34.2%\n›查看被这一条筛掉的 9 家",
+   "detail": "同时显示未通过筛选的公司筛选结果明细排序 公司 毛利率 资产负债率 结果\n1 贵州茅台600519 91.93% 19.04% 通过\n2 五粮液000858 77.05% 27.55% 通过\n3 口子窖603589 74.59% 23.02% 通过\n4 迎驾贡酒603198 73.94% 26.27% 通过\n5 洋河股份002304 73.16% 23.24% 通过\n6 酒鬼酒000799 71.37% 21.90% 通过\n7 金徽酒603919 60.92% 28.05% 通过"
+  }
+ }
+}

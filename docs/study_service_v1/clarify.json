@@ -1,0 +1,53 @@
+{
+  "study_id": null,
+  "revision": 0,
+  "candidate": {
+    "status": "clarify",
+    "mode": "rule",
+    "summary_zh": "“快 10%”可能指增速差高 10 个百分点，也可能指相对高 10%，两者分组结果不同。请确认单位后再执行。",
+    "explanation": {},
+    "plan": null,
+    "parent_plan_id": null,
+    "changes": null,
+    "diff": [],
+    "same_universe": null,
+    "clarification": {
+      "kind": "ambiguous_unit",
+      "question": "“快 10%”可能指增速差高 10 个百分点，也可能指相对高 10%，两者分组结果不同。请确认单位后再执行。",
+      "options": [
+        "高 10 个百分点（差值比较）",
+        "相对高 10%（比例比较）"
+      ]
+    },
+    "missing": null,
+    "rejection": null,
+    "requires_confirmation": false,
+    "confirmed": false,
+    "validation": {
+      "ok": false,
+      "status": "clarify"
+    },
+    "model_version": null,
+    "prompt_version": null,
+    "raw_response": null
+  },
+  "candidate_digest": "f43021ac96bb8f55",
+  "operation_id": "OP_7ffd0bbe4fa5",
+  "expected_revision": 0,
+  "pending_clarification": {
+    "kind": "ambiguous_unit",
+    "question": "“快 10%”可能指增速差高 10 个百分点，也可能指相对高 10%，两者分组结果不同。请确认单位后再执行。",
+    "options": [
+      "高 10 个百分点（差值比较）",
+      "相对高 10%（比例比较）"
+    ],
+    "original_question": "2023年应收比营收快10%的公司，次年ROA更容易下降吗？",
+    "base_sig": [
+      "4b7984eb2d8bd4fa",
+      "c15",
+      "rule",
+      null
+    ]
+  },
+  "parent_result_id": null
+}

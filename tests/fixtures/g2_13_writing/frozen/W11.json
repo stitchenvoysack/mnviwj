@@ -1,0 +1,578 @@
+{
+ "case": {
+  "id": "W11",
+  "category": "compare",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "茅台、五粮液和泸州老窖近三年的毛利率和净利率",
+  "source": "网页提问记录（开发期）",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "rule",
+  "parse_rule": {
+   "status": "executable_with_defaults",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "company_code": "600519",
+    "company_codes": [
+     "600519",
+     "000858",
+     "000568"
+    ],
+    "industry": "酒、饮料和精制茶制造业",
+    "metrics": [
+     "gross_margin_pct",
+     "net_margin"
+    ],
+    "sample": "c15",
+    "task": "company_lookup",
+    "year": 2024,
+    "years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "parent_plan_id": "PL_5e22ba85762f",
+   "diff": [
+    {
+     "field": "company_code",
+     "new": "600519",
+     "old": "000568"
+    },
+    {
+     "field": "company_codes",
+     "new": [
+      "600519",
+      "000858",
+      "000568"
+     ],
+     "old": null
+    },
+    {
+     "field": "metrics",
+     "new": [
+      "gross_margin_pct",
+      "net_margin"
+     ],
+     "old": [
+      "debt_to_assets"
+     ]
+    },
+    {
+     "field": "years",
+     "new": [
+      2022,
+      2023,
+      2024
+     ],
+     "old": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   ],
+   "same_universe": false,
+   "mode": "rule",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "acdc2684315e4b1a",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "company_code": "600519",
+     "company_codes": [
+      "600519",
+      "000858",
+      "000568"
+     ],
+     "industry": "酒、饮料和精制茶制造业",
+     "metrics": [
+      "gross_margin_pct",
+      "net_margin"
+     ],
+     "sample": "c15",
+     "task": "company_lookup",
+     "year": 2024,
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "groups": [
+     {
+      "available_points": 18,
+      "company_code": "600519",
+      "company_codes": [
+       "600519",
+       "000858",
+       "000568"
+      ],
+      "metrics_count": 2,
+      "missing_points": 0,
+      "n": 3,
+      "rate": 1,
+      "years_count": 3
+     }
+    ],
+    "records": [
+     {
+      "code": "600519",
+      "metric_fraction": "785548349541800/8544957613817",
+      "metric_value": 91.93121663606458,
+      "metrics": {
+       "gross_margin_pct": {
+        "depends_on": [
+         "revenue",
+         "cost_of_revenue"
+        ],
+        "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+        "metric_id": "gross_margin_pct",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "cost_of_revenue@2022": "1009346861663/100",
+           "revenue@2022": "12409984377199/100"
+          },
+          "reason": null,
+          "value": 91.86665485641156,
+          "value_fraction": "1140063751553600/12409984377199",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 0.09828238494642397,
+          "delta_from_prev_fraction": "9006967939989956840453000/91643766529473880197230693",
+          "direction": "increase",
+          "raw_fractions": {
+           "cost_of_revenue@2023": "593363692589/50",
+           "revenue@2023": "7384680249707/50"
+          },
+          "reason": null,
+          "value": 91.96493724135797,
+          "value_fraction": "679131655711800/7384680249707",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.033720605293405946,
+          "delta_from_prev_fraction": "-2127830207429563615688000/63101779725337854433401619",
+          "direction": "decrease",
+          "raw_fractions": {
+           "cost_of_revenue@2024": "689474118399/50",
+           "revenue@2024": "8544957613817/50"
+          },
+          "reason": null,
+          "value": 91.93121663606458,
+          "value_fraction": "785548349541800/8544957613817",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": 0.06456177965301803,
+         "change_fraction": "6846311273490247441327000/106042790491296615902158583",
+         "direction": "increase",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "毛利率"
+       },
+       "net_margin": {
+        "depends_on": [
+         "profit",
+         "revenue"
+        ],
+        "formula": "100 * profit[t] / revenue[t]",
+        "metric_id": "net_margin",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "profit@2022": "1634400998947/25",
+           "revenue@2022": "12409984377199/100"
+          },
+          "reason": null,
+          "value": 52.68019521281277,
+          "value_fraction": "653760399578800/12409984377199",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.19215669491228135,
+          "delta_from_prev_fraction": "-17609963285616453074000600/91643766529473880197230693",
+          "direction": "decrease",
+          "raw_fractions": {
+           "profit@2023": "387607381389/5",
+           "revenue@2023": "7384680249707/50"
+          },
+          "reason": null,
+          "value": 52.488038517900485,
+          "value_fraction": "387607381389000/7384680249707",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.21467915012094455,
+          "delta_from_prev_fraction": "-13546636442554579234756500/63101779725337854433401619",
+          "direction": "decrease",
+          "raw_fractions": {
+           "profit@2024": "893347280259/10",
+           "revenue@2024": "8544957613817/50"
+          },
+          "reason": null,
+          "value": 52.27335936777954,
+          "value_fraction": "446673640129500/8544957613817",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": -0.4068358450332259,
+         "change_fraction": "-43142008279207988653009100/106042790491296615902158583",
+         "direction": "decrease",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "销售净利率"
+       }
+      },
+      "name": "贵州茅台",
+      "observed": true,
+      "outcome_check": null
+     },
+     {
+      "code": "000858",
+      "metric_fraction": "68713755238960/891751783227",
+      "metric_value": 77.05479992459803,
+      "metrics": {
+       "gross_margin_pct": {
+        "depends_on": [
+         "revenue",
+         "cost_of_revenue"
+        ],
+        "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+        "metric_id": "gross_margin_pct",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "cost_of_revenue@2022": "454460641491/25",
+           "revenue@2022": "3698432035227/50"
+          },
+          "reason": null,
+          "value": 75.42414530469497,
+          "value_fraction": "92983691741500/1232810678409",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 0.3694856190698751,
+          "delta_from_prev_fraction": "3793091103227202728529700/10265869380182492048755071",
+          "direction": "increase",
+          "raw_fractions": {
+           "cost_of_revenue@2023": "2015714395221/100",
+           "revenue@2023": "8327206731719/100"
+          },
+          "reason": null,
+          "value": 75.79363092376485,
+          "value_fraction": "631149233649800/8327206731719",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": 1.261169000833185,
+          "delta_from_prev_fraction": "9365190597995791824667640/7425801452310296833077213",
+          "direction": "increase",
+          "raw_fractions": {
+           "cost_of_revenue@2024": "1023071154187/50",
+           "revenue@2024": "891751783227/10"
+          },
+          "reason": null,
+          "value": 77.05479992459803,
+          "value_fraction": "68713755238960/891751783227",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": 1.6306546199030603,
+         "change_fraction": "199186476739995265310460/122151235650279264138427",
+         "direction": "increase",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "毛利率"
+       },
+       "net_margin": {
+        "depends_on": [
+         "profit",
+         "revenue"
+        ],
+        "formula": "100 * profit[t] / revenue[t]",
+        "metric_id": "net_margin",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "profit@2022": "2796978557527/100",
+           "revenue@2022": "3698432035227/50"
+          },
+          "reason": null,
+          "value": 37.813031723798176,
+          "value_fraction": "139848927876350/3698432035227",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 0.03973043002805803,
+          "delta_from_prev_fraction": "1223602215259572009034850/30797608140547476146265213",
+          "direction": "increase",
+          "raw_fractions": {
+           "profit@2023": "630415551643/20",
+           "revenue@2023": "8327206731719/100"
+          },
+          "reason": null,
+          "value": 37.852762153826234,
+          "value_fraction": "315207775821500/8327206731719",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.6300045337605222,
+          "delta_from_prev_fraction": "-4678288581760957799834420/7425801452310296833077213",
+          "direction": "decrease",
+          "raw_fractions": {
+           "profit@2024": "829836512108/25",
+           "revenue@2024": "891751783227/10"
+          },
+          "reason": null,
+          "value": 37.222757620065714,
+          "value_fraction": "33193460484320/891751783227",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": -0.5902741037324643,
+         "change_fraction": "-648924400289534646280270/1099361120852513377245843",
+         "direction": "decrease",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "销售净利率"
+       }
+      },
+      "name": "五粮液",
+      "observed": true,
+      "outcome_check": null
+     },
+     {
+      "code": "000568",
+      "metric_fraction": "273081320244000/3119624820833",
+      "metric_value": 87.53659043239757,
+      "metrics": {
+       "gross_margin_pct": {
+        "depends_on": [
+         "revenue",
+         "cost_of_revenue"
+        ],
+        "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+        "metric_id": "gross_margin_pct",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "cost_of_revenue@2022": "168476419701/50",
+           "revenue@2022": "1256178163581/50"
+          },
+          "reason": null,
+          "value": 86.58817478400337,
+          "value_fraction": "12085574932000/139575351509",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 1.7123043541316316,
+          "delta_from_prev_fraction": "361281122065774075238950/210991183427196359294217",
+          "direction": "increase",
+          "raw_fractions": {
+           "cost_of_revenue@2023": "70743028063/20",
+           "revenue@2023": "1511665069413/50"
+          },
+          "reason": null,
+          "value": 88.300479138135,
+          "value_fraction": "133480749925550/1511665069413",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.7638887057374187,
+          "delta_from_prev_fraction": "-3602367649108454742211150/4715827871327034633481029",
+          "direction": "decrease",
+          "raw_fractions": {
+           "cost_of_revenue@2024": "388811618393/100",
+           "revenue@2024": "3119624820833/100"
+          },
+          "reason": null,
+          "value": 87.53659043239757,
+          "value_fraction": "273081320244000/3119624820833",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": 0.9484156483942129,
+         "change_fraction": "412961731693801489840000/435422730943967121186997",
+         "direction": "increase",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "毛利率"
+       },
+       "net_margin": {
+        "depends_on": [
+         "profit",
+         "revenue"
+        ],
+        "formula": "100 * profit[t] / revenue[t]",
+        "metric_id": "net_margin",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "profit@2022": "1041058910443/100",
+           "revenue@2022": "1256178163581/50"
+          },
+          "reason": null,
+          "value": 41.437550047647804,
+          "value_fraction": "52052945522150/1256178163581",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 2.5161679157174732,
+          "delta_from_prev_fraction": "1592667738716315301525700/632973550281589077882651",
+          "direction": "increase",
+          "raw_fractions": {
+           "profit@2023": "1328866002321/100",
+           "revenue@2023": "1511665069413/50"
+          },
+          "reason": null,
+          "value": 43.95371796336528,
+          "value_fraction": "22147766705350/503888356471",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.6864042763116138,
+          "delta_from_prev_fraction": "-1078988139076123815264650/1571942623775678211160343",
+          "direction": "decrease",
+          "raw_fractions": {
+           "profit@2024": "1349777857089/100",
+           "revenue@2024": "3119624820833/100"
+          },
+          "reason": null,
+          "value": 43.267313687053665,
+          "value_fraction": "134977785708900/3119624820833",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": 1.8297636394058596,
+         "change_fraction": "7170486127668644864619950/3918804578495704090682973",
+         "direction": "increase",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "销售净利率"
+       }
+      },
+      "name": "泸州老窖",
+      "observed": true,
+      "outcome_check": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "ae809b9746cfe52e",
+   "moved_companies": [],
+   "universe_changes": {
+    "added": [
+     "000858",
+     "600519"
+    ],
+    "removed": []
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_1094e14b0120",
+    "call_id": "CL_0ba2e9eb84c4",
+    "result_id": "RS_ecaf9bee9107",
+    "member_count": 3
+   },
+   "origin": "user",
+   "summary_zh": "对比 3 家企业 `600519`、`000858`、`000568` 在 2022–2024 年的毛利率、销售净利率。",
+   "step_comparison": null
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "cmp_headline",
+     "grid"
+    ],
+    "detail": [
+     "cmp_table",
+     "excluded"
+    ]
+   },
+   "summary": "贵州茅台、五粮液、泸州老窖 2022–2024 年：2024 年毛利率贵州茅台最高（91.93%），比五粮液高 14.88 个百分点；2024 年销售净利率贵州茅台最高（52.27%），比五粮液高 15.05 个百分点。\n毛利率逐年对比单位：% · 越高越好\n[图：贵州茅台、五粮液、泸州老窖毛利率逐年对比]\n纵轴未从 0 开始\n销售净利率逐年对比单位：% · 越高越好\n[图：贵州茅台、五粮液、泸州老窖销售净利率逐年对比]\n纵轴未从 0 开始",
+   "detail": "多家公司指标逐年明细指标 公司 2022 2023 2024\n毛利率 贵州茅台 91.87% 91.96% 91.93%\n五粮液 75.42% 75.79% 77.05%\n泸州老窖 86.59% 88.30% 87.54%\n销售净利率 贵州茅台 52.68% 52.49% 52.27%\n五粮液 37.81% 37.85% 37.22%\n泸州老窖 41.44% 43.95% 43.27%"
+  }
+ }
+}

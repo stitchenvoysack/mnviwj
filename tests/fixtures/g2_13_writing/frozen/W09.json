@@ -1,0 +1,2899 @@
+{
+ "case": {
+  "id": "W09",
+  "category": "compare",
+  "sample": "c15",
+  "mode": "research",
+  "question": "2024年贵州茅台的ROE为什么比五粮液高？",
+  "source": "G2-13 计划首批固定例子",
+  "annotation": {
+   "status": "draft",
+   "author": "claude",
+   "key_facts": [
+    "2024 年贵州茅台 ROE 38.43%，五粮液 24.24%，相差 14.19 个百分点",
+    "从五粮液逐项换成茅台：归母净利率 +10.00、总资产周转率 +6.36、权益乘数 -2.17 个百分点，三项相加等于差距"
+   ],
+   "forbidden_inferences": [
+    "把会计分解直接写成经营原因（如品牌溢价、渠道控制）",
+    "说茅台靠杠杆获得更高 ROE（杠杆贡献为负）",
+    "忽略替换顺序对主因判断的影响（本例顺序不敏感时可不展开）"
+   ],
+   "ideal_short_answer": "主要因为净利率更高。2024 年茅台 ROE 38.43%，五粮液 24.24%，差 14.19 个百分点：其中净利率贡献 10.00 个百分点，资产周转更快贡献 6.36 个百分点，杠杆更低反而拉低 2.17 个百分点。这是财务指标的分解，不直接说明经营上的原因。",
+   "suitable_charts": [
+    "diff_bridge（三项贡献的差异瀑布）"
+   ]
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_38f03ef05a07",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "2024 年贵州茅台与五粮液的 ROE 差距分别来自利润率、周转率还是杠杆"
+   },
+   {
+    "id": "Q2",
+    "text": "差距是否每年都在，利润率差距来自毛利还是费用"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "dupont_gap",
+    "args": {
+     "company": "600519",
+     "base_company": "000858",
+     "year": 2024
+    }
+   },
+   {
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "roe",
+      "net_margin",
+      "asset_turnover",
+      "debt_to_assets"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2024
+     ]
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "dupont_gap",
+    "args": {
+     "company": "600519",
+     "base_company": "000858",
+     "year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "base_company": "000858",
+     "base_name": "五粮液",
+     "year": 2024,
+     "available": true,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "roe_base_fraction": "39816465667475/1642772019103",
+     "roe_curr_fraction": "172456292843240/4487745560069",
+     "delta_roe_fraction": "104620205384256919672357945/7372342834935074701998107",
+     "base_factors_fraction": {
+      "net_profit_margin_parent": "31853172533980/891751783227",
+      "asset_turnover": "4458758916135/8842130009723",
+      "equity_multiplier": "8842130009723/6571088076412"
+     },
+     "curr_factors_fraction": {
+      "net_profit_margin_parent": "431140732108100/8544957613817",
+      "asset_turnover": "34179830455268/57164424001095",
+      "equity_multiplier": "11432884800219/8975491120138"
+     },
+     "contributions_fraction": {
+      "net_profit_margin_parent": "140358134388416907226046300/14037417272399706020746151",
+      "asset_turnover": "1020512686705823953983935982179460285295/160488174567950252871712690044948207069",
+      "equity_multiplier": "-182629765301165049298971052480604372260/84287146339532667628189468508811185433"
+     },
+     "reverse_contributions_fraction": {
+      "equity_multiplier": "-84330605280755838593104159520178883175/65187213822745761458852253175437594361",
+      "asset_turnover": "150793299087341673110465728828760936722/35385807339094042676448081964956572349",
+      "net_profit_margin_parent": "44914603004293410312334816/4001955105860582595162663"
+     },
+     "dominant_factors": [
+      "net_profit_margin_parent"
+     ],
+     "order_sensitive": false,
+     "identity_exact": true,
+     "roe_base": {
+      "value": 24.237365382699856,
+      "fraction": "39816465667475/1642772019103"
+     },
+     "roe_curr": {
+      "value": 38.42826883451664,
+      "fraction": "172456292843240/4487745560069"
+     },
+     "delta_roe": {
+      "value": 14.190903451816789,
+      "fraction": "104620205384256919672357945/7372342834935074701998107"
+     }
+    },
+    "signals": [],
+    "reason": "从五粮液的 ROE 出发，把利润率、周转率、杠杆逐项换成贵州茅台的值，看差距各来自哪一项",
+    "digest": "abfa81acd4ffa2af14c8bc3d7508ad6c91a34098dc6b287d85a939408dcf0c78",
+    "summary": [
+     "R1 2024 年 ROE：贵州茅台 38.43%，五粮液 24.24%；从后者换成前者的贡献：归母净利率 +10.00 个百分点，总资产周转率 +6.36 个百分点，权益乘数 -2.17 个百分点"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "roe",
+      "net_margin",
+      "asset_turnover",
+      "debt_to_assets"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "companies": [
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      }
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 32.410502545164114,
+            "fraction": "50173974296096/1548077640147"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 25.049680992734565,
+            "fraction": "266899836472000/10654819777921"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 32.410502545164114,
+           "fraction": "50173974296096/1548077640147"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 25.049680992734565,
+           "fraction": "266899836472000/10654819777921"
+          }
+         },
+         "spread": {
+          "value": 7.360821552429549,
+          "fraction": "121412984665749582975912416/16494488257995524293794387"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 36.177815549605114,
+            "fraction": "1494681431015000/41314861284689"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 24.80484766991159,
+            "fraction": "604211705386000/24358613825269"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 36.177815549605114,
+           "fraction": "1494681431015000/41314861284689"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 24.80484766991159,
+           "fraction": "604211705386000/24358613825269"
+          }
+         },
+         "spread": {
+          "value": 11.372967879693523,
+          "fraction": "11445444975286864546683081000/1006372751278296433911006341"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 38.42826883451664,
+            "fraction": "172456292843240/4487745560069"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 24.237365382699856,
+            "fraction": "39816465667475/1642772019103"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 38.42826883451664,
+           "fraction": "172456292843240/4487745560069"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 24.237365382699856,
+           "fraction": "39816465667475/1642772019103"
+          }
+         },
+         "spread": {
+          "value": 14.190903451816789,
+          "fraction": "104620205384256919672357945/7372342834935074701998107"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.68019521281277,
+            "fraction": "653760399578800/12409984377199"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.813031723798176,
+            "fraction": "139848927876350/3698432035227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.68019521281277,
+           "fraction": "653760399578800/12409984377199"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.813031723798176,
+           "fraction": "139848927876350/3698432035227"
+          }
+         },
+         "spread": {
+          "value": 14.867163489014594,
+          "fraction": "682365395051504813131043950/45897483777299371623589173"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.488038517900485,
+            "fraction": "387607381389000/7384680249707"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.852762153826234,
+            "fraction": "315207775821500/8327206731719"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.488038517900485,
+           "fraction": "387607381389000/7384680249707"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.852762153826234,
+           "fraction": "315207775821500/8327206731719"
+          }
+         },
+         "spread": {
+          "value": 14.635276364074254,
+          "fraction": "899978158903351939518390500/61493759086952476277356333"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.27335936777954,
+            "fraction": "446673640129500/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.222757620065714,
+            "fraction": "33193460484320/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.27335936777954,
+           "fraction": "446673640129500/8544957613817"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.222757620065714,
+           "fraction": "33193460484320/891751783227"
+          }
+         },
+         "spread": {
+          "value": 15.05060174771383,
+          "fraction": "114685302211552983864047060/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "asset_turnover",
+       "zh_name": "总资产周转率",
+       "unit": "次",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5129004484017051,
+            "fraction": "1643747571212/3204808216359"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.48698209463931996,
+            "fraction": "12409984377199/25483451062796"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5129004484017051,
+           "fraction": "1643747571212/3204808216359"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.48698209463931996,
+           "fraction": "12409984377199/25483451062796"
+          }
+         },
+         "spread": {
+          "value": 0.025918353762385212,
+          "fraction": "2116740893636602435430311/81669573347231111663479764"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.560293887670645,
+            "fraction": "29538720998828/52720048618827"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5233206563813694,
+            "fraction": "16654413463438/31824490893593"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.560293887670645,
+           "fraction": "29538720998828/52720048618827"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5233206563813694,
+           "fraction": "16654413463438/31824490893593"
+          }
+         },
+         "spread": {
+          "value": 0.036973231289275696,
+          "fraction": "62033269925087685862761778/1677788707179640078673475411"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.5979213654739751,
+            "fraction": "34179830455268/57164424001095"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5042629899393077,
+            "fraction": "4458758916135/8842130009723"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.5979213654739751,
+           "fraction": "34179830455268/57164424001095"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5042629899393077,
+           "fraction": "4458758916135/8842130009723"
+          }
+         },
+         "spread": {
+          "value": 0.09365837553466742,
+          "fraction": "47340119395165410103402939/505455268948611826912646685"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "debt_to_assets",
+       "zh_name": "资产负债率",
+       "unit": "%",
+       "order": "asc",
+       "direction": "lower_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 19.474492712829385,
+            "fraction": "35401960594400/1817863043543"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 23.640104447934085,
+            "fraction": "180624496055400/7640596362559"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 23.640104447934085,
+           "fraction": "180624496055400/7640596362559"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 19.474492712829385,
+           "fraction": "35401960594400/1817863043543"
+          }
+         },
+         "spread": {
+          "value": 4.165611735104699,
+          "fraction": "57858504792660348395212600/13889557758125078831906537"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 17.984324139179147,
+            "fraction": "19617276318972/1090798640369"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 19.99819392763186,
+            "fraction": "13233443399032/661731926739"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 19.99819392763186,
+           "fraction": "13233443399032/661731926739"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 17.984324139179147,
+           "fraction": "19617276318972/1090798640369"
+          }
+         },
+         "spread": {
+          "value": 2.0138697884527117,
+          "fraction": "1453644011139524430930500/721816285975659915926691"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 19.044755657916056,
+            "fraction": "56933264798100/2989445799187"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 27.546780233688317,
+            "fraction": "518574249714800/18825221870417"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 27.546780233688317,
+           "fraction": "518574249714800/18825221870417"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 19.044755657916056,
+           "fraction": "56933264798100/2989445799187"
+          }
+         },
+         "spread": {
+          "value": 8.50202457577226,
+          "fraction": "478468270745024766954059900/56276980439281339517950979"
+         },
+         "all_equal": false
+        }
+       ]
+      }
+     ],
+     "periods": {}
+    },
+    "signals": [],
+    "reason": "看 ROE 及三个驱动因素在几年里的差距是否一直存在",
+    "digest": "b65d4571fa94cc35239b69003cd01e05a9262c182477865b5fc60f3b42edd89b",
+    "summary": [
+     "R2 2022 年净资产收益率（ROE）：贵州茅台 32.41%，五粮液 25.05%；最高的贵州茅台比最低的五粮液高 7.36 个百分点",
+     "R2 2023 年净资产收益率（ROE）：贵州茅台 36.18%，五粮液 24.80%；最高的贵州茅台比最低的五粮液高 11.37 个百分点",
+     "R2 2024 年净资产收益率（ROE）：贵州茅台 38.43%，五粮液 24.24%；最高的贵州茅台比最低的五粮液高 14.19 个百分点",
+     "R2 2022 年销售净利率：贵州茅台 52.68%，五粮液 37.81%；最高的贵州茅台比最低的五粮液高 14.87 个百分点",
+     "R2 2023 年销售净利率：贵州茅台 52.49%，五粮液 37.85%；最高的贵州茅台比最低的五粮液高 14.64 个百分点",
+     "R2 2024 年销售净利率：贵州茅台 52.27%，五粮液 37.22%；最高的贵州茅台比最低的五粮液高 15.05 个百分点",
+     "R2 2022 年总资产周转率：五粮液 0.5129，贵州茅台 0.487；最高的五粮液比最低的贵州茅台高 0.02592",
+     "R2 2023 年总资产周转率：贵州茅台 0.5603，五粮液 0.5233；最高的贵州茅台比最低的五粮液高 0.03697",
+     "R2 2024 年总资产周转率：贵州茅台 0.5979，五粮液 0.5043；最高的贵州茅台比最低的五粮液高 0.09366",
+     "R2 2022 年资产负债率：贵州茅台 19.47%，五粮液 23.64%；最高的五粮液比最低的贵州茅台高 4.17 个百分点",
+     "R2 2023 年资产负债率：贵州茅台 17.98%，五粮液 20.00%；最高的五粮液比最低的贵州茅台高 2.01 个百分点",
+     "R2 2024 年资产负债率：贵州茅台 19.04%，五粮液 27.55%；最高的五粮液比最低的贵州茅台高 8.50 个百分点"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2024
+     ]
+    },
+    "output": {
+     "companies": [
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      }
+     ],
+     "years": [
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 91.93121663606458,
+            "fraction": "785548349541800/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 77.05479992459803,
+            "fraction": "68713755238960/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 91.93121663606458,
+           "fraction": "785548349541800/8544957613817"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 77.05479992459803,
+           "fraction": "68713755238960/891751783227"
+          }
+         },
+         "spread": {
+          "value": 14.876416711466538,
+          "fraction": "113358015511817834142678280/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "period_expense_ratio_pct",
+       "zh_name": "期间费用率",
+       "unit": "%",
+       "order": "asc",
+       "direction": "lower_better",
+       "by_year": [
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 8.018240902238293,
+            "fraction": "68515528647000/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 13.253841768557898,
+            "fraction": "11819137031720/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 13.253841768557898,
+           "fraction": "11819137031720/891751783227"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 8.018240902238293,
+           "fraction": "68515528647000/8544957613817"
+          }
+         },
+         "spread": {
+          "value": 5.235600866319603,
+          "fraction": "39895180118239418835406240/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      }
+     ],
+     "periods": {}
+    },
+    "signals": [],
+    "reason": "利润率的差距来自毛利率还是费用率",
+    "digest": "6850446e31d8a2d0ae38bd79ed1c24859d77f31e667c99a7a04d9d179f214570",
+    "summary": [
+     "R3 2024 年毛利率：贵州茅台 91.93%，五粮液 77.05%；最高的贵州茅台比最低的五粮液高 14.88 个百分点",
+     "R3 2024 年期间费用率：贵州茅台 8.02%，五粮液 13.25%；最高的五粮液比最低的贵州茅台高 5.24 个百分点"
+    ]
+   }
+  ],
+  "limitations": [],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "rule",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "简单说：贵州茅台与五粮液的 ROE 差异主要来自归母净利率；在所比较的公司中，贵州茅台的净资产收益率（ROE）在期初和期末都是最好的；在所比较的公司中，贵州茅台的销售净利率在期初和期末都是最好的。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "2024 年贵州茅台 ROE 38.43%，五粮液 24.24%，相差 14.19 个百分点；从五粮液逐项替换成贵州茅台的三项贡献：归母净利率 10.00 个百分点，总资产周转率 6.36 个百分点，权益乘数 -2.17 个百分点，三项相加等于 ROE 之差。",
+     "refs": [
+      "R1:roe_base",
+      "R1:roe_curr",
+      "R1:delta_roe",
+      "R1:contributions.net_profit_margin_parent",
+      "R1:contributions.asset_turnover",
+      "R1:contributions.equity_multiplier"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "2022 年净资产收益率（ROE）：贵州茅台为 32.41%，五粮液为 25.05%；最高的贵州茅台高于最低的五粮液 7.36 个百分点。",
+     "refs": [
+      "R2:metrics[0].by_year[0].rows[0].value",
+      "R2:metrics[0].by_year[0].rows[1].value",
+      "R2:metrics[0].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "2024 年净资产收益率（ROE）：贵州茅台为 38.43%，五粮液为 24.24%；最高的贵州茅台高于最低的五粮液 14.19 个百分点。",
+     "refs": [
+      "R2:metrics[0].by_year[2].rows[0].value",
+      "R2:metrics[0].by_year[2].rows[1].value",
+      "R2:metrics[0].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "2022 年销售净利率：贵州茅台为 52.68%，五粮液为 37.81%；最高的贵州茅台高于最低的五粮液 14.87 个百分点。",
+     "refs": [
+      "R2:metrics[1].by_year[0].rows[0].value",
+      "R2:metrics[1].by_year[0].rows[1].value",
+      "R2:metrics[1].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "2024 年销售净利率：贵州茅台为 52.27%，五粮液为 37.22%；最高的贵州茅台高于最低的五粮液 15.05 个百分点。",
+     "refs": [
+      "R2:metrics[1].by_year[2].rows[0].value",
+      "R2:metrics[1].by_year[2].rows[1].value",
+      "R2:metrics[1].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "2022 年总资产周转率：五粮液为 0.5129，贵州茅台为 0.487；最高的五粮液高于最低的贵州茅台 0.02592。",
+     "refs": [
+      "R2:metrics[2].by_year[0].rows[0].value",
+      "R2:metrics[2].by_year[0].rows[1].value",
+      "R2:metrics[2].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "2024 年总资产周转率：贵州茅台为 0.5979，五粮液为 0.5043；最高的贵州茅台高于最低的五粮液 0.09366。",
+     "refs": [
+      "R2:metrics[2].by_year[2].rows[0].value",
+      "R2:metrics[2].by_year[2].rows[1].value",
+      "R2:metrics[2].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "2022 年资产负债率：贵州茅台为 19.47%，五粮液为 23.64%；最高的五粮液高于最低的贵州茅台 4.17 个百分点。",
+     "refs": [
+      "R2:metrics[3].by_year[0].rows[0].value",
+      "R2:metrics[3].by_year[0].rows[1].value",
+      "R2:metrics[3].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "2024 年资产负债率：贵州茅台为 19.04%，五粮液为 27.55%；最高的五粮液高于最低的贵州茅台 8.50 个百分点。",
+     "refs": [
+      "R2:metrics[3].by_year[2].rows[0].value",
+      "R2:metrics[3].by_year[2].rows[1].value",
+      "R2:metrics[3].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "2024 年毛利率：贵州茅台为 91.93%，五粮液为 77.05%；最高的贵州茅台高于最低的五粮液 14.88 个百分点。",
+     "refs": [
+      "R3:metrics[0].by_year[0].rows[0].value",
+      "R3:metrics[0].by_year[0].rows[1].value",
+      "R3:metrics[0].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "2024 年期间费用率：贵州茅台为 8.02%，五粮液为 13.25%；最高的五粮液高于最低的贵州茅台 5.24 个百分点。",
+     "refs": [
+      "R3:metrics[1].by_year[0].rows[0].value",
+      "R3:metrics[1].by_year[0].rows[1].value",
+      "R3:metrics[1].by_year[0].spread"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "贵州茅台与五粮液的 ROE 差异主要来自归母净利率。"
+    },
+    {
+     "id": "I2",
+     "text": "在所比较的公司中，贵州茅台的净资产收益率（ROE）在期初和期末都是最好的。"
+    },
+    {
+     "id": "I3",
+     "text": "在所比较的公司中，贵州茅台的销售净利率在期初和期末都是最好的。"
+    },
+    {
+     "id": "I4",
+     "text": "在所比较的公司中，贵州茅台的总资产周转率最好。"
+    },
+    {
+     "id": "I5",
+     "text": "在所比较的公司中，贵州茅台的资产负债率在期初和期末都是最好的。"
+    },
+    {
+     "id": "I6",
+     "text": "在所比较的公司中，贵州茅台的毛利率最好。"
+    },
+    {
+     "id": "I7",
+     "text": "在所比较的公司中，贵州茅台的期间费用率最好。"
+    }
+   ],
+   "plain": {},
+   "answers": [],
+   "dropped": 0
+  },
+  "export": {
+   "sha256": "dffd1e6c5f7d441f1649ab1c41349feec1f9fd2a23076f0172b757ec688a59ca",
+   "replay_ok": true
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 200,
+  "seconds": 63.3,
+  "run_id": "RR_e3b82072a08c",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "2024 年贵州茅台与五粮液的 ROE 差距分别来自利润率、周转率还是杠杆"
+   },
+   {
+    "id": "Q2",
+    "text": "差距是否每年都在，利润率差距来自毛利还是费用"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "dupont_gap",
+    "args": {
+     "company": "600519",
+     "base_company": "000858",
+     "year": 2024
+    }
+   },
+   {
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "roe",
+      "net_margin",
+      "asset_turnover",
+      "debt_to_assets"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2024
+     ]
+    }
+   },
+   {
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "expense_structure",
+     "year": 2024
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "000858",
+     "kind": "expense_structure",
+     "year": 2024
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "dupont_gap",
+    "args": {
+     "company": "600519",
+     "base_company": "000858",
+     "year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "base_company": "000858",
+     "base_name": "五粮液",
+     "year": 2024,
+     "available": true,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "roe_base_fraction": "39816465667475/1642772019103",
+     "roe_curr_fraction": "172456292843240/4487745560069",
+     "delta_roe_fraction": "104620205384256919672357945/7372342834935074701998107",
+     "base_factors_fraction": {
+      "net_profit_margin_parent": "31853172533980/891751783227",
+      "asset_turnover": "4458758916135/8842130009723",
+      "equity_multiplier": "8842130009723/6571088076412"
+     },
+     "curr_factors_fraction": {
+      "net_profit_margin_parent": "431140732108100/8544957613817",
+      "asset_turnover": "34179830455268/57164424001095",
+      "equity_multiplier": "11432884800219/8975491120138"
+     },
+     "contributions_fraction": {
+      "net_profit_margin_parent": "140358134388416907226046300/14037417272399706020746151",
+      "asset_turnover": "1020512686705823953983935982179460285295/160488174567950252871712690044948207069",
+      "equity_multiplier": "-182629765301165049298971052480604372260/84287146339532667628189468508811185433"
+     },
+     "reverse_contributions_fraction": {
+      "equity_multiplier": "-84330605280755838593104159520178883175/65187213822745761458852253175437594361",
+      "asset_turnover": "150793299087341673110465728828760936722/35385807339094042676448081964956572349",
+      "net_profit_margin_parent": "44914603004293410312334816/4001955105860582595162663"
+     },
+     "dominant_factors": [
+      "net_profit_margin_parent"
+     ],
+     "order_sensitive": false,
+     "identity_exact": true,
+     "roe_base": {
+      "value": 24.237365382699856,
+      "fraction": "39816465667475/1642772019103"
+     },
+     "roe_curr": {
+      "value": 38.42826883451664,
+      "fraction": "172456292843240/4487745560069"
+     },
+     "delta_roe": {
+      "value": 14.190903451816789,
+      "fraction": "104620205384256919672357945/7372342834935074701998107"
+     }
+    },
+    "signals": [],
+    "reason": "从五粮液的 ROE 出发，把利润率、周转率、杠杆逐项换成贵州茅台的值，看差距各来自哪一项",
+    "digest": "abfa81acd4ffa2af14c8bc3d7508ad6c91a34098dc6b287d85a939408dcf0c78",
+    "summary": [
+     "R1 2024 年 ROE：贵州茅台 38.43%，五粮液 24.24%；从后者换成前者的贡献：归母净利率 +10.00 个百分点，总资产周转率 +6.36 个百分点，权益乘数 -2.17 个百分点"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "roe",
+      "net_margin",
+      "asset_turnover",
+      "debt_to_assets"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "companies": [
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      }
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "roe",
+       "zh_name": "净资产收益率（ROE）",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 32.410502545164114,
+            "fraction": "50173974296096/1548077640147"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 25.049680992734565,
+            "fraction": "266899836472000/10654819777921"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 32.410502545164114,
+           "fraction": "50173974296096/1548077640147"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 25.049680992734565,
+           "fraction": "266899836472000/10654819777921"
+          }
+         },
+         "spread": {
+          "value": 7.360821552429549,
+          "fraction": "121412984665749582975912416/16494488257995524293794387"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 36.177815549605114,
+            "fraction": "1494681431015000/41314861284689"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 24.80484766991159,
+            "fraction": "604211705386000/24358613825269"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 36.177815549605114,
+           "fraction": "1494681431015000/41314861284689"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 24.80484766991159,
+           "fraction": "604211705386000/24358613825269"
+          }
+         },
+         "spread": {
+          "value": 11.372967879693523,
+          "fraction": "11445444975286864546683081000/1006372751278296433911006341"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 38.42826883451664,
+            "fraction": "172456292843240/4487745560069"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 24.237365382699856,
+            "fraction": "39816465667475/1642772019103"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 38.42826883451664,
+           "fraction": "172456292843240/4487745560069"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 24.237365382699856,
+           "fraction": "39816465667475/1642772019103"
+          }
+         },
+         "spread": {
+          "value": 14.190903451816789,
+          "fraction": "104620205384256919672357945/7372342834935074701998107"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.68019521281277,
+            "fraction": "653760399578800/12409984377199"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.813031723798176,
+            "fraction": "139848927876350/3698432035227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.68019521281277,
+           "fraction": "653760399578800/12409984377199"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.813031723798176,
+           "fraction": "139848927876350/3698432035227"
+          }
+         },
+         "spread": {
+          "value": 14.867163489014594,
+          "fraction": "682365395051504813131043950/45897483777299371623589173"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.488038517900485,
+            "fraction": "387607381389000/7384680249707"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.852762153826234,
+            "fraction": "315207775821500/8327206731719"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.488038517900485,
+           "fraction": "387607381389000/7384680249707"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.852762153826234,
+           "fraction": "315207775821500/8327206731719"
+          }
+         },
+         "spread": {
+          "value": 14.635276364074254,
+          "fraction": "899978158903351939518390500/61493759086952476277356333"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 52.27335936777954,
+            "fraction": "446673640129500/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 37.222757620065714,
+            "fraction": "33193460484320/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 52.27335936777954,
+           "fraction": "446673640129500/8544957613817"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 37.222757620065714,
+           "fraction": "33193460484320/891751783227"
+          }
+         },
+         "spread": {
+          "value": 15.05060174771383,
+          "fraction": "114685302211552983864047060/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "asset_turnover",
+       "zh_name": "总资产周转率",
+       "unit": "次",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5129004484017051,
+            "fraction": "1643747571212/3204808216359"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.48698209463931996,
+            "fraction": "12409984377199/25483451062796"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5129004484017051,
+           "fraction": "1643747571212/3204808216359"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.48698209463931996,
+           "fraction": "12409984377199/25483451062796"
+          }
+         },
+         "spread": {
+          "value": 0.025918353762385212,
+          "fraction": "2116740893636602435430311/81669573347231111663479764"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.560293887670645,
+            "fraction": "29538720998828/52720048618827"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5233206563813694,
+            "fraction": "16654413463438/31824490893593"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.560293887670645,
+           "fraction": "29538720998828/52720048618827"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5233206563813694,
+           "fraction": "16654413463438/31824490893593"
+          }
+         },
+         "spread": {
+          "value": 0.036973231289275696,
+          "fraction": "62033269925087685862761778/1677788707179640078673475411"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 0.5979213654739751,
+            "fraction": "34179830455268/57164424001095"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 0.5042629899393077,
+            "fraction": "4458758916135/8842130009723"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 0.5979213654739751,
+           "fraction": "34179830455268/57164424001095"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 0.5042629899393077,
+           "fraction": "4458758916135/8842130009723"
+          }
+         },
+         "spread": {
+          "value": 0.09365837553466742,
+          "fraction": "47340119395165410103402939/505455268948611826912646685"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "debt_to_assets",
+       "zh_name": "资产负债率",
+       "unit": "%",
+       "order": "asc",
+       "direction": "lower_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 19.474492712829385,
+            "fraction": "35401960594400/1817863043543"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 23.640104447934085,
+            "fraction": "180624496055400/7640596362559"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 23.640104447934085,
+           "fraction": "180624496055400/7640596362559"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 19.474492712829385,
+           "fraction": "35401960594400/1817863043543"
+          }
+         },
+         "spread": {
+          "value": 4.165611735104699,
+          "fraction": "57858504792660348395212600/13889557758125078831906537"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 17.984324139179147,
+            "fraction": "19617276318972/1090798640369"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 19.99819392763186,
+            "fraction": "13233443399032/661731926739"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 19.99819392763186,
+           "fraction": "13233443399032/661731926739"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 17.984324139179147,
+           "fraction": "19617276318972/1090798640369"
+          }
+         },
+         "spread": {
+          "value": 2.0138697884527117,
+          "fraction": "1453644011139524430930500/721816285975659915926691"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 19.044755657916056,
+            "fraction": "56933264798100/2989445799187"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 27.546780233688317,
+            "fraction": "518574249714800/18825221870417"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 27.546780233688317,
+           "fraction": "518574249714800/18825221870417"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 19.044755657916056,
+           "fraction": "56933264798100/2989445799187"
+          }
+         },
+         "spread": {
+          "value": 8.50202457577226,
+          "fraction": "478468270745024766954059900/56276980439281339517950979"
+         },
+         "all_equal": false
+        }
+       ]
+      }
+     ],
+     "periods": {}
+    },
+    "signals": [],
+    "reason": "看 ROE 及三个驱动因素在几年里的差距是否一直存在",
+    "digest": "b65d4571fa94cc35239b69003cd01e05a9262c182477865b5fc60f3b42edd89b",
+    "summary": [
+     "R2 2022 年净资产收益率（ROE）：贵州茅台 32.41%，五粮液 25.05%；最高的贵州茅台比最低的五粮液高 7.36 个百分点",
+     "R2 2023 年净资产收益率（ROE）：贵州茅台 36.18%，五粮液 24.80%；最高的贵州茅台比最低的五粮液高 11.37 个百分点",
+     "R2 2024 年净资产收益率（ROE）：贵州茅台 38.43%，五粮液 24.24%；最高的贵州茅台比最低的五粮液高 14.19 个百分点",
+     "R2 2022 年销售净利率：贵州茅台 52.68%，五粮液 37.81%；最高的贵州茅台比最低的五粮液高 14.87 个百分点",
+     "R2 2023 年销售净利率：贵州茅台 52.49%，五粮液 37.85%；最高的贵州茅台比最低的五粮液高 14.64 个百分点",
+     "R2 2024 年销售净利率：贵州茅台 52.27%，五粮液 37.22%；最高的贵州茅台比最低的五粮液高 15.05 个百分点",
+     "R2 2022 年总资产周转率：五粮液 0.5129，贵州茅台 0.487；最高的五粮液比最低的贵州茅台高 0.02592",
+     "R2 2023 年总资产周转率：贵州茅台 0.5603，五粮液 0.5233；最高的贵州茅台比最低的五粮液高 0.03697",
+     "R2 2024 年总资产周转率：贵州茅台 0.5979，五粮液 0.5043；最高的贵州茅台比最低的五粮液高 0.09366",
+     "R2 2022 年资产负债率：贵州茅台 19.47%，五粮液 23.64%；最高的五粮液比最低的贵州茅台高 4.17 个百分点",
+     "R2 2023 年资产负债率：贵州茅台 17.98%，五粮液 20.00%；最高的五粮液比最低的贵州茅台高 2.01 个百分点",
+     "R2 2024 年资产负债率：贵州茅台 19.04%，五粮液 27.55%；最高的五粮液比最低的贵州茅台高 8.50 个百分点"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2024
+     ]
+    },
+    "output": {
+     "companies": [
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      }
+     ],
+     "years": [
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 91.93121663606458,
+            "fraction": "785548349541800/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 77.05479992459803,
+            "fraction": "68713755238960/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 91.93121663606458,
+           "fraction": "785548349541800/8544957613817"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 77.05479992459803,
+           "fraction": "68713755238960/891751783227"
+          }
+         },
+         "spread": {
+          "value": 14.876416711466538,
+          "fraction": "113358015511817834142678280/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "period_expense_ratio_pct",
+       "zh_name": "期间费用率",
+       "unit": "%",
+       "order": "asc",
+       "direction": "lower_better",
+       "by_year": [
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 8.018240902238293,
+            "fraction": "68515528647000/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 13.253841768557898,
+            "fraction": "11819137031720/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 13.253841768557898,
+           "fraction": "11819137031720/891751783227"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 8.018240902238293,
+           "fraction": "68515528647000/8544957613817"
+          }
+         },
+         "spread": {
+          "value": 5.235600866319603,
+          "fraction": "39895180118239418835406240/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      }
+     ],
+     "periods": {}
+    },
+    "signals": [],
+    "reason": "利润率的差距来自毛利率还是费用率",
+    "digest": "6850446e31d8a2d0ae38bd79ed1c24859d77f31e667c99a7a04d9d179f214570",
+    "summary": [
+     "R3 2024 年毛利率：贵州茅台 91.93%，五粮液 77.05%；最高的贵州茅台比最低的五粮液高 14.88 个百分点",
+     "R3 2024 年期间费用率：贵州茅台 8.02%，五粮液 13.25%；最高的五粮液比最低的贵州茅台高 5.24 个百分点"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "company_compare",
+    "args": {
+     "companies": [
+      "600519",
+      "000858"
+     ],
+     "metrics": [
+      "gross_margin_pct",
+      "period_expense_ratio_pct"
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "companies": [
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      }
+     ],
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "order": "desc",
+       "direction": "higher_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 91.86665485641156,
+            "fraction": "1140063751553600/12409984377199"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 75.42414530469497,
+            "fraction": "92983691741500/1232810678409"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 91.86665485641156,
+           "fraction": "1140063751553600/12409984377199"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 75.42414530469497,
+           "fraction": "92983691741500/1232810678409"
+          }
+         },
+         "spread": {
+          "value": 16.44250955171658,
+          "fraction": "251556605136000566524163900/15299161259099790541196391"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 91.96493724135797,
+            "fraction": "679131655711800/7384680249707"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 75.79363092376485,
+            "fraction": "631149233649800/8327206731719"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 91.96493724135797,
+           "fraction": "679131655711800/7384680249707"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 75.79363092376485,
+           "fraction": "631149233649800/8327206731719"
+          }
+         },
+         "spread": {
+          "value": 16.171306317593128,
+          "fraction": "994434414815384465591975600/61493759086952476277356333"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 91.93121663606458,
+            "fraction": "785548349541800/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 77.05479992459803,
+            "fraction": "68713755238960/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 91.93121663606458,
+           "fraction": "785548349541800/8544957613817"
+          }
+         },
+         "lowest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 77.05479992459803,
+           "fraction": "68713755238960/891751783227"
+          }
+         },
+         "spread": {
+          "value": 14.876416711466538,
+          "fraction": "113358015511817834142678280/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      },
+      {
+       "metric_id": "period_expense_ratio_pct",
+       "zh_name": "期间费用率",
+       "unit": "%",
+       "order": "asc",
+       "direction": "lower_better",
+       "by_year": [
+        {
+         "year": 2022,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 8.906776013802515,
+            "fraction": "110532951182500/12409984377199"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 10.980043437504328,
+            "fraction": "4512104933050/410936892803"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 10.980043437504328,
+           "fraction": "4512104933050/410936892803"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 8.906776013802515,
+           "fraction": "110532951182500/12409984377199"
+          }
+         },
+         "spread": {
+          "value": 2.0732674237018136,
+          "fraction": "10573084216150805251979450/5099720419699930180398797"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2023,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 8.629941025656267,
+            "fraction": "63729355048300/7384680249707"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 10.76521639935251,
+            "fraction": "89644182469100/8327206731719"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 10.76521639935251,
+           "fraction": "89644182469100/8327206731719"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 8.629941025656267,
+           "fraction": "63729355048300/7384680249707"
+          }
+         },
+         "spread": {
+          "value": 2.135275373696244,
+          "fraction": "131306109414379263424526000/61493759086952476277356333"
+         },
+         "all_equal": false
+        },
+        {
+         "year": 2024,
+         "n": 2,
+         "missing": [],
+         "rows": [
+          {
+           "code": "600519",
+           "name": "贵州茅台",
+           "value": {
+            "value": 8.018240902238293,
+            "fraction": "68515528647000/8544957613817"
+           },
+           "rank": 1,
+           "tie_count": 1
+          },
+          {
+           "code": "000858",
+           "name": "五粮液",
+           "value": {
+            "value": 13.253841768557898,
+            "fraction": "11819137031720/891751783227"
+           },
+           "rank": 2,
+           "tie_count": 1
+          }
+         ],
+         "highest": {
+          "code": "000858",
+          "name": "五粮液",
+          "value": {
+           "value": 13.253841768557898,
+           "fraction": "11819137031720/891751783227"
+          }
+         },
+         "lowest": {
+          "code": "600519",
+          "name": "贵州茅台",
+          "value": {
+           "value": 8.018240902238293,
+           "fraction": "68515528647000/8544957613817"
+          }
+         },
+         "spread": {
+          "value": 5.235600866319603,
+          "fraction": "39895180118239418835406240/7619981189720440564047459"
+         },
+         "all_equal": false
+        }
+       ]
+      }
+     ],
+     "periods": {}
+    },
+    "signals": [],
+    "reason": "R3 只有 2024 年的毛利率与期间费用率差距（14.88pp 与 5.24pp），补 2022-2023 两年，检验毛利主导还是费用主导在三年中是否一致",
+    "digest": "42437b4c2450d579f1a535f98e39da13357be7fc18687157089992c60f27bb1b",
+    "summary": [
+     "R4 2022 年毛利率：贵州茅台 91.87%，五粮液 75.42%；最高的贵州茅台比最低的五粮液高 16.44 个百分点",
+     "R4 2023 年毛利率：贵州茅台 91.96%，五粮液 75.79%；最高的贵州茅台比最低的五粮液高 16.17 个百分点",
+     "R4 2024 年毛利率：贵州茅台 91.93%，五粮液 77.05%；最高的贵州茅台比最低的五粮液高 14.88 个百分点",
+     "R4 2022 年期间费用率：贵州茅台 8.91%，五粮液 10.98%；最高的五粮液比最低的贵州茅台高 2.07 个百分点",
+     "R4 2023 年期间费用率：贵州茅台 8.63%，五粮液 10.77%；最高的五粮液比最低的贵州茅台高 2.14 个百分点",
+     "R4 2024 年期间费用率：贵州茅台 8.02%，五粮液 13.25%；最高的五粮液比最低的贵州茅台高 5.24 个百分点"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "expense_structure",
+     "year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "kind": "expense_structure",
+     "year": 2024,
+     "available": true,
+     "revenue": {
+      "value": 170899152276.34,
+      "fraction": "8544957613817/50"
+     },
+     "items": [
+      {
+       "field": "cost_of_revenue",
+       "zh_name": "营业成本",
+       "amount": {
+        "value": 13789482367.98,
+        "fraction": "689474118399/50"
+       },
+       "share_of_revenue_pct": {
+        "value": 8.068783363935431,
+        "fraction": "68947411839900/8544957613817"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sales_expense",
+       "zh_name": "销售费用",
+       "amount": {
+        "value": 5639300059.49,
+        "fraction": "563930005949/100"
+       },
+       "share_of_revenue_pct": {
+        "value": 3.299782347879281,
+        "fraction": "687719519450/208413600337"
+       },
+       "applicable": true
+      },
+      {
+       "field": "admin_expense",
+       "zh_name": "管理费用",
+       "amount": {
+        "value": 9315650060.38,
+        "fraction": "465782503019/50"
+       },
+       "share_of_revenue_pct": {
+        "value": 5.450963294023137,
+        "fraction": "46578250301900/8544957613817"
+       },
+       "applicable": true
+      },
+      {
+       "field": "rd_expense",
+       "zh_name": "研发费用",
+       "amount": {
+        "value": 218375472.87,
+        "fraction": "21837547287/100"
+       },
+       "share_of_revenue_pct": {
+        "value": 0.12778031368867873,
+        "fraction": "1091877364350/8544957613817"
+       },
+       "applicable": true
+      },
+      {
+       "field": "finance_expense",
+       "zh_name": "财务费用",
+       "amount": {
+        "value": -1470219863.34,
+        "fraction": "-73510993167/50"
+       },
+       "share_of_revenue_pct": {
+        "value": -0.8602850533528033,
+        "fraction": "-7351099316700/8544957613817"
+       },
+       "applicable": true
+      }
+     ]
+    },
+    "signals": [],
+    "reason": "R3 只给出合计的期间费用率，需要拆出各项成本费用占营收比例，看贵州茅台费用端结构",
+    "digest": "d6eb23f99f65bf705996861b87a2a30cb3a47e26c0967187b3b5adcba7631f39",
+    "summary": [
+     "R5 贵州茅台 2024 年成本费用占营收：营业成本 8.07%，销售费用 3.30%，管理费用 5.45%，研发费用 0.13%，财务费用 -0.86%"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "decompose",
+    "args": {
+     "company": "000858",
+     "kind": "expense_structure",
+     "year": 2024
+    },
+    "output": {
+     "company": "000858",
+     "name": "五粮液",
+     "kind": "expense_structure",
+     "year": 2024,
+     "available": true,
+     "revenue": {
+      "value": 89175178322.7,
+      "fraction": "891751783227/10"
+     },
+     "items": [
+      {
+       "field": "cost_of_revenue",
+       "zh_name": "营业成本",
+       "amount": {
+        "value": 20461423083.74,
+        "fraction": "1023071154187/50"
+       },
+       "share_of_revenue_pct": {
+        "value": 22.945200075401967,
+        "fraction": "20461423083740/891751783227"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sales_expense",
+       "zh_name": "销售费用",
+       "amount": {
+        "value": 10692376117.41,
+        "fraction": "1069237611741/100"
+       },
+       "share_of_revenue_pct": {
+        "value": 11.99030528284147,
+        "fraction": "3564125372470/297250594409"
+       },
+       "applicable": true
+      },
+      {
+       "field": "admin_expense",
+       "zh_name": "管理费用",
+       "amount": {
+        "value": 3555238122.5,
+        "fraction": "7110476245/2"
+       },
+       "share_of_revenue_pct": {
+        "value": 3.986802369639889,
+        "fraction": "3555238122500/891751783227"
+       },
+       "applicable": true
+      },
+      {
+       "field": "rd_expense",
+       "zh_name": "研发费用",
+       "amount": {
+        "value": 405053632.27,
+        "fraction": "40505363227/100"
+       },
+       "share_of_revenue_pct": {
+        "value": 0.4542223967349124,
+        "fraction": "405053632270/891751783227"
+       },
+       "applicable": true
+      },
+      {
+       "field": "finance_expense",
+       "zh_name": "财务费用",
+       "amount": {
+        "value": -2833530840.46,
+        "fraction": "-141676542023/50"
+       },
+       "share_of_revenue_pct": {
+        "value": -3.1774882806583746,
+        "fraction": "-2833530840460/891751783227"
+       },
+       "applicable": true
+      }
+     ]
+    },
+    "signals": [],
+    "reason": "与上一步同口径拆解五粮液（R3 中其期间费用率高出 5.24pp），才能定位两家费用差距具体落在哪个科目",
+    "digest": "bea0e33cd987743a269a74d08301df472ba43f693b907db4f009bc09e05b2021",
+    "summary": [
+     "R6 五粮液 2024 年成本费用占营收：营业成本 22.95%，销售费用 11.99%，管理费用 3.99%，研发费用 0.45%，财务费用 -3.18%"
+    ]
+   }
+  ],
+  "limitations": [],
+  "usage": {
+   "model_calls": 4,
+   "successes": 4,
+   "failures": 0,
+   "latency_ms": 63099.9,
+   "prompt_tokens": 18392,
+   "completion_tokens": 13870,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "model",
+   "version": "g1e-conclusion-v1",
+   "takeaway": null,
+   "facts": [
+    {
+     "id": "F1",
+     "text": "2024 年 ROE：贵州茅台 38.43%，五粮液 24.24%，两者之差 14.19 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R1:roe_curr",
+      "R1:roe_base",
+      "R1:delta_roe"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "2024 年两家 ROE 差异的分解：归母净利率项贡献 10.00 个百分点，总资产周转率项贡献 6.36 个百分点，权益乘数项贡献 -2.17 个百分点。",
+     "refs": [
+      "R1:contributions.net_profit_margin_parent",
+      "R1:contributions.asset_turnover",
+      "R1:contributions.equity_multiplier"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "2022 年 ROE：贵州茅台 32.41%，五粮液 25.05%，最高与最低之差 7.36 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[0].by_year[0].rows[0].value",
+      "R2:metrics[0].by_year[0].rows[1].value",
+      "R2:metrics[0].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "2023 年 ROE：贵州茅台 36.18%，五粮液 24.80%，最高与最低之差 11.37 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[0].by_year[1].rows[0].value",
+      "R2:metrics[0].by_year[1].rows[1].value",
+      "R2:metrics[0].by_year[1].spread"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "2024 年 ROE：贵州茅台 38.43%，五粮液 24.24%，最高与最低之差 14.19 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[0].by_year[2].rows[0].value",
+      "R2:metrics[0].by_year[2].rows[1].value",
+      "R2:metrics[0].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "2024 年销售净利率：贵州茅台 52.27%，五粮液 37.22%，最高与最低之差 15.05 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[1].by_year[2].rows[0].value",
+      "R2:metrics[1].by_year[2].rows[1].value",
+      "R2:metrics[1].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "2022 年销售净利率：贵州茅台 52.68%，五粮液 37.81%，最高与最低之差 14.87 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[1].by_year[0].rows[0].value",
+      "R2:metrics[1].by_year[0].rows[1].value",
+      "R2:metrics[1].by_year[0].spread"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "2023 年销售净利率：贵州茅台 52.49%，五粮液 37.85%，最高与最低之差 14.64 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R2:metrics[1].by_year[1].rows[0].value",
+      "R2:metrics[1].by_year[1].rows[1].value",
+      "R2:metrics[1].by_year[1].spread"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "2022 年毛利率：贵州茅台 91.87%，五粮液 75.42%，最高与最低之差 16.44 个百分点；2023 年毛利率：贵州茅台 91.96%，五粮液 75.79%，最高与最低之差 16.17 个百分点。",
+     "refs": [
+      "R4:metrics[0].by_year[0].rows[0].value",
+      "R4:metrics[0].by_year[0].rows[1].value",
+      "R4:metrics[0].by_year[0].spread",
+      "R4:metrics[0].by_year[1].rows[0].value",
+      "R4:metrics[0].by_year[1].rows[1].value",
+      "R4:metrics[0].by_year[1].spread"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "2024 年期间费用率：五粮液 13.25%，贵州茅台 8.02%，最高与最低之差 5.24 个百分点，五粮液高于贵州茅台。",
+     "refs": [
+      "R4:metrics[1].by_year[2].rows[1].value",
+      "R4:metrics[1].by_year[2].rows[0].value",
+      "R4:metrics[1].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "2024 年毛利率：贵州茅台 91.93%，五粮液 77.05%，最高与最低之差 14.88 个百分点，贵州茅台高于五粮液。",
+     "refs": [
+      "R4:metrics[0].by_year[2].rows[0].value",
+      "R4:metrics[0].by_year[2].rows[1].value",
+      "R4:metrics[0].by_year[2].spread"
+     ]
+    },
+    {
+     "id": "F12",
+     "text": "2022 年期间费用率：贵州茅台 8.91%，五粮液 10.98%，最高与最低之差 2.07 个百分点；2023 年期间费用率：贵州茅台 8.63%，五粮液 10.77%，最高与最低之差 2.14 个百分点。",
+     "refs": [
+      "R4:metrics[1].by_year[0].rows[0].value",
+      "R4:metrics[1].by_year[0].rows[1].value",
+      "R4:metrics[1].by_year[0].spread",
+      "R4:metrics[1].by_year[1].rows[0].value",
+      "R4:metrics[1].by_year[1].rows[1].value",
+      "R4:metrics[1].by_year[1].spread"
+     ]
+    },
+    {
+     "id": "F13",
+     "text": "贵州茅台 2024 年成本费用占营收：营业成本 8.07%，销售费用 3.30%，管理费用 5.45%，研发费用 0.13%，财务费用 -0.86%。",
+     "refs": [
+      "R5:items[0].share_of_revenue_pct",
+      "R5:items[1].share_of_revenue_pct",
+      "R5:items[2].share_of_revenue_pct",
+      "R5:items[3].share_of_revenue_pct",
+      "R5:items[4].share_of_revenue_pct"
+     ]
+    },
+    {
+     "id": "F14",
+     "text": "五粮液 2024 年成本费用占营收：营业成本 22.95%，销售费用 11.99%，管理费用 3.99%，研发费用 0.45%，财务费用 -3.18%。",
+     "refs": [
+      "R6:items[0].share_of_revenue_pct",
+      "R6:items[1].share_of_revenue_pct",
+      "R6:items[2].share_of_revenue_pct",
+      "R6:items[3].share_of_revenue_pct",
+      "R6:items[4].share_of_revenue_pct"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "2024 年贵州茅台与五粮液的 ROE 差异主要体现为归母净利率项（+10.00 个百分点）和总资产周转率项（+6.36 个百分点）的同向叠加，权益乘数项为负（-2.17 个百分点），对应贵州茅台资产负债率（19.04%）低于五粮液（27.55%）；即利润率与周转效率方向一致，杠杆方向相反。"
+    },
+    {
+     "id": "I3",
+     "text": "销售净利率差距三年均存在；2024 年毛利率差距为 14.88 个百分点、期间费用率五粮液高 5.24 个百分点，毛利与费用两方面的差异方向都与贵州茅台的利润率优势一致。"
+    }
+   ],
+   "plain": {},
+   "answers": [
+    {
+     "sub_question": "Q1",
+     "facts": [
+      "F1",
+      "F2"
+     ],
+     "interpretations": [
+      "I1"
+     ]
+    },
+    {
+     "sub_question": "Q2",
+     "facts": [
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14"
+     ],
+     "interpretations": [
+      "I3"
+     ]
+    }
+   ],
+   "dropped": 5
+  },
+  "export": {
+   "sha256": "c92264c6f5aafdf29fa5edb2a29b6d21b43ad4c793320fe81e94c64d46b753a5",
+   "replay_ok": false
+  }
+ }
+}

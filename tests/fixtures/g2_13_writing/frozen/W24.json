@@ -1,0 +1,3569 @@
+{
+ "case": {
+  "id": "W24",
+  "category": "premise_or_evidence",
+  "sample": "us_sic3711",
+  "mode": "research",
+  "question": "特斯拉2023年净利润为什么下滑了？",
+  "source": "本轮新增（Claude 编写，开发用，非盲评）：前提错误，2023 年净利润实际上升",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_fe823ff3854b",
+  "status": "done",
+  "snapshot": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba-77037090674151b3",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "特斯拉的销售净利率在 2021–2023 年是否真的下降"
+   },
+   {
+    "id": "Q2",
+    "text": "各个候选解释是否得到数据支持，可能推翻它们的因素是否成立"
+   },
+   {
+    "id": "Q3",
+    "text": "哪些解释需要财报以外的证据"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "net_margin",
+      "gross_margin_pct",
+      "sga_ratio_pct",
+      "asset_turnover",
+      "revenue_growth_pct",
+      "assets_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "sga_ratio_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "asset_turnover",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "assets",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "net_margin",
+      "gross_margin_pct",
+      "sga_ratio_pct",
+      "asset_turnover",
+      "revenue_growth_pct",
+      "assets_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 10.486223361759842,
+          "fraction": "564400/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 15.451376101740689,
+          "fraction": "629350/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 4.965152739980846,
+          "fraction": "3628309550/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 15.47332417099811,
+          "fraction": "1497400/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.021948069257420065,
+          "fraction": "86511850/3941661063"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 25.279155751258756,
+          "fraction": "1360600/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 25.598438535759005,
+          "fraction": "347550/13577"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.31928278450024866,
+          "fraction": "233317450/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.248891736331416,
+          "fraction": "1766000/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7.349546799427589,
+          "fraction": "-9656474150/1313887021"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "sga_ratio_pct",
+       "zh_name": "销售及管理费用率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 8.392322984597662,
+          "fraction": "451700/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 4.843976332523139,
+          "fraction": "197300/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.5483466520745233,
+          "fraction": "-2592971600/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "decrease"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 4.960061174087814,
+          "fraction": "480000/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.11608484156467412,
+          "fraction": "457567100/3941661063"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "asset_turnover",
+       "zh_name": "总资产周转率",
+       "unit": "次",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺当年营业收入或相邻两年总资产"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 1.127743668191792,
+          "fraction": "162924/144469"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 1.0242913694193356,
+          "fraction": "96773/94478"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.10345229877245629,
+          "fraction": "-1412035135/13649142182"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "revenue_growth_pct",
+       "zh_name": "营业收入同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 51.351652639206286,
+          "fraction": "921300/17941"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.795266504627925,
+          "fraction": "765550/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -32.55638613457836,
+          "fraction": "-23790737750/730754871"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "assets_growth_pct",
+       "zh_name": "总资产同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年总资产"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 32.52321707360255,
+          "fraction": "2020700/62131"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.48820714615366,
+          "fraction": "1214000/41169"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.03500992744889,
+          "fraction": "-7763164300/2557871139"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "总资产周转率缺失 1/3 年",
+      "metric": "asset_turnover"
+     },
+     {
+      "code": "high_missing",
+      "message": "营业收入同比增速缺失 1/3 年",
+      "metric": "revenue_growth_pct"
+     },
+     {
+      "code": "high_missing",
+      "message": "总资产同比增速缺失 1/3 年",
+      "metric": "assets_growth_pct"
+     }
+    ],
+    "reason": "利润率及其可能驱动因素的多年走势",
+    "digest": "f04c178b9627788ba127e5b36b424ca63671e6de2716a706194bef20cc526110",
+    "summary": [
+     "R1 特斯拉（Tesla） 销售净利率：2021 年 10.49%，2022 年 15.45%，2023 年 15.47%",
+     "R1 特斯拉（Tesla） 毛利率：2021 年 25.28%，2022 年 25.60%，2023 年 18.25%",
+     "R1 特斯拉（Tesla） 销售及管理费用率：2021 年 8.39%，2022 年 4.84%，2023 年 4.96%",
+     "R1 特斯拉（Tesla） 总资产周转率：2021 年 无法计算，2022 年 1.128，2023 年 1.024",
+     "R1 特斯拉（Tesla） 营业收入同比增速：2021 年 无法计算，2022 年 51.35%，2023 年 18.80%",
+     "R1 特斯拉（Tesla） 总资产同比增速：2021 年 无法计算，2022 年 32.52%，2023 年 29.49%"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021,
+     "available": true,
+     "profit_base": {
+      "value": 5644000000.0,
+      "fraction": "5644000000/1"
+     },
+     "profit_curr": {
+      "value": 14974000000.0,
+      "fraction": "14974000000/1"
+     },
+     "profit_change": {
+      "value": 9330000000.0,
+      "fraction": "9330000000/1"
+     },
+     "revenue_base": {
+      "value": 53823000000.0,
+      "fraction": "53823000000/1"
+     },
+     "revenue_curr": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "net_margin_curr_pct": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "revenue_effect": {
+      "value": 4503832933.875853,
+      "fraction": "242409800000000/53823"
+     },
+     "margin_effect": {
+      "value": 4826167066.124147,
+      "fraction": "259758790000000/53823"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "净利润变化来自营收规模还是利润率",
+    "digest": "a34fbc933dbf2ce075d0b8d5dbf001c9d063172a4a531ccec309c6371dce4187",
+    "summary": [
+     "R2 特斯拉（Tesla） 净利润 2021→2023 变化 93.30 亿美元：营收变化贡献 45.04 亿美元，净利率变化贡献 48.26 亿美元"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "end": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 4.9871008092382665,
+      "fraction": "25975879000/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H1：特斯拉（Tesla）销售净利率 2021→2023 年下降",
+    "digest": "e9daee02ad14e66bea2782bf4155f1c485fd003b1b9e77178fe1751758a9bfb4",
+    "summary": [
+     "R3 特斯拉（Tesla） 销售净利率 2021→2023：10.49% → 15.47%，变化 4.99 个百分点，持续上升"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "gross_margin_pct",
+     "zh_name": "毛利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 25.279155751258756,
+      "fraction": "1360600/53823"
+     },
+     "end": {
+      "value": 18.248891736331416,
+      "fraction": "1766000/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 25.279155751258756,
+        "fraction": "1360600/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 25.598438535759005,
+        "fraction": "347550/13577"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 18.248891736331416,
+        "fraction": "1766000/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -7.030264014927341,
+      "fraction": "-36617925800/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：特斯拉（Tesla）毛利率 2021→2023 年下降",
+    "digest": "b4a40bc3b159b540d7ce8317469599c68207f21c1a9bab2cc9ce9a1b44467984",
+    "summary": [
+     "R4 特斯拉（Tesla） 毛利率 2021→2023：25.28% → 18.25%，变化 -7.03 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "sga_ratio_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "sga_ratio_pct",
+     "zh_name": "销售及管理费用率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 8.392322984597662,
+      "fraction": "451700/53823"
+     },
+     "end": {
+      "value": 4.960061174087814,
+      "fraction": "480000/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 8.392322984597662,
+        "fraction": "451700/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 4.843976332523139,
+        "fraction": "197300/40731"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 4.960061174087814,
+        "fraction": "480000/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -3.432261810509849,
+      "fraction": "-17877324100/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "decrease",
+      "increase"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：特斯拉（Tesla）销售及管理费用率上升且变化幅度大于毛利率（2021→2023 年）",
+    "digest": "f05d7a4ef2d17af800ab4d66d208237a3db9b891193520488c5d5b53c886c0fa",
+    "summary": [
+     "R5 特斯拉（Tesla） 销售及管理费用率 2021→2023：8.39% → 4.96%，变化 -3.43 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "asset_turnover",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "asset_turnover",
+     "zh_name": "总资产周转率",
+     "unit": "次",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 1.127743668191792,
+      "fraction": "162924/144469"
+     },
+     "end": {
+      "value": 1.0242913694193356,
+      "fraction": "96773/94478"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 1.127743668191792,
+        "fraction": "162924/144469"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 1.0242913694193356,
+        "fraction": "96773/94478"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -0.10345229877245629,
+      "fraction": "-1412035135/13649142182"
+     },
+     "change_unit": "次",
+     "change_rate_pct": {
+      "value": -9.173387684661552,
+      "fraction": "-35300878375/3848183418"
+     },
+     "cagr_pct_approx": -9.173388,
+     "yearly_directions": [
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": true,
+     "pattern": "持续下降"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）总资产周转率 2022→2023 年下降",
+    "digest": "71b8d62d1fca8f9a2e905e1e164b3e036c91c9b55a69d0be2f7dc6a5987d50e6",
+    "summary": [
+     "R6 特斯拉（Tesla） 总资产周转率 2022→2023：1.128 → 1.024，变化 -0.1035，持续下降，年复合增速约 -9.17%"
+    ]
+   },
+   {
+    "result_id": "R7",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "revenue",
+     "zh_name": "营业收入",
+     "unit": "元",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 81462000000.0,
+      "fraction": "81462000000/1"
+     },
+     "end": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 81462000000.0,
+        "fraction": "81462000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 96773000000.0,
+        "fraction": "96773000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 15311000000.0,
+      "fraction": "15311000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": 18.795266504627925,
+      "fraction": "765550/40731"
+     },
+     "cagr_pct_approx": 18.795267,
+     "yearly_directions": [
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）营业收入的增长快于总资产（2022→2023 年）",
+    "digest": "95ca155cdf8500f0e86da8f64d74ccbdab3e8c32534248bbdb7b31287e2d56b4",
+    "summary": [
+     "R7 特斯拉（Tesla） 营业收入 2022→2023：814.62 亿美元 → 967.73 亿美元，变化 153.11 亿美元，持续上升，年复合增速约 18.80%"
+    ]
+   },
+   {
+    "result_id": "R8",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "assets",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "assets",
+     "zh_name": "总资产",
+     "unit": "元",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 82338000000.0,
+      "fraction": "82338000000/1"
+     },
+     "end": {
+      "value": 106618000000.0,
+      "fraction": "106618000000/1"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 82338000000.0,
+        "fraction": "82338000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 106618000000.0,
+        "fraction": "106618000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 24280000000.0,
+      "fraction": "24280000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": 29.48820714615366,
+      "fraction": "1214000/41169"
+     },
+     "cagr_pct_approx": 29.488207,
+     "yearly_directions": [
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）营业收入的增长快于总资产（2022→2023 年）",
+    "digest": "50b023a97de013d23605d5af967b1cfb4922a46a853a6f7ab79719be3c3be425",
+    "summary": [
+     "R8 特斯拉（Tesla） 总资产 2022→2023：823.38 亿美元 → 1,066.18 亿美元，变化 242.80 亿美元，持续上升，年复合增速约 29.49%"
+    ]
+   },
+   {
+    "result_id": "R9",
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2023,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "median_fixed": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "gap_rolling": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       },
+       "rank_rolling": 2,
+       "percentile_rolling": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "median_fixed": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "gap_rolling": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "median_fixed": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "gap_rolling": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 3,
+      "years_ahead": 3,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": 7.091372504294415,
+       "fraction": "9160442444823573625/1291772846409656919"
+      },
+      "own_change": {
+       "value": 4.9871008092382665,
+       "fraction": "25975879000/5208613179"
+      },
+      "peer_change": {
+       "value": -2.1042716950561484,
+       "fraction": "-5740616625/2728077671"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "检验假设 H5：同行销售净利率中位数 2021→2023 年下降",
+    "digest": "094053a4a1a55cbc86bdc6cdb1dd8a917b509d9beb3604c50b07691ae131403a",
+    "summary": [
+     "R9 特斯拉（Tesla） 销售净利率与同行中位数之差（美股·汽车整车（SIC 3711），不含本公司）：2021 年 2.66 个百分点，2023 年 9.75 个百分点",
+     "R9 固定样本（区间内每年都有数据的同行）7 家",
+     "R9 可判断的 3 个年份中，3 个年份处在同行中位数的较好一侧",
+     "R9 差距变化 7.09 个百分点 = 自身变化 4.99 个百分点 − 同行整体变化 -2.10 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   }
+  ],
+  "limitations": [
+   "数据缺失较多：总资产周转率缺失 1/3 年",
+   "数据缺失较多：营业收入同比增速缺失 1/3 年",
+   "数据缺失较多：总资产同比增速缺失 1/3 年",
+   "假设 H2“毛利率下降是主要原因”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅营业成本构成与产品结构",
+   "假设 H3“销售及管理费用率上升是主要原因”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅销售、管理、研发费用明细",
+   "假设 H4“资产扩张快于收入，摊薄了资产回报”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅在建工程与新增产能的投产进度",
+   "假设 H5“同行也普遍下降，不是公司独有的问题”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：对照同行年报中的行业景气描述",
+   "假设 H6“产品降价或价格竞争压低了利润率”超出数据范围：需要产品售价与销量、价格政策，当前样本没有这类数据；下一步：查阅年报管理层讨论中的平均售价、销量与价格政策"
+  ],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "rule",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "简单说：“特斯拉的销售净利率确实下降了”与数据不符。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "特斯拉（Tesla）销售净利率从 2021 年的 10.49%上升到 2023 年的 15.47%。",
+     "refs": [
+      "R1:metrics[0].points[0].value",
+      "R1:metrics[0].points[2].value"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "特斯拉（Tesla）毛利率从 2021 年的 25.28%下降到 2023 年的 18.25%。",
+     "refs": [
+      "R1:metrics[1].points[0].value",
+      "R1:metrics[1].points[2].value"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "特斯拉（Tesla）销售及管理费用率从 2021 年的 8.39%下降到 2023 年的 4.96%。",
+     "refs": [
+      "R1:metrics[2].points[0].value",
+      "R1:metrics[2].points[2].value"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "特斯拉（Tesla）总资产周转率从 2022 年的 1.128下降到 2023 年的 1.024。",
+     "refs": [
+      "R1:metrics[3].points[1].value",
+      "R1:metrics[3].points[2].value"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "特斯拉（Tesla）营业收入同比增速从 2022 年的 51.35%下降到 2023 年的 18.80%。",
+     "refs": [
+      "R1:metrics[4].points[1].value",
+      "R1:metrics[4].points[2].value"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "特斯拉（Tesla）总资产同比增速从 2022 年的 32.52%下降到 2023 年的 29.49%。",
+     "refs": [
+      "R1:metrics[5].points[1].value",
+      "R1:metrics[5].points[2].value"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "特斯拉（Tesla）净利润 2021→2023 年变化 93.30 亿美元，其中营收变化贡献 45.04 亿美元，净利率变化贡献 48.26 亿美元。",
+     "refs": [
+      "R2:profit_change",
+      "R2:revenue_effect",
+      "R2:margin_effect"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "特斯拉（Tesla）销售净利率从 2021 年的 10.49%上升到 2023 年的 15.47%。",
+     "refs": [
+      "R3:start",
+      "R3:end",
+      "R3:change"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "特斯拉（Tesla）毛利率从 2021 年的 25.28%下降到 2023 年的 18.25%。",
+     "refs": [
+      "R4:start",
+      "R4:end",
+      "R4:change"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "特斯拉（Tesla）销售及管理费用率从 2021 年的 8.39%下降到 2023 年的 4.96%。",
+     "refs": [
+      "R5:start",
+      "R5:end",
+      "R5:change"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "特斯拉（Tesla）总资产周转率从 2022 年的 1.128下降到 2023 年的 1.024。",
+     "refs": [
+      "R6:start",
+      "R6:end",
+      "R6:change"
+     ]
+    },
+    {
+     "id": "F12",
+     "text": "特斯拉（Tesla）营业收入从 2022 年的 814.62 亿美元上升到 2023 年的 967.73 亿美元。",
+     "refs": [
+      "R7:start",
+      "R7:end",
+      "R7:change"
+     ]
+    },
+    {
+     "id": "F13",
+     "text": "特斯拉（Tesla）总资产从 2022 年的 823.38 亿美元上升到 2023 年的 1,066.18 亿美元。",
+     "refs": [
+      "R8:start",
+      "R8:end",
+      "R8:change"
+     ]
+    },
+    {
+     "id": "F14",
+     "text": "特斯拉（Tesla） 2023 年销售净利率为 15.47%，高于同行中位数 5.73%（不含本公司）。",
+     "refs": [
+      "R9:rows[2].target",
+      "R9:rows[2].median_rolling"
+     ]
+    },
+    {
+     "id": "F15",
+     "text": "特斯拉（Tesla）的销售净利率在可判断的 3 个年份中，有 3 个年份处在同行中位数的较好一侧。",
+     "refs": [
+      "R9:persistence.years_judged",
+      "R9:persistence.years_ahead"
+     ]
+    },
+    {
+     "id": "F16",
+     "text": "2021→2023 年特斯拉（Tesla）的销售净利率与同行中位数的差距变化 7.09 个百分点，拆开看：公司自身变化 4.99 个百分点，同行整体变化 -2.10 个百分点，样本构成变化的影响 0.00 个百分点。",
+     "refs": [
+      "R9:decomposition.gap_change",
+      "R9:decomposition.own_change",
+      "R9:decomposition.peer_change",
+      "R9:decomposition.composition_effect"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "净利润的变化更多来自净利率变化。"
+    },
+    {
+     "id": "I2",
+     "text": "区间内逐年上升，走势方向一致。"
+    },
+    {
+     "id": "I3",
+     "text": "区间内逐年下降，走势方向一致。"
+    },
+    {
+     "id": "I4",
+     "text": "区间内逐年上升，走势方向一致。"
+    },
+    {
+     "id": "I5",
+     "text": "区间内逐年上升，走势方向一致。"
+    },
+    {
+     "id": "I6",
+     "text": "特斯拉（Tesla）的销售净利率每年都好于同行中位数，优势比较稳定。"
+    },
+    {
+     "id": "I7",
+     "text": "销售净利率与同行差距的变化主要来自公司自身的变化。"
+    },
+    {
+     "id": "I8",
+     "text": "前提“特斯拉的销售净利率确实下降了”与数据不符，不需要再解释原因。"
+    }
+   ],
+   "plain": {},
+   "answers": [],
+   "dropped": 0
+  },
+  "export": {
+   "sha256": "6b58feb56b7697248974549bef4ac1f93916e8c39e73e70e218b453a3d048605",
+   "replay_ok": true
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 200,
+  "seconds": 79.1,
+  "run_id": "RR_e2962ba27d53",
+  "status": "done",
+  "snapshot": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba-77037090674151b3",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "特斯拉的销售净利率在 2021–2023 年是否真的下降"
+   },
+   {
+    "id": "Q2",
+    "text": "各个候选解释是否得到数据支持，可能推翻它们的因素是否成立"
+   },
+   {
+    "id": "Q3",
+    "text": "哪些解释需要财报以外的证据"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "net_margin",
+      "gross_margin_pct",
+      "sga_ratio_pct",
+      "asset_turnover",
+      "revenue_growth_pct",
+      "assets_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "sga_ratio_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "asset_turnover",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "assets",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2022
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2022,
+     "base_year": 2021
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "expense_structure",
+     "year": 2022
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "expense_structure",
+     "year": 2023
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2022,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "cash_quality",
+    "args": {
+     "company": "TSLA",
+     "start_year": 2021,
+     "end_year": 2023
+    }
+   },
+   {
+    "op": "diff_results",
+    "args": {
+     "base": {
+      "ref": "R10"
+     },
+     "target": {
+      "ref": "R11"
+     }
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "net_margin",
+      "gross_margin_pct",
+      "sga_ratio_pct",
+      "asset_turnover",
+      "revenue_growth_pct",
+      "assets_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023
+     ]
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "metrics": [
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 10.486223361759842,
+          "fraction": "564400/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 15.451376101740689,
+          "fraction": "629350/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 4.965152739980846,
+          "fraction": "3628309550/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 15.47332417099811,
+          "fraction": "1497400/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.021948069257420065,
+          "fraction": "86511850/3941661063"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 25.279155751258756,
+          "fraction": "1360600/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 25.598438535759005,
+          "fraction": "347550/13577"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.31928278450024866,
+          "fraction": "233317450/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.248891736331416,
+          "fraction": "1766000/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7.349546799427589,
+          "fraction": "-9656474150/1313887021"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "sga_ratio_pct",
+       "zh_name": "销售及管理费用率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 8.392322984597662,
+          "fraction": "451700/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 4.843976332523139,
+          "fraction": "197300/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.5483466520745233,
+          "fraction": "-2592971600/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "decrease"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 4.960061174087814,
+          "fraction": "480000/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.11608484156467412,
+          "fraction": "457567100/3941661063"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "asset_turnover",
+       "zh_name": "总资产周转率",
+       "unit": "次",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺当年营业收入或相邻两年总资产"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 1.127743668191792,
+          "fraction": "162924/144469"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 1.0242913694193356,
+          "fraction": "96773/94478"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.10345229877245629,
+          "fraction": "-1412035135/13649142182"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "revenue_growth_pct",
+       "zh_name": "营业收入同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 51.351652639206286,
+          "fraction": "921300/17941"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.795266504627925,
+          "fraction": "765550/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -32.55638613457836,
+          "fraction": "-23790737750/730754871"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "assets_growth_pct",
+       "zh_name": "总资产同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年总资产"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 32.52321707360255,
+          "fraction": "2020700/62131"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 29.48820714615366,
+          "fraction": "1214000/41169"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.03500992744889,
+          "fraction": "-7763164300/2557871139"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "总资产周转率缺失 1/3 年",
+      "metric": "asset_turnover"
+     },
+     {
+      "code": "high_missing",
+      "message": "营业收入同比增速缺失 1/3 年",
+      "metric": "revenue_growth_pct"
+     },
+     {
+      "code": "high_missing",
+      "message": "总资产同比增速缺失 1/3 年",
+      "metric": "assets_growth_pct"
+     }
+    ],
+    "reason": "利润率及其可能驱动因素的多年走势",
+    "digest": "f04c178b9627788ba127e5b36b424ca63671e6de2716a706194bef20cc526110",
+    "summary": [
+     "R1 特斯拉（Tesla） 销售净利率：2021 年 10.49%，2022 年 15.45%，2023 年 15.47%",
+     "R1 特斯拉（Tesla） 毛利率：2021 年 25.28%，2022 年 25.60%，2023 年 18.25%",
+     "R1 特斯拉（Tesla） 销售及管理费用率：2021 年 8.39%，2022 年 4.84%，2023 年 4.96%",
+     "R1 特斯拉（Tesla） 总资产周转率：2021 年 无法计算，2022 年 1.128，2023 年 1.024",
+     "R1 特斯拉（Tesla） 营业收入同比增速：2021 年 无法计算，2022 年 51.35%，2023 年 18.80%",
+     "R1 特斯拉（Tesla） 总资产同比增速：2021 年 无法计算，2022 年 32.52%，2023 年 29.49%"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2021,
+     "available": true,
+     "profit_base": {
+      "value": 5644000000.0,
+      "fraction": "5644000000/1"
+     },
+     "profit_curr": {
+      "value": 14974000000.0,
+      "fraction": "14974000000/1"
+     },
+     "profit_change": {
+      "value": 9330000000.0,
+      "fraction": "9330000000/1"
+     },
+     "revenue_base": {
+      "value": 53823000000.0,
+      "fraction": "53823000000/1"
+     },
+     "revenue_curr": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "net_margin_curr_pct": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "revenue_effect": {
+      "value": 4503832933.875853,
+      "fraction": "242409800000000/53823"
+     },
+     "margin_effect": {
+      "value": 4826167066.124147,
+      "fraction": "259758790000000/53823"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "净利润变化来自营收规模还是利润率",
+    "digest": "a34fbc933dbf2ce075d0b8d5dbf001c9d063172a4a531ccec309c6371dce4187",
+    "summary": [
+     "R2 特斯拉（Tesla） 净利润 2021→2023 变化 93.30 亿美元：营收变化贡献 45.04 亿美元，净利率变化贡献 48.26 亿美元"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "end": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 4.9871008092382665,
+      "fraction": "25975879000/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H1：特斯拉（Tesla）销售净利率 2021→2023 年下降",
+    "digest": "e9daee02ad14e66bea2782bf4155f1c485fd003b1b9e77178fe1751758a9bfb4",
+    "summary": [
+     "R3 特斯拉（Tesla） 销售净利率 2021→2023：10.49% → 15.47%，变化 4.99 个百分点，持续上升"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "gross_margin_pct",
+     "zh_name": "毛利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 25.279155751258756,
+      "fraction": "1360600/53823"
+     },
+     "end": {
+      "value": 18.248891736331416,
+      "fraction": "1766000/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 25.279155751258756,
+        "fraction": "1360600/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 25.598438535759005,
+        "fraction": "347550/13577"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 18.248891736331416,
+        "fraction": "1766000/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -7.030264014927341,
+      "fraction": "-36617925800/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：特斯拉（Tesla）毛利率 2021→2023 年下降",
+    "digest": "b4a40bc3b159b540d7ce8317469599c68207f21c1a9bab2cc9ce9a1b44467984",
+    "summary": [
+     "R4 特斯拉（Tesla） 毛利率 2021→2023：25.28% → 18.25%，变化 -7.03 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "sga_ratio_pct",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "sga_ratio_pct",
+     "zh_name": "销售及管理费用率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2023,
+     "start": {
+      "value": 8.392322984597662,
+      "fraction": "451700/53823"
+     },
+     "end": {
+      "value": 4.960061174087814,
+      "fraction": "480000/96773"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 8.392322984597662,
+        "fraction": "451700/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 4.843976332523139,
+        "fraction": "197300/40731"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 4.960061174087814,
+        "fraction": "480000/96773"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -3.432261810509849,
+      "fraction": "-17877324100/5208613179"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "decrease",
+      "increase"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：特斯拉（Tesla）销售及管理费用率上升且变化幅度大于毛利率（2021→2023 年）",
+    "digest": "f05d7a4ef2d17af800ab4d66d208237a3db9b891193520488c5d5b53c886c0fa",
+    "summary": [
+     "R5 特斯拉（Tesla） 销售及管理费用率 2021→2023：8.39% → 4.96%，变化 -3.43 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "asset_turnover",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "asset_turnover",
+     "zh_name": "总资产周转率",
+     "unit": "次",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 1.127743668191792,
+      "fraction": "162924/144469"
+     },
+     "end": {
+      "value": 1.0242913694193356,
+      "fraction": "96773/94478"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 1.127743668191792,
+        "fraction": "162924/144469"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 1.0242913694193356,
+        "fraction": "96773/94478"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -0.10345229877245629,
+      "fraction": "-1412035135/13649142182"
+     },
+     "change_unit": "次",
+     "change_rate_pct": {
+      "value": -9.173387684661552,
+      "fraction": "-35300878375/3848183418"
+     },
+     "cagr_pct_approx": -9.173388,
+     "yearly_directions": [
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": true,
+     "pattern": "持续下降"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）总资产周转率 2022→2023 年下降",
+    "digest": "71b8d62d1fca8f9a2e905e1e164b3e036c91c9b55a69d0be2f7dc6a5987d50e6",
+    "summary": [
+     "R6 特斯拉（Tesla） 总资产周转率 2022→2023：1.128 → 1.024，变化 -0.1035，持续下降，年复合增速约 -9.17%"
+    ]
+   },
+   {
+    "result_id": "R7",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "revenue",
+     "zh_name": "营业收入",
+     "unit": "元",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 81462000000.0,
+      "fraction": "81462000000/1"
+     },
+     "end": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 81462000000.0,
+        "fraction": "81462000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 96773000000.0,
+        "fraction": "96773000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 15311000000.0,
+      "fraction": "15311000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": 18.795266504627925,
+      "fraction": "765550/40731"
+     },
+     "cagr_pct_approx": 18.795267,
+     "yearly_directions": [
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）营业收入的增长快于总资产（2022→2023 年）",
+    "digest": "95ca155cdf8500f0e86da8f64d74ccbdab3e8c32534248bbdb7b31287e2d56b4",
+    "summary": [
+     "R7 特斯拉（Tesla） 营业收入 2022→2023：814.62 亿美元 → 967.73 亿美元，变化 153.11 亿美元，持续上升，年复合增速约 18.80%"
+    ]
+   },
+   {
+    "result_id": "R8",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "assets",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "assets",
+     "zh_name": "总资产",
+     "unit": "元",
+     "start_year": 2022,
+     "end_year": 2023,
+     "start": {
+      "value": 82338000000.0,
+      "fraction": "82338000000/1"
+     },
+     "end": {
+      "value": 106618000000.0,
+      "fraction": "106618000000/1"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 82338000000.0,
+        "fraction": "82338000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 106618000000.0,
+        "fraction": "106618000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 24280000000.0,
+      "fraction": "24280000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": 29.48820714615366,
+      "fraction": "1214000/41169"
+     },
+     "cagr_pct_approx": 29.488207,
+     "yearly_directions": [
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H4：特斯拉（Tesla）营业收入的增长快于总资产（2022→2023 年）",
+    "digest": "50b023a97de013d23605d5af967b1cfb4922a46a853a6f7ab79719be3c3be425",
+    "summary": [
+     "R8 特斯拉（Tesla） 总资产 2022→2023：823.38 亿美元 → 1,066.18 亿美元，变化 242.80 亿美元，持续上升，年复合增速约 29.49%"
+    ]
+   },
+   {
+    "result_id": "R9",
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2023,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "median_fixed": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "gap_rolling": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       },
+       "rank_rolling": 2,
+       "percentile_rolling": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "median_fixed": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "gap_rolling": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "median_fixed": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "gap_rolling": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 3,
+      "years_ahead": 3,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": 7.091372504294415,
+       "fraction": "9160442444823573625/1291772846409656919"
+      },
+      "own_change": {
+       "value": 4.9871008092382665,
+       "fraction": "25975879000/5208613179"
+      },
+      "peer_change": {
+       "value": -2.1042716950561484,
+       "fraction": "-5740616625/2728077671"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "检验假设 H5：同行销售净利率中位数 2021→2023 年下降",
+    "digest": "094053a4a1a55cbc86bdc6cdb1dd8a917b509d9beb3604c50b07691ae131403a",
+    "summary": [
+     "R9 特斯拉（Tesla） 销售净利率与同行中位数之差（美股·汽车整车（SIC 3711），不含本公司）：2021 年 2.66 个百分点，2023 年 9.75 个百分点",
+     "R9 固定样本（区间内每年都有数据的同行）7 家",
+     "R9 可判断的 3 个年份中，3 个年份处在同行中位数的较好一侧",
+     "R9 差距变化 7.09 个百分点 = 自身变化 4.99 个百分点 − 同行整体变化 -2.10 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R10",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2022
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2023,
+     "base_year": 2022,
+     "available": true,
+     "profit_base": {
+      "value": 12587000000.0,
+      "fraction": "12587000000/1"
+     },
+     "profit_curr": {
+      "value": 14974000000.0,
+      "fraction": "14974000000/1"
+     },
+     "profit_change": {
+      "value": 2387000000.0,
+      "fraction": "2387000000/1"
+     },
+     "revenue_base": {
+      "value": 81462000000.0,
+      "fraction": "81462000000/1"
+     },
+     "revenue_curr": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 15.451376101740689,
+      "fraction": "629350/40731"
+     },
+     "net_margin_curr_pct": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "revenue_effect": {
+      "value": 2365760194.9375167,
+      "fraction": "96359778500000/40731"
+     },
+     "margin_effect": {
+      "value": 21239805.06248312,
+      "fraction": "865118500000/40731"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "直接检验提问前提：2022→2023 净利润是升是降，以及变化来自营收规模还是净利率（对照 R2 的 2021→2023 口径）",
+    "digest": "d55cdb38d06a3871e43b667bf2d176c5694a87228c091b4ec9d74fa71760eb15",
+    "summary": [
+     "R10 特斯拉（Tesla） 净利润 2022→2023 变化 23.87 亿美元：营收变化贡献 23.66 亿美元，净利率变化贡献 2,123.98 万美元"
+    ]
+   },
+   {
+    "result_id": "R11",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2022,
+     "base_year": 2021
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2022,
+     "base_year": 2021,
+     "available": true,
+     "profit_base": {
+      "value": 5644000000.0,
+      "fraction": "5644000000/1"
+     },
+     "profit_curr": {
+      "value": 12587000000.0,
+      "fraction": "12587000000/1"
+     },
+     "profit_change": {
+      "value": 6943000000.0,
+      "fraction": "6943000000/1"
+     },
+     "revenue_base": {
+      "value": 53823000000.0,
+      "fraction": "53823000000/1"
+     },
+     "revenue_curr": {
+      "value": 81462000000.0,
+      "fraction": "81462000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "net_margin_curr_pct": {
+      "value": 15.451376101740689,
+      "fraction": "629350/40731"
+     },
+     "revenue_effect": {
+      "value": 2898287274.956803,
+      "fraction": "51998172000000/17941"
+     },
+     "margin_effect": {
+      "value": 4044712725.043197,
+      "fraction": "72566191000000/17941"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "给出 2022 年口径作为参照，比较 2022 与 2023 两年的净利润变化量，判断是否存在“增速下滑”而非“绝对额下滑”的情形",
+    "digest": "e040035b9519c53f565841391d404fa5924b66a9c5382bac831de057cfa9d315",
+    "summary": [
+     "R11 特斯拉（Tesla） 净利润 2021→2022 变化 69.43 亿美元：营收变化贡献 28.98 亿美元，净利率变化贡献 40.45 亿美元"
+    ]
+   },
+   {
+    "result_id": "R12",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "expense_structure",
+     "year": 2022
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "expense_structure",
+     "year": 2022,
+     "available": true,
+     "revenue": {
+      "value": 81462000000.0,
+      "fraction": "81462000000/1"
+     },
+     "items": [
+      {
+       "field": "cost_of_revenue",
+       "zh_name": "营业成本",
+       "amount": {
+        "value": 60609000000.0,
+        "fraction": "60609000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 74.401561464241,
+        "fraction": "1010150/13577"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sga_expense",
+       "zh_name": "销售及管理费用合计",
+       "amount": {
+        "value": 3946000000.0,
+        "fraction": "3946000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 4.843976332523139,
+        "fraction": "197300/40731"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sales_expense",
+       "zh_name": "销售费用",
+       "amount": null,
+       "share_of_revenue_pct": null,
+       "applicable": true
+      },
+      {
+       "field": "admin_expense",
+       "zh_name": "管理费用",
+       "amount": null,
+       "share_of_revenue_pct": null,
+       "applicable": true
+      },
+      {
+       "field": "rd_expense",
+       "zh_name": "研发费用",
+       "amount": {
+        "value": 3075000000.0,
+        "fraction": "3075000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 3.7747661486337187,
+        "fraction": "51250/13577"
+       },
+       "applicable": true
+      },
+      {
+       "field": "finance_expense",
+       "zh_name": "财务费用",
+       "amount": {
+        "value": 191000000.0,
+        "fraction": "191000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 0.23446514939480986,
+        "fraction": "9550/40731"
+       },
+       "applicable": true
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "未披露：销售费用、管理费用"
+     }
+    ],
+    "reason": "2022 年成本费用结构基准，用于对比 2023 年各项占营收比的变化",
+    "digest": "10398b3bb8c919e9348c350417db71129bc5d7117039df9078a8e3d6c1a86989",
+    "summary": [
+     "R12 特斯拉（Tesla） 2022 年成本费用占营收：营业成本 74.40%，销售及管理费用合计 4.84%，研发费用 3.77%，财务费用 0.23%"
+    ]
+   },
+   {
+    "result_id": "R13",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "expense_structure",
+     "year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "expense_structure",
+     "year": 2023,
+     "available": true,
+     "revenue": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "items": [
+      {
+       "field": "cost_of_revenue",
+       "zh_name": "营业成本",
+       "amount": {
+        "value": 79113000000.0,
+        "fraction": "79113000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 81.75110826366858,
+        "fraction": "7911300/96773"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sga_expense",
+       "zh_name": "销售及管理费用合计",
+       "amount": {
+        "value": 4800000000.0,
+        "fraction": "4800000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 4.960061174087814,
+        "fraction": "480000/96773"
+       },
+       "applicable": true
+      },
+      {
+       "field": "sales_expense",
+       "zh_name": "销售费用",
+       "amount": null,
+       "share_of_revenue_pct": null,
+       "applicable": true
+      },
+      {
+       "field": "admin_expense",
+       "zh_name": "管理费用",
+       "amount": null,
+       "share_of_revenue_pct": null,
+       "applicable": true
+      },
+      {
+       "field": "rd_expense",
+       "zh_name": "研发费用",
+       "amount": {
+        "value": 3969000000.0,
+        "fraction": "3969000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 4.101350583323861,
+        "fraction": "396900/96773"
+       },
+       "applicable": true
+      },
+      {
+       "field": "finance_expense",
+       "zh_name": "财务费用",
+       "amount": {
+        "value": 156000000.0,
+        "fraction": "156000000/1"
+       },
+       "share_of_revenue_pct": {
+        "value": 0.16120198815785394,
+        "fraction": "15600/96773"
+       },
+       "applicable": true
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "未披露：销售费用、管理费用"
+     }
+    ],
+    "reason": "R4 显示 2023 年毛利率下降约 7 个百分点而 R1/R3 显示净利率基本持平，需找出是哪一项成本费用或损益项目在 2023 年形成对冲（对照 R5 期间费用率微升）",
+    "digest": "375ca1419bcd96a4fc7cc171d1cc6b8878af1937a92bb2f2fd64b76885d39d51",
+    "summary": [
+     "R13 特斯拉（Tesla） 2023 年成本费用占营收：营业成本 81.75%，销售及管理费用合计 4.96%，研发费用 4.10%，财务费用 0.16%"
+    ]
+   },
+   {
+    "result_id": "R14",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "dupont",
+     "year": 2023,
+     "base_year": 2022,
+     "available": true,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "roe_base_fraction": "2511200/74893",
+     "roe_curr_fraction": "1499700/53669",
+     "delta_roe_fraction": "-3208080100/574204631",
+     "base_factors_fraction": {
+      "net_profit_margin_parent": "627800/40731",
+      "asset_turnover": "162924/144469",
+      "equity_multiplier": "11113/5761"
+     },
+     "curr_factors_fraction": {
+      "net_profit_margin_parent": "1499700/96773",
+      "asset_turnover": "96773/94478",
+      "equity_multiplier": "94478/53669"
+     },
+     "contributions_fraction": {
+      "net_profit_margin_parent": "1320765200/7247620289",
+      "asset_turnover": "-151259220854250/48910047833153",
+      "equity_multiplier": "-5584865553450/2086527120293"
+     },
+     "reverse_contributions_fraction": {
+      "equity_multiplier": "-18703359842400/6381136064303",
+      "asset_turnover": "-126639379679000/45115440554613",
+      "net_profit_margin_parent": "330191300/2185992039"
+     },
+     "dominant_factors": [
+      "asset_turnover"
+     ],
+     "order_sensitive": true,
+     "identity_exact": true,
+     "roe_base": {
+      "value": 33.53050351835285,
+      "fraction": "2511200/74893"
+     },
+     "roe_curr": {
+      "value": 27.94350556186998,
+      "fraction": "1499700/53669"
+     },
+     "delta_roe": {
+      "value": -5.586997956482869,
+      "fraction": "-3208080100/574204631"
+     }
+    },
+    "signals": [
+     {
+      "code": "order_sensitive",
+      "message": "正序与逆序替代的主导因素不同，归因对顺序敏感"
+     }
+    ],
+    "reason": "R4/R12/R13 显示 2023 年毛利率下降约 7 个百分点、费用率未降，但 R1/R3/R10 显示净利率持平，需用杜邦三因子拆开 2022→2023，看净利润率、总资产周转率（R6 显示 -0.1035）与权益乘数各自贡献，定位对冲来自哪一环，并检验 H4 所述“资产扩张快于收入摊薄回报”在剔除前提错误后是否仍成立",
+    "digest": "27c57d22ba4f42468a3a45bca5c35fe3475a82cc4a001985cbed1d031004d7ee",
+    "summary": [
+     "R14 特斯拉（Tesla） ROE 2022→2023：33.53% → 27.94%；贡献：归母净利率 +0.18 个百分点，总资产周转率 -3.09 个百分点，权益乘数 -2.68 个百分点"
+    ]
+   },
+   {
+    "result_id": "R15",
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "gross_margin_pct",
+     "start_year": 2022,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "gross_margin_pct",
+     "zh_name": "毛利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2022,
+     "end_year": 2023,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2022,
+       "target": {
+        "value": 25.598438535759005,
+        "fraction": "347550/13577"
+       },
+       "n_rolling": 6,
+       "n_fixed": 6,
+       "median_rolling": {
+        "value": 13.850253787605169,
+        "fraction": "9065185520/654514037"
+       },
+       "median_fixed": {
+        "value": 13.850253787605169,
+        "fraction": "9065185520/654514037"
+       },
+       "gap_rolling": {
+        "value": 11.748184748153834,
+        "fraction": "104398329754310/8886337080349"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 92.85714285714286,
+        "fraction": "650/7"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 11.748184748153834,
+        "fraction": "104398329754310/8886337080349"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 18.248891736331416,
+        "fraction": "1766000/96773"
+       },
+       "n_rolling": 6,
+       "n_fixed": 6,
+       "median_rolling": {
+        "value": 15.97816299846101,
+        "fraction": "271890023350/17016350589"
+       },
+       "median_fixed": {
+        "value": 15.97816299846101,
+        "fraction": "271890023350/17016350589"
+       },
+       "gap_rolling": {
+        "value": 2.2707287378704057,
+        "fraction": "3739261910524450/1646723295549297"
+       },
+       "rank_rolling": 3,
+       "percentile_rolling": {
+        "value": 64.28571428571429,
+        "fraction": "450/7"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.2707287378704057,
+        "fraction": "3739261910524450/1646723295549297"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 2,
+      "years_ahead": 2,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": -9.47745601028343,
+       "fraction": "-138686819854229528302124187020/14633338282314223329179464653"
+      },
+      "own_change": {
+       "value": -7.349546799427589,
+       "fraction": "-9656474150/1313887021"
+      },
+      "peer_change": {
+       "value": 2.1279092108558397,
+       "fraction": "23699461840186492670/11137440319013717793"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "R9 只覆盖净利率；R4 显示毛利率 2023 年大幅下滑，需用同口径逐年同行中位数与固定样本分解，区分“行业性价格/成本变化”与“公司自身问题”，这是 Q2 对毛利率解释的反证检验",
+    "digest": "b39ae4fb2fada7c30c1521c730aeede939310a9bfdb851c690b7f2ab9c23aeb7",
+    "summary": [
+     "R15 特斯拉（Tesla） 毛利率与同行中位数之差（美股·汽车整车（SIC 3711），不含本公司）：2022 年 11.75 个百分点，2023 年 2.27 个百分点",
+     "R15 固定样本（区间内每年都有数据的同行）6 家",
+     "R15 可判断的 2 个年份中，2 个年份处在同行中位数的较好一侧",
+     "R15 差距变化 -9.48 个百分点 = 自身变化 -7.35 个百分点 − 同行整体变化 2.13 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R16",
+    "op": "cash_quality",
+    "args": {
+     "company": "TSLA",
+     "start_year": 2021,
+     "end_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "start_year": 2021,
+     "end_year": 2023,
+     "rows": [
+      {
+       "year": 2021,
+       "profit": {
+        "value": 5644000000.0,
+        "fraction": "5644000000/1"
+       },
+       "operating_cash_flow": {
+        "value": 11497000000.0,
+        "fraction": "11497000000/1"
+       },
+       "revenue": {
+        "value": 53823000000.0,
+        "fraction": "53823000000/1"
+       },
+       "ar": {
+        "value": 1913000000.0,
+        "fraction": "1913000000/1"
+       },
+       "inventory": {
+        "value": 5757000000.0,
+        "fraction": "5757000000/1"
+       },
+       "ocf_minus_profit": {
+        "value": 5853000000.0,
+        "fraction": "5853000000/1"
+       },
+       "ocf_to_profit": {
+        "value": 2.0370304748405386,
+        "fraction": "11497/5644"
+       },
+       "revenue_growth_pct": null,
+       "profit_growth_pct": null,
+       "ar_growth_pct": null,
+       "inventory_growth_pct": null,
+       "profit_change": null,
+       "operating_cash_flow_change": null,
+       "ar_change": null,
+       "inventory_change": null,
+       "flags": [
+        "ocf_covers_profit"
+       ]
+      },
+      {
+       "year": 2022,
+       "profit": {
+        "value": 12587000000.0,
+        "fraction": "12587000000/1"
+       },
+       "operating_cash_flow": {
+        "value": 14724000000.0,
+        "fraction": "14724000000/1"
+       },
+       "revenue": {
+        "value": 81462000000.0,
+        "fraction": "81462000000/1"
+       },
+       "ar": {
+        "value": 2952000000.0,
+        "fraction": "2952000000/1"
+       },
+       "inventory": {
+        "value": 12839000000.0,
+        "fraction": "12839000000/1"
+       },
+       "ocf_minus_profit": {
+        "value": 2137000000.0,
+        "fraction": "2137000000/1"
+       },
+       "ocf_to_profit": {
+        "value": 1.1697783427345674,
+        "fraction": "14724/12587"
+       },
+       "revenue_growth_pct": {
+        "value": 51.351652639206286,
+        "fraction": "921300/17941"
+       },
+       "profit_growth_pct": {
+        "value": 123.01559177888022,
+        "fraction": "173575/1411"
+       },
+       "ar_growth_pct": {
+        "value": 54.31259801359122,
+        "fraction": "103900/1913"
+       },
+       "inventory_growth_pct": {
+        "value": 123.01545944068091,
+        "fraction": "708200/5757"
+       },
+       "profit_change": {
+        "value": 6943000000.0,
+        "fraction": "6943000000/1"
+       },
+       "operating_cash_flow_change": {
+        "value": 3227000000.0,
+        "fraction": "3227000000/1"
+       },
+       "ar_change": {
+        "value": 1039000000.0,
+        "fraction": "1039000000/1"
+       },
+       "inventory_change": {
+        "value": 7082000000.0,
+        "fraction": "7082000000/1"
+       },
+       "flags": [
+        "ocf_covers_profit",
+        "low_base"
+       ]
+      },
+      {
+       "year": 2023,
+       "profit": {
+        "value": 14974000000.0,
+        "fraction": "14974000000/1"
+       },
+       "operating_cash_flow": {
+        "value": 13256000000.0,
+        "fraction": "13256000000/1"
+       },
+       "revenue": {
+        "value": 96773000000.0,
+        "fraction": "96773000000/1"
+       },
+       "ar": {
+        "value": 3508000000.0,
+        "fraction": "3508000000/1"
+       },
+       "inventory": {
+        "value": 13626000000.0,
+        "fraction": "13626000000/1"
+       },
+       "ocf_minus_profit": {
+        "value": -1718000000.0,
+        "fraction": "-1718000000/1"
+       },
+       "ocf_to_profit": {
+        "value": 0.8852677975156938,
+        "fraction": "6628/7487"
+       },
+       "revenue_growth_pct": {
+        "value": 18.795266504627925,
+        "fraction": "765550/40731"
+       },
+       "profit_growth_pct": {
+        "value": 18.96401048701041,
+        "fraction": "238700/12587"
+       },
+       "ar_growth_pct": {
+        "value": 18.834688346883468,
+        "fraction": "6950/369"
+       },
+       "inventory_growth_pct": {
+        "value": 6.129760884804113,
+        "fraction": "78700/12839"
+       },
+       "profit_change": {
+        "value": 2387000000.0,
+        "fraction": "2387000000/1"
+       },
+       "operating_cash_flow_change": {
+        "value": -1468000000.0,
+        "fraction": "-1468000000/1"
+       },
+       "ar_change": {
+        "value": 556000000.0,
+        "fraction": "556000000/1"
+       },
+       "inventory_change": {
+        "value": 787000000.0,
+        "fraction": "787000000/1"
+       },
+       "flags": [
+        "ocf_below_profit",
+        "profit_up_cash_down"
+       ],
+       "explanations": [
+        {
+         "code": "receivables",
+         "text": "应收账款增速快于营收，可能是回款放慢或放宽了信用条件"
+        },
+        {
+         "code": "inventory",
+         "text": "存货增加，占用了部分现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ]
+      }
+     ],
+     "cumulative": {
+      "years": [
+       2021,
+       2022,
+       2023
+      ],
+      "profit": {
+       "value": 33205000000.0,
+       "fraction": "33205000000/1"
+      },
+      "operating_cash_flow": {
+       "value": 39477000000.0,
+       "fraction": "39477000000/1"
+      },
+      "ocf_minus_profit": {
+       "value": 6272000000.0,
+       "fraction": "6272000000/1"
+      },
+      "ocf_to_profit": {
+       "value": 1.188887215780756,
+       "fraction": "39477/33205"
+      }
+     },
+     "divergence_years": [
+      2023
+     ],
+     "low_base_years": [
+      2022
+     ],
+     "pending_materials": [
+      "现金流量表补充资料（净利润调节为经营活动现金流量）",
+      "应收账款账龄、主要客户与坏账准备",
+      "存货构成与跌价准备",
+      "非经常性损益与公允价值变动、投资收益明细"
+     ]
+    },
+    "signals": [
+     {
+      "code": "low_base",
+      "message": "2022 年利润增长受低基数影响（上年净利润基数较低，增速超过 100%），增速不宜直接比较",
+      "year": 2022
+     }
+    ],
+    "reason": "Q3 需要说明哪些解释超出财报；cash_quality 同时给出利润与经营现金流是否背离、增速是否受低基数影响，并列出财报内可替代解释与待查资料清单，正好为“哪些解释需要财报以外证据”（降价、需求、产品结构）划定边界",
+    "digest": "eb3f237fd2712773a7e9b837f55955ab5c930d1e58451ae3255951e5156adf53",
+    "summary": [
+     "R16 特斯拉（Tesla） 2021–2023 年累计净利润 332.05 亿美元，累计经营现金流 394.77 亿美元，净现比 1.189",
+     "R16 2023 年经营现金流低于净利润、利润增加而经营现金流减少：净利润 149.74 亿美元，经营现金流 132.56 亿美元，现金流比利润少 17.18 亿美元",
+     "R16 2023 年可能的解释：应收账款增速快于营收，可能是回款放慢或放宽了信用条件；存货增加，占用了部分现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R16 待查资料：现金流量表补充资料（净利润调节为经营活动现金流量）、应收账款账龄、主要客户与坏账准备、存货构成与跌价准备、非经常性损益与公允价值变动、投资收益明细",
+     "R16 利润增速受低基数影响的年份：2022"
+    ]
+   },
+   {
+    "result_id": "R17",
+    "op": "diff_results",
+    "args": {
+     "base": {
+      "ref": "R10"
+     },
+     "target": {
+      "ref": "R11"
+     }
+    },
+    "output": {
+     "base": "R10",
+     "target": "R11",
+     "op": "decompose",
+     "items": [
+      {
+       "label": "profit_change",
+       "base": {
+        "value": 2387000000.0,
+        "fraction": "2387000000/1"
+       },
+       "target": {
+        "value": 6943000000.0,
+        "fraction": "6943000000/1"
+       },
+       "delta": {
+        "value": 4556000000.0,
+        "fraction": "4556000000/1"
+       }
+      },
+      {
+       "label": "revenue_effect",
+       "base": {
+        "value": 2365760194.9375167,
+        "fraction": "96359778500000/40731"
+       },
+       "target": {
+        "value": 2898287274.956803,
+        "fraction": "51998172000000/17941"
+       },
+       "delta": {
+        "value": 532527080.019286,
+        "fraction": "389146757663500000/730754871"
+       }
+      },
+      {
+       "label": "margin_effect",
+       "base": {
+        "value": 21239805.06248312,
+        "fraction": "865118500000/40731"
+       },
+       "target": {
+        "value": 4044712725.043197,
+        "fraction": "72566191000000/17941"
+       },
+       "delta": {
+        "value": 4023472919.980714,
+        "fraction": "2940172434612500000/730754871"
+       }
+      }
+     ]
+    },
+    "signals": [],
+    "reason": "R11（2021→2022）与 R10（2022→2023）同为 decompose profit；逐项相减可精确给出“增量下滑”中营收贡献与净利率贡献各自的减少额，避免在答案里自行推算数字。",
+    "digest": "3cfe44778f6ec448e74f064c35397de821c7b37c59e95b33d46727cc0d7c6604",
+    "summary": [
+     "R17 R11 相对 R10：profit_change +4.556e+09，revenue_effect +5.325e+08，margin_effect +4.023e+09"
+    ]
+   }
+  ],
+  "limitations": [
+   "数据缺失较多：总资产周转率缺失 1/3 年",
+   "数据缺失较多：营业收入同比增速缺失 1/3 年",
+   "数据缺失较多：总资产同比增速缺失 1/3 年",
+   "数据缺失较多：未披露：销售费用、管理费用",
+   "归因对顺序敏感：正序与逆序替代的主导因素不同，归因对顺序敏感",
+   "低基数：2022 年利润增长受低基数影响（上年净利润基数较低，增速超过 100%），增速不宜直接比较",
+   "假设 H2“毛利率下降是主要原因”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅营业成本构成与产品结构",
+   "假设 H3“销售及管理费用率上升是主要原因”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅销售、管理、研发费用明细",
+   "假设 H4“资产扩张快于收入，摊薄了资产回报”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：查阅在建工程与新增产能的投产进度",
+   "假设 H5“同行也普遍下降，不是公司独有的问题”证据不足：前提“特斯拉的销售净利率确实下降了”与数据不符，这个解释不再判断；下一步：对照同行年报中的行业景气描述",
+   "假设 H6“产品降价或价格竞争压低了利润率”超出数据范围：需要产品售价与销量、价格政策，当前样本没有这类数据；下一步：查阅年报管理层讨论中的平均售价、销量与价格政策"
+  ],
+  "usage": {
+   "model_calls": 4,
+   "successes": 4,
+   "failures": 0,
+   "latency_ms": 78935.9,
+   "prompt_tokens": 30809,
+   "completion_tokens": 21109,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "model",
+   "version": "g1e-conclusion-v1",
+   "takeaway": null,
+   "facts": [
+    {
+     "id": "F1",
+     "text": "特斯拉（Tesla）净利润 2022 年 125.87 亿美元，2023 年 149.74 亿美元，2023 年比上年增加 23.87 亿美元。",
+     "refs": [
+      "R10:profit_curr",
+      "R10:profit_base",
+      "R10:profit_change"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "特斯拉（Tesla）销售净利率 2021 年 10.49%，2022 年 15.45%，2023 年 15.47%；2021→2023 年变化 4.99 个百分点。",
+     "refs": [
+      "R3:start",
+      "R1:metrics[0].points[1].value",
+      "R3:end",
+      "R3:change"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "特斯拉（Tesla）销售净利率 2022→2023 年变化 0.02 个百分点，2023 年（15.47%）与 2022 年（15.45%）基本持平。",
+     "refs": [
+      "R1:metrics[0].points[2].value",
+      "R1:metrics[0].points[1].value",
+      "R1:metrics[0].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "特斯拉（Tesla）毛利率 2022 年 25.60%，2023 年 18.25%，2022→2023 年下降 7.35 个百分点。",
+     "refs": [
+      "R1:metrics[1].points[1].value",
+      "R1:metrics[1].points[2].value",
+      "R1:metrics[1].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "特斯拉（Tesla）营业成本占营收比 2022 年 74.40%，2023 年 81.75%，2023 年高于 2022 年。",
+     "refs": [
+      "R12:items[0].share_of_revenue_pct",
+      "R13:items[0].share_of_revenue_pct"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "特斯拉（Tesla）销售及管理费用率 2022 年 4.84%，2023 年 4.96%，2022→2023 年变化 0.12 个百分点。",
+     "refs": [
+      "R1:metrics[2].points[1].value",
+      "R1:metrics[2].points[2].value",
+      "R1:metrics[2].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "特斯拉（Tesla）净利润增量 2022 年为 69.43 亿美元，2023 年为 23.87 亿美元，2023 年的增量低于 2022 年。",
+     "refs": [
+      "R11:profit_change",
+      "R10:profit_change"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "特斯拉（Tesla）2022→2023 年净利润变化 23.87 亿美元，其中营收变化贡献 23.66 亿美元，净利率变化贡献 2,123.98 万美元。",
+     "refs": [
+      "R10:profit_change",
+      "R10:revenue_effect",
+      "R10:margin_effect"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "特斯拉（Tesla）营业收入同比增速 2022 年 51.35%，2023 年 18.80%，变化 -32.56 个百分点。",
+     "refs": [
+      "R1:metrics[4].points[1].value",
+      "R1:metrics[4].points[2].value",
+      "R1:metrics[4].points[2].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "特斯拉（Tesla）ROE 2022 年 33.53%，2023 年 27.94%，变化 -5.59 个百分点；其中归母净利率贡献 +0.18 个百分点，总资产周转率贡献 -3.09 个百分点，权益乘数贡献 -2.68 个百分点。",
+     "refs": [
+      "R14:roe_base",
+      "R14:roe_curr",
+      "R14:delta_roe",
+      "R14:contributions.net_profit_margin_parent",
+      "R14:contributions.asset_turnover",
+      "R14:contributions.equity_multiplier"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "特斯拉（Tesla）总资产 2022 年 823.38 亿美元，2023 年 1,066.18 亿美元，增加 242.80 亿美元，变化率 29.49%，高于营业收入变化率 18.80%；总资产周转率 2022 年 1.128，2023 年 1.024，变化 -0.1035。",
+     "refs": [
+      "R8:start",
+      "R8:end",
+      "R8:change",
+      "R8:change_rate_pct",
+      "R7:change_rate_pct",
+      "R6:start",
+      "R6:end",
+      "R6:change"
+     ]
+    },
+    {
+     "id": "F12",
+     "text": "特斯拉（Tesla）2023 年经营现金流 132.56 亿美元，净利润 149.74 亿美元，经营现金流减净利润为 -17.18 亿美元；净现比 2023 年为 0.8853，低于 2022 年的 1.17。",
+     "refs": [
+      "R16:rows[2].operating_cash_flow",
+      "R16:rows[2].profit",
+      "R16:rows[2].ocf_minus_profit",
+      "R16:rows[2].ocf_to_profit",
+      "R16:rows[1].ocf_to_profit"
+     ]
+    },
+    {
+     "id": "F13",
+     "text": "特斯拉（Tesla）销售净利率与同行中位数之差 2021 年 2.66 个百分点，2023 年 9.75 个百分点，2023 年高于 2021 年；可判断的 3 个年份中，3 个年份处在同行中位数的较好一侧。",
+     "refs": [
+      "R9:rows[0].gap_rolling",
+      "R9:rows[2].gap_rolling",
+      "R9:persistence.years_judged",
+      "R9:persistence.years_ahead"
+     ]
+    },
+    {
+     "id": "F14",
+     "text": "特斯拉（Tesla）毛利率与同行中位数之差 2022 年 11.75 个百分点，2023 年 2.27 个百分点，变化 -9.48 个百分点；其中公司自身毛利率变化 -7.35 个百分点，同行整体变化 2.13 个百分点。",
+     "refs": [
+      "R15:rows[0].gap_rolling",
+      "R15:rows[1].gap_rolling",
+      "R15:decomposition.gap_change",
+      "R15:decomposition.own_change",
+      "R15:decomposition.peer_change"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "2021–2023 年销售净利率整体呈上升走势，2023 年与 2022 年几乎持平；因此假设 H1“销售净利率确实下降了”与数据不符，以该前提为基础的解释按程序不予判断。"
+    },
+    {
+     "id": "I3",
+     "text": "2023 年的利润增量几乎全部与营收规模扩大同向，净利率变化对应的部分很小。"
+    },
+    {
+     "id": "I4",
+     "text": "2023 年毛利率与营业成本占营收比同时走弱，而销售净利率几乎持平，两者方向不一致，这一缺口在本数据中无法识别来源。"
+    },
+    {
+     "id": "I5",
+     "text": "资产回报（ROE）的变化主要对应总资产周转率与权益乘数的负贡献，归母净利率的贡献为正；总资产增速快于营收增速，周转率随之回落。"
+    },
+    {
+     "id": "I6",
+     "text": "2023 年经营现金流对净利润的覆盖程度较 2022 年减弱，利润与经营现金流的匹配关系发生变化，具体成因需看应收、存货等营运资本明细。"
+    },
+    {
+     "id": "I7",
+     "text": "销售净利率相对同行中位数的优势在扩大，而毛利率相对同行中位数的优势在收窄，其中公司自身毛利率走弱、同行整体毛利率走高同时出现。"
+    },
+    {
+     "id": "I9",
+     "text": "假设 H6 涉及产品售价与销量结构的影响，超出本次数据范围，可能是因素之一但待验证；需要产品售价、销量与定价政策一类数据才能判断。"
+    }
+   ],
+   "plain": {},
+   "answers": [
+    {
+     "sub_question": "Q1",
+     "facts": [
+      "F2",
+      "F3",
+      "F13"
+     ],
+     "interpretations": [
+      "I1"
+     ]
+    },
+    {
+     "sub_question": "Q2",
+     "facts": [
+      "F1",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F14"
+     ],
+     "interpretations": [
+      "I3",
+      "I4",
+      "I5",
+      "I7",
+      "I9"
+     ]
+    },
+    {
+     "sub_question": "Q3",
+     "facts": [
+      "F4",
+      "F5",
+      "F8",
+      "F12"
+     ],
+     "interpretations": [
+      "I3",
+      "I6",
+      "I9"
+     ]
+    }
+   ],
+   "dropped": 6
+  },
+  "export": {
+   "sha256": "eaf83e5ff11253dd967b4590974ec92c24c9e3d052c3492ced898a348161f323",
+   "replay_ok": true
+  }
+ }
+}

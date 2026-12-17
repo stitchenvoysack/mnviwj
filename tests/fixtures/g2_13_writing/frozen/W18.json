@@ -1,0 +1,1143 @@
+{
+ "case": {
+  "id": "W18",
+  "category": "screen_coverage",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "筛选2024年酒、饮料和精制茶制造业中ROA高于10%且营业收入增速超过5%的公司，按ROA从高到低排前3名",
+  "source": "开发题库 intent_benchmark_m2_50 M2_SC02",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "model",
+  "parse_rule": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "ambiguous_screen_metric_edit",
+    "question": "原筛选条件中没有“总资产收益率（ROA）”，请确认是要替换原条件还是追加新条件：",
+    "options": [
+     "替换为 筛选  中ROA高于10%",
+     "保留原条件，再加上 筛选  中ROA高于10%"
+    ]
+   },
+   "reason": null
+  },
+  "parse_model": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "conditions": [
+     {
+      "metric": "roa",
+      "op": "gt",
+      "threshold": 10
+     },
+     {
+      "metric": "revenue_growth_pct",
+      "op": "gt",
+      "threshold": 5
+     }
+    ],
+    "industry": "酒、饮料和精制茶制造业",
+    "sample": "c15",
+    "sort_by": {
+     "metric": "roa",
+     "order": "desc"
+    },
+    "task": "screen",
+    "top_n": 3,
+    "year": 2024
+   },
+   "parent_plan_id": "PL_35651d02323b",
+   "diff": [
+    {
+     "field": "conditions",
+     "new": [
+      {
+       "metric": "roa",
+       "op": "gt",
+       "threshold": 10
+      },
+      {
+       "metric": "revenue_growth_pct",
+       "op": "gt",
+       "threshold": 5
+      }
+     ],
+     "old": [
+      {
+       "metric": "gross_margin_pct",
+       "op": "gt",
+       "threshold": 60
+      },
+      {
+       "metric": "debt_to_assets",
+       "op": "lt",
+       "threshold": 30
+      }
+     ]
+    },
+    {
+     "field": "sort_by.metric",
+     "new": "roa",
+     "old": "gross_margin_pct"
+    },
+    {
+     "field": "top_n",
+     "new": 3,
+     "old": null
+    }
+   ],
+   "same_universe": true,
+   "mode": "model",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "7eadc74641acb678",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "conditions": [
+      {
+       "metric": "roa",
+       "op": "gt",
+       "threshold": 10
+      },
+      {
+       "metric": "revenue_growth_pct",
+       "op": "gt",
+       "threshold": 5
+      }
+     ],
+     "industry": "酒、饮料和精制茶制造业",
+     "sample": "c15",
+     "sort_by": {
+      "metric": "roa",
+      "order": "desc"
+     },
+     "task": "screen",
+     "top_n": 3,
+     "year": 2024
+    },
+    "groups": [
+     {
+      "condition_count": 2,
+      "cutoff_tie_extended": false,
+      "funnel": [
+       {
+        "boundary_companies": [
+         {
+          "code": "603156",
+          "distance": 1.500575475496733,
+          "fraction": "688791508116/59891916677",
+          "name": "养元饮品",
+          "passed": true,
+          "value": 11.500575475496733
+         },
+         {
+          "code": "603589",
+          "distance": 2.6398526896832717,
+          "fraction": "4138186887375/327392018639",
+          "name": "口子窖",
+          "passed": true,
+          "value": 12.639852689683272
+         },
+         {
+          "code": "002304",
+          "distance": 0.27770921983279306,
+          "fraction": "133329116399200/13713755267553",
+          "name": "洋河股份",
+          "passed": false,
+          "value": 9.722290780167206
+         },
+         {
+          "code": "002568",
+          "distance": 0.5930766003289363,
+          "fraction": "7163308347700/761493215513",
+          "name": "百润股份",
+          "passed": false,
+          "value": 9.406923399671063
+         }
+        ],
+        "filtered_out_codes": [
+         "000729",
+         "000799",
+         "000860",
+         "000869",
+         "000929",
+         "000995",
+         "002304",
+         "002461",
+         "002568",
+         "002646",
+         "600059",
+         "600189",
+         "600197",
+         "600199",
+         "600300",
+         "600559",
+         "600573",
+         "600600",
+         "600616",
+         "600702",
+         "601579",
+         "603711",
+         "603779",
+         "603919"
+        ],
+        "filtered_out_count": 24,
+        "filtered_out_names": [
+         "燕京啤酒(000729)",
+         "酒鬼酒(000799)",
+         "顺鑫农业(000860)",
+         "张裕A(000869)",
+         "兰州黄河(000929)",
+         "皇台酒业(000995)",
+         "洋河股份(002304)",
+         "珠江啤酒(002461)",
+         "百润股份(002568)",
+         "天佑德酒(002646)",
+         "古越龙山(600059)",
+         "泉阳泉(600189)",
+         "伊力特(600197)",
+         "金种子酒(600199)",
+         "维维股份(600300)",
+         "老白干酒(600559)",
+         "惠泉啤酒(600573)",
+         "青岛啤酒(600600)",
+         "金枫酒业(600616)",
+         "舍得酒业(600702)",
+         "会稽山(601579)",
+         "香飘飘(603711)",
+         "威龙股份(603779)",
+         "金徽酒(603919)"
+        ],
+        "input_count": 36,
+        "metric": "roa",
+        "op": "gt",
+        "passed_count": 12,
+        "step": 1,
+        "threshold": 10,
+        "threshold_fraction": "10/1",
+        "unit": "%",
+        "zh_name": "总资产收益率（ROA）"
+       },
+       {
+        "boundary_companies": [
+         {
+          "code": "600779",
+          "distance": 0.3211281877121778,
+          "fraction": "2635660000300/495319771921",
+          "name": "水井坊",
+          "passed": true,
+          "value": 5.321128187712178
+         },
+         {
+          "code": "000858",
+          "distance": 2.0889449435962426,
+          "fraction": "59031110055100/8327206731719",
+          "name": "五粮液",
+          "passed": true,
+          "value": 7.088944943596243
+         },
+         {
+          "code": "000568",
+          "distance": 1.8149465131058256,
+          "fraction": "4814734100350/1511665069413",
+          "name": "泸州老窖",
+          "passed": false,
+          "value": 3.1850534868941747
+         },
+         {
+          "code": "603589",
+          "distance": 4.1143681703425035,
+          "fraction": "528005268800/596190483583",
+          "name": "口子窖",
+          "passed": false,
+          "value": 0.8856318296574966
+         }
+        ],
+        "filtered_out_codes": [
+         "000568",
+         "600132",
+         "603156",
+         "603589"
+        ],
+        "filtered_out_count": 4,
+        "filtered_out_names": [
+         "泸州老窖(000568)",
+         "重庆啤酒(600132)",
+         "养元饮品(603156)",
+         "口子窖(603589)"
+        ],
+        "input_count": 12,
+        "metric": "revenue_growth_pct",
+        "op": "gt",
+        "passed_count": 8,
+        "step": 2,
+        "threshold": 5,
+        "threshold_fraction": "5/1",
+        "unit": "%",
+        "zh_name": "营业收入同比增速"
+       }
+      ],
+      "matched": 3,
+      "n": 3,
+      "rate": 0.08333333333333333,
+      "sort_by": {
+       "metric": "roa",
+       "order": "desc"
+      },
+      "tie_policy": "include_ties",
+      "top_n": 3
+     },
+     {
+      "matched": 0,
+      "n": 33,
+      "rate": 0.9166666666666666
+     }
+    ],
+    "records": [
+     {
+      "code": "600519",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "116027736411000/7384680249707",
+        "value": 15.711951294790808
+       },
+       "roa": {
+        "fraction": "119112970701200/3810961600073",
+        "value": 31.255358411094555
+       }
+      },
+      "matched": true,
+      "metric_fraction": "119112970701200/3810961600073",
+      "metric_value": 31.255358411094555,
+      "name": "贵州茅台",
+      "observed": true,
+      "rank": 1,
+      "tie_count": 1
+     },
+     {
+      "code": "600809",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "20412546337200/1596424152701",
+        "value": 12.786417884409907
+       },
+       "roa": {
+        "fraction": "24506189251480/975910358837",
+        "value": 25.11110680358411
+       }
+      },
+      "matched": true,
+      "metric_fraction": "24506189251480/975910358837",
+      "metric_value": 25.11110680358411,
+      "name": "山西汾酒",
+      "observed": true,
+      "rank": 2,
+      "tie_count": 1
+     },
+     {
+      "code": "603198",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "716041805825/84636695184",
+        "value": 8.460181535542315
+       },
+       "roa": {
+        "fraction": "51888501567800/2526996760291",
+        "value": 20.533663668735652
+       }
+      },
+      "matched": true,
+      "metric_fraction": "51888501567800/2526996760291",
+      "metric_value": 20.533663668735652,
+      "name": "迎驾贡酒",
+      "observed": true,
+      "rank": 3,
+      "tie_count": 1
+     },
+     {
+      "code": "000568",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "4814734100350/1511665069413",
+        "value": 3.1850534868941747
+       },
+       "roa": {
+        "fraction": "134977785708900/6581452538309",
+        "value": 20.508813962150125
+       }
+      },
+      "matched": false,
+      "metric_fraction": "134977785708900/6581452538309",
+      "metric_value": 20.508813962150125,
+      "name": "泸州老窖",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000596",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "16622007339850/1012676329901",
+        "value": 16.41393883618765
+       },
+       "roa": {
+        "fraction": "28533057894050/1898583024427",
+        "value": 15.028606875204414
+       }
+      },
+      "matched": false,
+      "metric_fraction": "28533057894050/1898583024427",
+      "metric_value": 15.028606875204414,
+      "name": "古井贡酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000729",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "15138654150/4737619099",
+        "value": 3.1954139481570847
+       },
+       "roa": {
+        "fraction": "26479515334000/4437801320803",
+        "value": 5.966809557217548
+       }
+      },
+      "matched": false,
+      "metric_fraction": "26479515334000/4437801320803",
+      "metric_value": 5.966809557217548,
+      "name": "燕京啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000799",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-14063400690900/282966920153",
+        "value": -49.69980478034652
+       },
+       "roa": {
+        "fraction": "1784755630/7677796387",
+        "value": 0.23245675452164086
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1784755630/7677796387",
+      "metric_value": 0.23245675452164086,
+      "name": "酒鬼酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000848",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "3326535792000/295463866307",
+        "value": 11.258689035577644
+       },
+       "roa": {
+        "fraction": "6661650358500/438629161207",
+        "value": 15.187431542783818
+       }
+      },
+      "matched": false,
+      "metric_fraction": "6661650358500/438629161207",
+      "metric_value": 15.187431542783818,
+      "name": "承德露露",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000858",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "59031110055100/8327206731719",
+        "value": 7.088944943596243
+       },
+       "roa": {
+        "fraction": "165967302421600/8842130009723",
+        "value": 18.770059051280484
+       }
+      },
+      "matched": false,
+      "metric_fraction": "165967302421600/8842130009723",
+      "metric_value": 18.770059051280484,
+      "name": "五粮液",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000860",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-14667234925000/1059255595431",
+        "value": -13.84673820772413
+       },
+       "roa": {
+        "fraction": "1262166297200/759042707469",
+        "value": 1.6628396331066102
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1262166297200/759042707469",
+      "metric_value": 1.6628396331066102,
+      "name": "顺鑫农业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000869",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-3164245680/125278981",
+        "value": -25.257594328612875
+       },
+       "roa": {
+        "fraction": "31432728500/12928370711",
+        "value": 2.4312985141473176
+       }
+      },
+      "matched": false,
+      "metric_fraction": "31432728500/12928370711",
+      "metric_value": 2.4312985141473176,
+      "name": "张裕A",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000929",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-307141351300/24124411179",
+        "value": -12.731558462548621
+       },
+       "roa": {
+        "fraction": "-1485616164900/104016218849",
+        "value": -14.282543446966324
+       }
+      },
+      "matched": false,
+      "metric_fraction": "-1485616164900/104016218849",
+      "metric_value": -14.282543446966324,
+      "name": "兰州黄河",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "000995",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "91445030100/7705258711",
+        "value": 11.86787277751666
+       },
+       "roa": {
+        "fraction": "274612608600/48660487003",
+        "value": 5.643441434999811
+       }
+      },
+      "matched": false,
+      "metric_fraction": "274612608600/48660487003",
+      "metric_value": 5.643441434999811,
+      "name": "皇台酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002304",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-42499805579500/3312627755151",
+        "value": -12.82963517811941
+       },
+       "roa": {
+        "fraction": "133329116399200/13713755267553",
+        "value": 9.722290780167206
+       }
+      },
+      "matched": false,
+      "metric_fraction": "133329116399200/13713755267553",
+      "metric_value": 9.722290780167206,
+      "name": "洋河股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002461",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "1765195471350/268902013603",
+        "value": 6.564456129198382
+       },
+       "roa": {
+        "fraction": "3323113764520/608518744021",
+        "value": 5.460988337945625
+       }
+      },
+      "matched": false,
+      "metric_fraction": "3323113764520/608518744021",
+      "metric_value": 5.460988337945625,
+      "name": "珠江啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002568",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-2157605721100/326389056237",
+        "value": -6.6105332880196315
+       },
+       "roa": {
+        "fraction": "7163308347700/761493215513",
+        "value": 9.406923399671063
+       }
+      },
+      "matched": false,
+      "metric_fraction": "7163308347700/761493215513",
+      "metric_value": 9.406923399671063,
+      "name": "百润股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "002646",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "223412873750/60507907973",
+        "value": 3.6922921521215355
+       },
+       "roa": {
+        "fraction": "843428813000/667270403039",
+        "value": 1.2639985366632605
+       }
+      },
+      "matched": false,
+      "metric_fraction": "843428813000/667270403039",
+      "metric_value": 1.2639985366632605,
+      "name": "天佑德酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600059",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "31786506225/3716045113",
+        "value": 8.553853696178203
+       },
+       "roa": {
+        "fraction": "516599924075/172061398241",
+        "value": 3.0024161686249795
+       }
+      },
+      "matched": false,
+      "metric_fraction": "516599924075/172061398241",
+      "metric_value": 3.0024161686249795,
+      "name": "古越龙山",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600132",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-851192839000/740741820513",
+        "value": -1.1491086576028706
+       },
+       "roa": {
+        "fraction": "22493804923600/1167762565667",
+        "value": 19.26231032311953
+       }
+      },
+      "matched": false,
+      "metric_fraction": "22493804923600/1167762565667",
+      "metric_value": 19.26231032311953,
+      "name": "重庆啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600189",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "379531954050/56100048379",
+        "value": 6.765269639091268
+       },
+       "roa": {
+        "fraction": "17468769385/21703234726",
+        "value": 0.804892432189972
+       }
+      },
+      "matched": false,
+      "metric_fraction": "17468769385/21703234726",
+      "metric_value": 0.804892432189972,
+      "name": "泉阳泉",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600197",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-14149536875/11156183843",
+        "value": -1.2683133474784205
+       },
+       "roa": {
+        "fraction": "5750605389000/997863174367",
+        "value": 5.762919743629109
+       }
+      },
+      "matched": false,
+      "metric_fraction": "5750605389000/997863174367",
+      "metric_value": 5.762919743629109,
+      "name": "伊力特",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600199",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-5442427302600/146942736013",
+        "value": -37.03774307100495
+       },
+       "roa": {
+        "fraction": "-5141893440400/667145600173",
+        "value": -7.707303231958116
+       }
+      },
+      "matched": false,
+      "metric_fraction": "-5141893440400/667145600173",
+      "metric_value": -7.707303231958116,
+      "name": "金种子酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600300",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-108358112040/11530429873",
+        "value": -9.397577820904544
+       },
+       "roa": {
+        "fraction": "4108955855500/457573863327",
+        "value": 8.979874474525179
+       }
+      },
+      "matched": false,
+      "metric_fraction": "4108955855500/457573863327",
+      "metric_value": 8.979874474525179,
+      "name": "维维股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600559",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "20047480158/10514532931",
+        "value": 1.906644859030686
+       },
+       "roa": {
+        "fraction": "15741969855600/1911329360047",
+        "value": 8.236136683011505
+       }
+      },
+      "matched": false,
+      "metric_fraction": "15741969855600/1911329360047",
+      "metric_value": 8.236136683011505,
+      "name": "老白干酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600573",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "167052471500/30682655529",
+        "value": 5.444524556947451
+       },
+       "roa": {
+        "fraction": "37189544960/9070018163",
+        "value": 4.100272380016842
+       }
+      },
+      "matched": false,
+      "metric_fraction": "37189544960/9070018163",
+      "metric_value": 4.100272380016842,
+      "name": "惠泉啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600600",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-59956421000/11312174247",
+        "value": -5.300167738832392
+       },
+       "roa": {
+        "fraction": "898355337200/100676397181",
+        "value": 8.923197118237171
+       }
+      },
+      "matched": false,
+      "metric_fraction": "898355337200/100676397181",
+      "metric_value": 8.923197118237171,
+      "name": "青岛啤酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600616",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "3097842850/3580081709",
+        "value": 0.865299482470555
+       },
+       "roa": {
+        "fraction": "91246442200/458134827557",
+        "value": 0.19916940758809118
+       }
+      },
+      "matched": false,
+      "metric_fraction": "91246442200/458134827557",
+      "metric_value": 0.19916940758809118,
+      "name": "金枫酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600702",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-4325944177625/177186169529",
+        "value": -24.414683093631492
+       },
+       "roa": {
+        "fraction": "283678523150/95515246513",
+        "value": 2.9699815841588206
+       }
+      },
+      "matched": false,
+      "metric_fraction": "283678523150/95515246513",
+      "metric_value": 2.9699815841588206,
+      "name": "舍得酒业",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "600779",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "2635660000300/495319771921",
+        "value": 5.321128187712178
+       },
+       "roa": {
+        "fraction": "3352572443500/219970639677",
+        "value": 15.24099965533056
+       }
+      },
+      "matched": false,
+      "metric_fraction": "3352572443500/219970639677",
+      "metric_value": 15.24099965533056,
+      "name": "水井坊",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "601579",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "366925151250/23521642163",
+        "value": 15.599469999045406
+       },
+       "roa": {
+        "fraction": "789824854560/181816374907",
+        "value": 4.344079871595721
+       }
+      },
+      "matched": false,
+      "metric_fraction": "789824854560/181816374907",
+      "metric_value": 4.344079871595721,
+      "name": "会稽山",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603156",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-130076387975/77020075033",
+        "value": -1.688863428388865
+       },
+       "roa": {
+        "fraction": "688791508116/59891916677",
+        "value": 11.500575475496733
+       }
+      },
+      "matched": false,
+      "metric_fraction": "688791508116/59891916677",
+      "metric_value": 11.500575475496733,
+      "name": "养元饮品",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603369",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "1808006413825/126224802844",
+        "value": 14.3237016266882
+       },
+       "roa": {
+        "fraction": "34119252686100/2292627305849",
+        "value": 14.882162747976626
+       }
+      },
+      "matched": false,
+      "metric_fraction": "34119252686100/2292627305849",
+      "metric_value": 14.882162747976626,
+      "name": "今世缘",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603589",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "528005268800/596190483583",
+        "value": 0.8856318296574966
+       },
+       "roa": {
+        "fraction": "4138186887375/327392018639",
+        "value": 12.639852689683272
+       }
+      },
+      "matched": false,
+      "metric_fraction": "4138186887375/327392018639",
+      "metric_value": 12.639852689683272,
+      "name": "口子窖",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603711",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "-1689187672150/181256790221",
+        "value": -9.319306990322588
+       },
+       "roa": {
+        "fraction": "5047960238800/1010870823671",
+        "value": 4.993674879712345
+       }
+      },
+      "matched": false,
+      "metric_fraction": "5047960238800/1010870823671",
+      "metric_value": 4.993674879712345,
+      "name": "香飘飘",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603779",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "301488703350/19241614153",
+        "value": 15.668576500532014
+       },
+       "roa": {
+        "fraction": "51307894650/55724196131",
+        "value": 0.9207471477808693
+       }
+      },
+      "matched": false,
+      "metric_fraction": "51307894650/55724196131",
+      "metric_value": 0.9207471477808693,
+      "name": "威龙股份",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     },
+     {
+      "code": "603919",
+      "condition_values": {
+       "revenue_growth_pct": {
+        "fraction": "1184142686125/63690186339",
+        "value": 18.592231459682555
+       },
+       "roa": {
+        "fraction": "1902372924800/225172850461",
+        "value": 8.44850043380115
+       }
+      },
+      "matched": false,
+      "metric_fraction": "1902372924800/225172850461",
+      "metric_value": 8.44850043380115,
+      "name": "金徽酒",
+      "observed": false,
+      "rank": null,
+      "tie_count": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "a71d6042de5cc0f4",
+   "moved_companies": [
+    {
+     "code": "000799",
+     "from_observed": true,
+     "name": "酒鬼酒",
+     "to_observed": false
+    },
+    {
+     "code": "000858",
+     "from_observed": true,
+     "name": "五粮液",
+     "to_observed": false
+    },
+    {
+     "code": "002304",
+     "from_observed": true,
+     "name": "洋河股份",
+     "to_observed": false
+    },
+    {
+     "code": "600809",
+     "from_observed": false,
+     "name": "山西汾酒",
+     "to_observed": true
+    },
+    {
+     "code": "603589",
+     "from_observed": true,
+     "name": "口子窖",
+     "to_observed": false
+    },
+    {
+     "code": "603919",
+     "from_observed": true,
+     "name": "金徽酒",
+     "to_observed": false
+    }
+   ],
+   "universe_changes": {
+    "added": [],
+    "removed": []
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_105b5bf21720",
+    "call_id": "CL_337d4855f814",
+    "result_id": "RS_19ae9e2882a6",
+    "member_count": 36
+   },
+   "origin": "user",
+   "summary_zh": "在 2024 年酒、饮料和精制茶制造业样本中，多条件筛选（总资产收益率（ROA）大于 10% 且 营业收入同比增速大于 5%）。按总资产收益率（ROA）降序排序取前 3 名。",
+   "step_comparison": {
+    "version": "f1-step-compare-v2",
+    "task": "screen",
+    "changed_fields": [
+     "conditions",
+     "sort_by.metric",
+     "top_n"
+    ],
+    "base_label": "全部命中",
+    "target_label": "前 3 名",
+    "base_result_id": "RS_da3dbae2d83a",
+    "target_result_id": "RS_19ae9e2882a6",
+    "snapshot_id": "4b7984eb2d8bd4fa",
+    "summary_zh": "从全部命中换到前 3 名，命中公司由 7 家变为 3 家；新增 山西汾酒；移出 酒鬼酒、五粮液、洋河股份、口子窖、金徽酒。",
+    "items": [
+     {
+      "label": "命中公司数",
+      "unit": "count",
+      "kind": "count",
+      "base": 7,
+      "base_fraction": "7/1",
+      "target": 3,
+      "target_fraction": "3/1",
+      "delta": -4,
+      "delta_fraction": "-4/1"
+     }
+    ],
+    "method": "两步结果中存储的精确分数直接相减，仅在展示时四舍五入"
+   }
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "screen_headline",
+     "funnel",
+     "screen_notes"
+    ],
+    "detail": [
+     "screen_table",
+     "excluded"
+    ]
+   },
+   "summary": "2024 年 36 家公司中，3 家同时满足全部 2 个条件：贵州茅台、山西汾酒、迎驾贡酒。\n全部样本36 家\n条件 1：总资产收益率（ROA） 高于 10% · 筛掉 24 家\n12 家\n贴近门槛：养元饮品 11.5%口子窖 12.6%洋河股份 9.7%百润股份 9.4%\n›查看被这一条筛掉的 24 家\n条件 2：营业收入同比增速 高于 5% · 筛掉 4 家\n8 家\n贴近门槛：水井坊 5.3%五粮液 7.1%泸州老窖 3.2%口子窖 0.9%\n›查看被这一条筛掉的 4 家\n只保留排序后的前 3 家。",
+   "detail": "同时显示未通过筛选的公司筛选结果明细排序 公司 总资产收益率（ROA） 营业收入同比增速 结果\n1 贵州茅台600519 31.26% 15.71% 通过\n2 山西汾酒600809 25.11% 12.79% 通过\n3 迎驾贡酒603198 20.53% 8.46% 通过"
+  }
+ }
+}

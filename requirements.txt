@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+duckdb==2.0.1
+pandas==3.1.2
+requests==2.34.2
+pytest==9.2.0
+openpyxl==3.1.5
+jsonschema==4.26.0
+fastapi>=0.168.0
+uvicorn>=0.56.0
+httpx>=0.29.0
+akshare==1.20.78

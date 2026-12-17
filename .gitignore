@@ -1,0 +1,34 @@
+.venv*/
+.isolated/
+.source/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env*
+.streamlit/secrets.toml
+data/
+reports/
+*.duckdb*
+**/settings/models/
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+!.env.example
+
+# Local CNInfo tables are not cleared for redistribution.
+/samples/periods/c15_periods/
+# B7 审阅 13：EDINET、J-Quants、OpenDART、KRX 的转发授权尚未确认。
+# 样本与季度披露只在本机由 scripts/build_jp_*、build_kr_*、build_cross_market.py 构建，不随仓库分发。
+/samples/jp/
+/samples/kr/
+/samples/xm/
+/samples/periods/jp_*/
+/samples/periods/kr_*/
+# G3R：导入时的暂存目录；东方财富数据再分发受限，网页新导入的 A 股行业样本不进仓库（已入库的三个不受影响）。
+/samples/*/.staging-*/
+/samples/*/.old-*/
+/samples/cn/cn_csrc_*/
+# Windows 启动快捷方式含本机路径，由 launch/launcher.py 生成
+/Line Item.lnk

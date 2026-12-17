@@ -1,0 +1,3503 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "长安汽车销售净利率在 2021–2022 年上升，2022 年为高点 6.39%，此后连续 3 年下降，2025 年为 1.93%，比 2022 年减少 4.46 个百分点。",
+   "长安汽车毛利率在 2022–2024 年下降，2024 年为低点 14.94%，此后回升，2025 年为 15.54%，比 2024 年增加 0.60 个百分点。",
+   "长安汽车期间费用率在 2021–2022 年下降，2022 年为低点 9.87%，此后连续 3 年回升，2025 年为 11.75%，比 2022 年增加 1.88 个百分点。",
+   "长安汽车总资产周转率在 2021–2023 年上升，2023 年为高点 0.9，此后连续 2 年下降，2025 年为 0.7978，比 2023 年减少 0.1022（-11.35%）。",
+   "长安汽车销售净利率从 2021 年的 3.43%下降到 2025 年的 1.93%。",
+   "长安汽车毛利率从 2021 年的 16.64%下降到 2025 年的 15.54%。",
+   "长安汽车期间费用率从 2021 年的 10.35%上升到 2025 年的 11.75%。",
+   "长安汽车总资产周转率从 2021 年的 0.829下降到 2025 年的 0.7978。",
+   "长安汽车营业收入同比增速从 2021 年的 24.33%下降到 2025 年的 2.67%。",
+   "长安汽车总资产同比增速从 2021 年的 14.49%下降到 2025 年的 -2.50%。",
+   "长安汽车净利润 2021→2025 年变化 -4.37 亿元，其中营收变化贡献 20.18 亿元，净利率变化贡献 -24.54 亿元。",
+   "长安汽车销售净利率从 2021 年的 3.43%下降到 2025 年的 1.93%。",
+   "长安汽车毛利率从 2021 年的 16.64%下降到 2025 年的 15.54%。",
+   "长安汽车期间费用率从 2021 年的 10.35%上升到 2025 年的 11.75%。",
+   "长安汽车总资产周转率从 2021 年的 0.829下降到 2025 年的 0.7978。",
+   "长安汽车营业收入从 2021 年的 1,051.42 亿元上升到 2025 年的 1,640.00 亿元。",
+   "长安汽车总资产从 2021 年的 1,354.05 亿元上升到 2025 年的 2,029.61 亿元。",
+   "长安汽车 2025 年销售净利率为 1.93%，低于同行中位数 3.72%（不含本公司）。",
+   "长安汽车的销售净利率在可判断的 5 个年份中，有 3 个年份处在同行中位数的较好一侧。",
+   "2021→2025 年长安汽车的销售净利率与同行中位数的差距变化 -0.75 个百分点，拆开看：公司自身变化 -1.50 个百分点，同行整体变化 -0.74 个百分点，样本构成变化的影响 0.00 个百分点。"
+  ],
+  "guards": [],
+  "limitations": [
+   {
+    "addressed": null,
+    "code": "hypothesis_open"
+   }
+  ],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "605eb9cf22d815c6db24f104db61852f762e6f59698db0c7af5d3ceb7cd6231e"
+  },
+  "q": "长安汽车利润为什么下降",
+  "results": [
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 30,
+      "units": [
+       "%",
+       "次"
+      ]
+     },
+     "metrics": [
+      {
+       "available_n": 5,
+       "metric_id": "net_margin",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "7208436379960/2102837544741",
+          "value": 3.427956857
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "419227561503939646307820/141652819447864841413823",
+          "value": 2.959542656
+         },
+         "direction": "increase",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "3872513051300/606264320427",
+          "value": 6.387499513
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-983610713818607851014200/9172640130248886784865619",
+          "value": -0.107233108
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "95018990409700/15129770664697",
+          "value": 6.280266404
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-23768782302622098683349520/9666896700890688379778541",
+          "value": -2.458781038
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "2441669811140/638932136853",
+          "value": 3.821485366
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-19805213748691055132489680/10478474513388253066443711",
+          "value": -1.890085596
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "31674918351500/16399980387587",
+          "value": 1.93139977
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "销售净利率"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "gross_margin_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "34986343405820/2102837544741",
+          "value": 16.637682494
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "1636563694772298414769160/424958458343594524241469",
+          "value": 3.851114533
+         },
+         "direction": "increase",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "4140542201940/202088106809",
+          "value": 20.488797027
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-9885511123537026441346980/3057546710082962261621873",
+          "value": -3.233151301
+         },
+         "direction": "decrease",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "261073962502800/15129770664697",
+          "value": 17.255645726
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-7461912817503600009091520/3222298900296896126592847",
+          "value": -2.315710941
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "3181868152240/212977378951",
+          "value": 14.939934785
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "2096224500058925923612720/3492824837796084355481237",
+          "value": 0.600151624
+         },
+         "direction": "increase",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "254857112337600/16399980387587",
+          "value": 15.54008641
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "毛利率"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "period_expense_ratio_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "21758829449320/2102837544741",
+          "value": 10.347365874
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-67478888147541648620405/141652819447864841413823",
+          "value": -0.476368126
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "5984433741695/606264320427",
+          "value": 9.870997748
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "1351949894313118348711285/9172640130248886784865619",
+          "value": 0.147389397
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "151575899930100/15129770664697",
+          "value": 10.018387145
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "9126120509493077197214368/9666896700890688379778541",
+          "value": 0.944058967
+         },
+         "direction": "increase",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "7004259119044/638932136853",
+          "value": 10.962446111
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "8261325449180508197680672/10478474513388253066443711",
+          "value": 0.788409175
+         },
+         "direction": "increase",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "192713796237500/16399980387587",
+          "value": 11.750855287
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "期间费用率"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "asset_turnover",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "21028375447410/25366980987449",
+          "value": 0.828966421
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "971351244919221258164285/29748460177166567227394588",
+          "value": 0.032652152
+         },
+         "direction": "increase",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "1010440534045/1172723714812",
+          "value": 0.861618573
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "94564397217990403022193/2464333727035093724541614",
+          "value": 0.038373211
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "15129770664697/16811009760676",
+          "value": 0.899991784
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-21874496038527515894369987/223216188676506787875460396",
+          "value": -0.097996907
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "10648868947550/13277976269971",
+          "value": 0.801994877
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-1144516327003318486464073/272948210737869577510871901",
+          "value": -0.004193163
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "16399980387587/20556461706831",
+          "value": 0.797801714
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "次",
+       "zh_name": "总资产周转率"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "revenue_growth_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "102881665452350/4228277207329",
+          "value": 24.331816579
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-26699997273924488888492350/2963793353714682190202263",
+          "value": -9.008724323
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "10740657898900/700945848247",
+          "value": 15.323092256
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "4018226165368127816203595/424958458343594524241469",
+          "value": 9.455574037
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "15022421280785/606264320427",
+          "value": 24.778666292
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-176145407461241987519931545/9172640130248886784865619",
+          "value": -19.203348759
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "84353275662800/15129770664697",
+          "value": 5.575317533
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-28073920079972087147357944/9666896700890688379778541",
+          "value": -2.90412952
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "1706707865048/638932136853",
+          "value": 2.671188013
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "营业收入同比增速"
+      },
+      {
+       "available_n": 5,
+       "metric_id": "assets_growth_pct",
+       "points": [
+        {
+         "reason": null,
+         "value": {
+          "fraction": "85697185423850/5913259319743",
+          "value": 14.492377349
+         },
+         "year": 2021
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-176981966824221603721953650/26689421724240464647244503",
+          "value": -6.631165285
+         },
+         "direction": "decrease",
+         "prev_year": 2021,
+         "reason": null,
+         "value": {
+          "fraction": "35481481985400/4513487449321",
+          "value": 7.861212064
+         },
+         "year": 2022
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "58929594416070495891678368/2636762542970676853557621",
+          "value": 22.349223131
+         },
+         "direction": "increase",
+         "prev_year": 2022,
+         "reason": null,
+         "value": {
+          "fraction": "17648823625208/584196272301",
+          "value": 30.210435194
+         },
+         "year": 2023
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-230491667430712435556555116/11109726357345687179805927",
+          "value": -20.746835702
+         },
+         "direction": "decrease",
+         "prev_year": 2023,
+         "reason": null,
+         "value": {
+          "fraction": "179970338225900/19017112713827",
+          "value": 9.463599492
+         },
+         "year": 2024
+        },
+        {
+         "delta_from_prev": {
+          "fraction": "-2368323593399670744459802200/197937869021137803526390561",
+          "value": -11.964984796
+         },
+         "direction": "decrease",
+         "prev_year": 2024,
+         "reason": null,
+         "value": {
+          "fraction": "-26035438925500/10408408048043",
+          "value": -2.501385304
+         },
+         "year": 2025
+        }
+       ],
+       "unit": "%",
+       "zh_name": "总资产同比增速"
+      }
+     ],
+     "name": "长安汽车",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "V4686d9d22c7c",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "7208436379960/2102837544741",
+        "value": 3.427956857
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V3cb9706ddce3",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3872513051300/606264320427",
+        "value": 6.387499513
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V036c9da0f351",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "95018990409700/15129770664697",
+        "value": 6.280266404
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V88cb46d3e9fa",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "2441669811140/638932136853",
+        "value": 3.821485366
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V189b7c629207",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "31674918351500/16399980387587",
+        "value": 1.93139977
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Va66f842fa0c9",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "34986343405820/2102837544741",
+        "value": 16.637682494
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V248790a0a6b2",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "4140542201940/202088106809",
+        "value": 20.488797027
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "Vd81be115d099",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "261073962502800/15129770664697",
+        "value": 17.255645726
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "Vd2f9b0aed04d",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3181868152240/212977378951",
+        "value": 14.939934785
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V82efce33ac0f",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "254857112337600/16399980387587",
+        "value": 15.54008641
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Ve00e96380545",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "21758829449320/2102837544741",
+        "value": 10.347365874
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "Va738c0af2a1c",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5984433741695/606264320427",
+        "value": 9.870997748
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V96ea8c4d9fcc",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "151575899930100/15129770664697",
+        "value": 10.018387145
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V877c3c34d452",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "7004259119044/638932136853",
+        "value": 10.962446111
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V8c9bd6739e19",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "192713796237500/16399980387587",
+        "value": 11.750855287
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Vf86c2b547df8",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "21028375447410/25366980987449",
+        "value": 0.828966421
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V869abe9575a3",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "1010440534045/1172723714812",
+        "value": 0.861618573
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "Ve0228baf1518",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "15129770664697/16811009760676",
+        "value": 0.899991784
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "Vca8f94477703",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "10648868947550/13277976269971",
+        "value": 0.801994877
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V8c93d9fabe83",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "16399980387587/20556461706831",
+        "value": 0.797801714
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "V1b4cafa132af",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "102881665452350/4228277207329",
+        "value": 24.331816579
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "Vd50f86fe1c3d",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "10740657898900/700945848247",
+        "value": 15.323092256
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V532a8d0469d7",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "15022421280785/606264320427",
+        "value": 24.778666292
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "Vc31e2833fd5f",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "84353275662800/15129770664697",
+        "value": 5.575317533
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V677cf58f90c7",
+       "metric_id": "revenue_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "1706707865048/638932136853",
+        "value": 2.671188013
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Ve33c47d6d470",
+       "metric_id": "assets_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "85697185423850/5913259319743",
+        "value": 14.492377349
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V7238ea5b6bd3",
+       "metric_id": "assets_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "35481481985400/4513487449321",
+        "value": 7.861212064
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V3435f34ecc6d",
+       "metric_id": "assets_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "17648823625208/584196272301",
+        "value": 30.210435194
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V79377efa04f6",
+       "metric_id": "assets_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "179970338225900/19017112713827",
+        "value": 9.463599492
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V339be1e8aae4",
+       "metric_id": "assets_growth_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "-26035438925500/10408408048043",
+        "value": -2.501385304
+       }
+      }
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 长安汽车 销售净利率：2021 年 3.43%，2022 年 6.39%，2023 年 6.28%，2024 年 3.82%，2025 年 1.93%",
+     "R1 长安汽车 毛利率：2021 年 16.64%，2022 年 20.49%，2023 年 17.26%，2024 年 14.94%，2025 年 15.54%",
+     "R1 长安汽车 期间费用率：2021 年 10.35%，2022 年 9.87%，2023 年 10.02%，2024 年 10.96%，2025 年 11.75%",
+     "R1 长安汽车 总资产周转率：2021 年 0.829，2022 年 0.8616，2023 年 0.9，2024 年 0.802，2025 年 0.7978",
+     "R1 长安汽车 营业收入同比增速：2021 年 24.33%，2022 年 15.32%，2023 年 24.78%，2024 年 5.58%，2025 年 2.67%",
+     "R1 长安汽车 总资产同比增速：2021 年 14.49%，2022 年 7.86%，2023 年 30.21%，2024 年 9.46%，2025 年 -2.50%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "decompose",
+    "output": {
+     "available": true,
+     "base_year": 2021,
+     "company": "000625",
+     "factor_tree": {
+      "base": {
+       "fraction": "180210909499/50",
+       "value": 3604218189.98
+      },
+      "children": [
+       {
+        "base": {
+         "fraction": "2102837544741/20",
+         "value": 105141877237.05
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "530342024540358614007559/262854693092625",
+         "value": 2017624331.9097831
+        },
+        "contribution_unit": "元",
+        "curr": {
+         "fraction": "16399980387587/100",
+         "value": 163999803875.87
+        },
+        "id": "revenue",
+        "label": "营业收入",
+        "op": "mul",
+        "value_unit": "元"
+       },
+       {
+        "base": {
+         "fraction": "7208436379960/2102837544741",
+         "value": 3.427956857
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-2580550386018636439254751/1051418772370500",
+         "value": -2454350686.7397833
+        },
+        "contribution_unit": "元",
+        "curr": {
+         "fraction": "31674918351500/16399980387587",
+         "value": 1.93139977
+        },
+        "id": "net_margin",
+        "label": "合并净利率",
+        "op": "mul",
+        "value_unit": "%"
+       }
+      ],
+      "contribution": {
+       "fraction": "-43672635483/100",
+       "value": -436726354.83
+      },
+      "contribution_unit": "元",
+      "curr": {
+       "fraction": "63349836703/20",
+       "value": 3167491835.15
+      },
+      "id": "profit",
+      "label": "合并净利润",
+      "op": "mul",
+      "value_unit": "元"
+     },
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)",
+     "identity_exact": true,
+     "kind": "profit",
+     "margin_effect": {
+      "fraction": "-2580550386018636439254751/1051418772370500",
+      "value": -2454350686.7397833
+     },
+     "name": "长安汽车",
+     "net_margin_base_pct": {
+      "fraction": "7208436379960/2102837544741",
+      "value": 3.427956857
+     },
+     "net_margin_curr_pct": {
+      "fraction": "31674918351500/16399980387587",
+      "value": 1.93139977
+     },
+     "profit_base": {
+      "fraction": "180210909499/50",
+      "value": 3604218189.98
+     },
+     "profit_change": {
+      "fraction": "-43672635483/100",
+      "value": -436726354.83
+     },
+     "profit_curr": {
+      "fraction": "63349836703/20",
+      "value": 3167491835.15
+     },
+     "revenue_base": {
+      "fraction": "2102837544741/20",
+      "value": 105141877237.05
+     },
+     "revenue_curr": {
+      "fraction": "16399980387587/100",
+      "value": 163999803875.87
+     },
+     "revenue_effect": {
+      "fraction": "530342024540358614007559/262854693092625",
+      "value": 2017624331.9097831
+     },
+     "year": 2025
+    },
+    "result_id": "R2",
+    "signals": [],
+    "summary": [
+     "R2 长安汽车 净利润 2021→2025 变化 -4.37 亿元：营收变化贡献 20.18 亿元，净利率变化贡献 -24.54 亿元"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "change": {
+      "fraction": "-51611007720372728785095020/34486494492034000633529967",
+      "value": -1.496557086
+     },
+     "change_unit": "个百分点",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "%"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "31674918351500/16399980387587",
+      "value": 1.93139977
+     },
+     "end_year": 2025,
+     "metric_id": "net_margin",
+     "name": "长安汽车",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "7208436379960/2102837544741",
+        "value": 3.427956857
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "3872513051300/606264320427",
+        "value": 6.387499513
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "95018990409700/15129770664697",
+        "value": 6.280266404
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "2441669811140/638932136853",
+        "value": 3.821485366
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "31674918351500/16399980387587",
+        "value": 1.93139977
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "7208436379960/2102837544741",
+      "value": 3.427956857
+     },
+     "start_year": 2021,
+     "unit": "%",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "V4686d9d22c7c",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "7208436379960/2102837544741",
+        "value": 3.427956857
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V3cb9706ddce3",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3872513051300/606264320427",
+        "value": 6.387499513
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V036c9da0f351",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "95018990409700/15129770664697",
+        "value": 6.280266404
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V88cb46d3e9fa",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "2441669811140/638932136853",
+        "value": 3.821485366
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V189b7c629207",
+       "metric_id": "net_margin",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "31674918351500/16399980387587",
+        "value": 1.93139977
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "decrease",
+      "decrease",
+      "decrease"
+     ],
+     "zh_name": "销售净利率"
+    },
+    "result_id": "R3",
+    "signals": [],
+    "summary": [
+     "R3 长安汽车 销售净利率 2021→2025：3.43% → 1.93%，变化 -1.50 个百分点，有升有降"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "change": {
+      "fraction": "-37852241321051762134994740/34486494492034000633529967",
+      "value": -1.097596084
+     },
+     "change_unit": "个百分点",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "%"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "254857112337600/16399980387587",
+      "value": 15.54008641
+     },
+     "end_year": 2025,
+     "metric_id": "gross_margin_pct",
+     "name": "长安汽车",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "34986343405820/2102837544741",
+        "value": 16.637682494
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "4140542201940/202088106809",
+        "value": 20.488797027
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "261073962502800/15129770664697",
+        "value": 17.255645726
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "3181868152240/212977378951",
+        "value": 14.939934785
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "254857112337600/16399980387587",
+        "value": 15.54008641
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "34986343405820/2102837544741",
+      "value": 16.637682494
+     },
+     "start_year": 2021,
+     "unit": "%",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Va66f842fa0c9",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "34986343405820/2102837544741",
+        "value": 16.637682494
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V248790a0a6b2",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "4140542201940/202088106809",
+        "value": 20.488797027
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "Vd81be115d099",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "261073962502800/15129770664697",
+        "value": 17.255645726
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "Vd2f9b0aed04d",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "3181868152240/212977378951",
+        "value": 14.939934785
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V82efce33ac0f",
+       "metric_id": "gross_margin_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "254857112337600/16399980387587",
+        "value": 15.54008641
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "decrease",
+      "decrease",
+      "increase"
+     ],
+     "zh_name": "毛利率"
+    },
+    "result_id": "R4",
+    "signals": [],
+    "summary": [
+     "R4 长安汽车 毛利率 2021→2025：16.64% → 15.54%，变化 -1.10 个百分点，有升有降"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "change": {
+      "fraction": "48401429892083420338396660/34486494492034000633529967",
+      "value": 1.403489412
+     },
+     "change_unit": "个百分点",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "%"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "192713796237500/16399980387587",
+      "value": 11.750855287
+     },
+     "end_year": 2025,
+     "metric_id": "period_expense_ratio_pct",
+     "name": "长安汽车",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "21758829449320/2102837544741",
+        "value": 10.347365874
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "5984433741695/606264320427",
+        "value": 9.870997748
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "151575899930100/15129770664697",
+        "value": 10.018387145
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "7004259119044/638932136853",
+        "value": 10.962446111
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "192713796237500/16399980387587",
+        "value": 11.750855287
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "21758829449320/2102837544741",
+      "value": 10.347365874
+     },
+     "start_year": 2021,
+     "unit": "%",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Ve00e96380545",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "21758829449320/2102837544741",
+        "value": 10.347365874
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "Va738c0af2a1c",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "5984433741695/606264320427",
+        "value": 9.870997748
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V96ea8c4d9fcc",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "151575899930100/15129770664697",
+        "value": 10.018387145
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V877c3c34d452",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "7004259119044/638932136853",
+        "value": 10.962446111
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V8c9bd6739e19",
+       "metric_id": "period_expense_ratio_pct",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "%",
+       "value": {
+        "fraction": "192713796237500/16399980387587",
+        "value": 11.750855287
+       }
+      }
+     ],
+     "yearly_directions": [
+      "decrease",
+      "increase",
+      "increase",
+      "increase"
+     ],
+     "zh_name": "期间费用率"
+    },
+    "result_id": "R5",
+    "signals": [],
+    "summary": [
+     "R5 长安汽车 期间费用率 2021→2025：10.35% → 11.75%，变化 1.40 个百分点，有升有降"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": -0.953415,
+     "change": {
+      "fraction": "-16251003955092950875862147/521455373286405396328564119",
+      "value": -0.031164707
+     },
+     "change_rate_pct": {
+      "fraction": "-162510039550929508758621470/43226899464154886187825771",
+      "value": -3.759465554
+     },
+     "change_unit": "次",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": null,
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "次"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "16399980387587/20556461706831",
+      "value": 0.797801714
+     },
+     "end_year": 2025,
+     "metric_id": "asset_turnover",
+     "name": "长安汽车",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "21028375447410/25366980987449",
+        "value": 0.828966421
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "1010440534045/1172723714812",
+        "value": 0.861618573
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "15129770664697/16811009760676",
+        "value": 0.899991784
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "10648868947550/13277976269971",
+        "value": 0.801994877
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "16399980387587/20556461706831",
+        "value": 0.797801714
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "21028375447410/25366980987449",
+      "value": 0.828966421
+     },
+     "start_year": 2021,
+     "unit": "次",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "Vf86c2b547df8",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "21028375447410/25366980987449",
+        "value": 0.828966421
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V869abe9575a3",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "1010440534045/1172723714812",
+        "value": 0.861618573
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "Ve0228baf1518",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "15129770664697/16811009760676",
+        "value": 0.899991784
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "Vca8f94477703",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "10648868947550/13277976269971",
+        "value": 0.801994877
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": null,
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V8c93d9fabe83",
+       "metric_id": "asset_turnover",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "次",
+       "value": {
+        "fraction": "16399980387587/20556461706831",
+        "value": 0.797801714
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "decrease",
+      "decrease"
+     ],
+     "zh_name": "总资产周转率"
+    },
+    "result_id": "R6",
+    "signals": [],
+    "summary": [
+     "R6 长安汽车 总资产周转率 2021→2025：0.829 → 0.7978，变化 -0.03116，有升有降，年复合增速约 -0.95%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": 11.754984,
+     "change": {
+      "fraction": "2942896331941/50",
+      "value": 58857926638.82
+     },
+     "change_rate_pct": {
+      "fraction": "117715853277640/2102837544741",
+      "value": 55.97952803
+     },
+     "change_unit": "元",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "元"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": true,
+     "end": {
+      "fraction": "16399980387587/100",
+      "value": 163999803875.87
+     },
+     "end_year": 2025,
+     "metric_id": "revenue",
+     "name": "长安汽车",
+     "pattern": "持续上升",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "2102837544741/20",
+        "value": 105141877237.05
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "606264320427/5",
+        "value": 121252864085.4
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "15129770664697/100",
+        "value": 151297706646.97
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "638932136853/4",
+        "value": 159733034213.25
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "16399980387587/100",
+        "value": 163999803875.87
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "2102837544741/20",
+      "value": 105141877237.05
+     },
+     "start_year": 2021,
+     "unit": "元",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "V39c810293b76",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "2102837544741/20",
+        "value": 105141877237.05
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "V37cc0588c07d",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "606264320427/5",
+        "value": 121252864085.4
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V6890b63e0ff5",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "15129770664697/100",
+        "value": 151297706646.97
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V4d191e10e055",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "638932136853/4",
+        "value": 159733034213.25
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "V3162666b4fe9",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "16399980387587/100",
+        "value": 163999803875.87
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "increase",
+      "increase"
+     ],
+     "zh_name": "营业收入"
+    },
+    "result_id": "R7",
+    "signals": [],
+    "summary": [
+     "R7 长安汽车 营业收入 2021→2025：1,051.42 亿元 → 1,640.00 亿元，变化 588.58 亿元，持续上升，年复合增速约 11.75%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "trend",
+    "output": {
+     "cagr_pct_approx": 10.648317,
+     "change": {
+      "fraction": "6755644969613/100",
+      "value": 67556449696.13
+     },
+     "change_rate_pct": {
+      "fraction": "675564496961300/13540462347963",
+      "value": 49.892276911
+     },
+     "change_unit": "元",
+     "company": "000625",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 5,
+      "units": [
+       "元"
+      ]
+     },
+     "consecutive_decrease": false,
+     "consecutive_increase": false,
+     "end": {
+      "fraction": "5074026829394/25",
+      "value": 202961073175.76
+     },
+     "end_year": 2025,
+     "metric_id": "assets",
+     "name": "长安汽车",
+     "pattern": "有升有降",
+     "points": [
+      {
+       "reason": null,
+       "value": {
+        "fraction": "13540462347963/100",
+        "value": 135404623479.63
+       },
+       "year": 2021
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "584196272301/4",
+        "value": 146049068075.25
+       },
+       "year": 2022
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "19017112713827/100",
+        "value": 190171127138.27
+       },
+       "year": 2023
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "10408408048043/50",
+        "value": 208168160960.86
+       },
+       "year": 2024
+      },
+      {
+       "reason": null,
+       "value": {
+        "fraction": "5074026829394/25",
+        "value": 202961073175.76
+       },
+       "year": 2025
+      }
+     ],
+     "start": {
+      "fraction": "13540462347963/100",
+      "value": 135404623479.63
+     },
+     "start_year": 2021,
+     "unit": "元",
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-28",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2021"
+       ],
+       "id": "V649b9fd4f231",
+       "metric_id": "assets",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "13540462347963/100",
+        "value": 135404623479.63
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2022"
+       ],
+       "id": "Vf31ce1ed36de",
+       "metric_id": "assets",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "584196272301/4",
+        "value": 146049068075.25
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-04-18",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2023"
+       ],
+       "id": "V9516cd03decc",
+       "metric_id": "assets",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "19017112713827/100",
+        "value": 190171127138.27
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2024"
+       ],
+       "id": "V5e4b6b5b864c",
+       "metric_id": "assets",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024",
+        "label": "2024 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "10408408048043/50",
+        "value": 208168160960.86
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2026-04-11",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "000625",
+       "currency": "CNY",
+       "evidence": [
+        "row:000625:2025"
+       ],
+       "id": "Vc4595c47e56a",
+       "metric_id": "assets",
+       "missing_reason": null,
+       "period": {
+        "end": "2025-12-31",
+        "fiscal_year": 2025,
+        "key": "2025",
+        "label": "2025 财年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "5074026829394/25",
+        "value": 202961073175.76
+       }
+      }
+     ],
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "increase",
+      "decrease"
+     ],
+     "zh_name": "总资产"
+    },
+    "result_id": "R8",
+    "signals": [],
+    "summary": [
+     "R8 长安汽车 总资产 2021→2025：1,354.05 亿元 → 2,029.61 亿元，变化 675.56 亿元，有升有降，年复合增速约 10.65%"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "peer_persistence",
+    "output": {
+     "basis": "A股·汽车整车",
+     "company": "000625",
+     "decomposition": {
+      "available": true,
+      "composition_effect": {
+       "fraction": "0/1",
+       "value": 0.0
+      },
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）",
+      "gap_change": {
+       "fraction": "-906102554794993884239449787187688060358647888204155/1201535085192567948593052173809846763275605001475638",
+       "value": -0.754120763
+      },
+      "identity_exact": true,
+      "own_change": {
+       "fraction": "-51611007720372728785095020/34486494492034000633529967",
+       "value": -1.496557086
+      },
+      "peer_change": {
+       "fraction": "-232803297141123016129224875/313566685336225853690984826",
+       "value": -0.742436324
+      }
+     },
+     "direction": "higher_better",
+     "end_year": 2025,
+     "fixed_members": [
+      {
+       "code": "002594",
+       "name": "比亚迪"
+      },
+      {
+       "code": "600104",
+       "name": "上汽集团"
+      },
+      {
+       "code": "601127",
+       "name": "赛力斯"
+      },
+      {
+       "code": "601238",
+       "name": "广汽集团"
+      },
+      {
+       "code": "601633",
+       "name": "长城汽车"
+      }
+     ],
+     "median_excludes_target": true,
+     "metric_id": "net_margin",
+     "name": "长安汽车",
+     "persistence": {
+      "pattern": "mixed",
+      "years_ahead": 3,
+      "years_judged": 5
+     },
+     "rows": [
+      {
+       "ahead": false,
+       "gap_fixed": {
+        "fraction": "-41490104534620683869411455/39949425661347760914838482",
+        "value": -1.038565733
+       },
+       "gap_rolling": {
+        "fraction": "-41490104534620683869411455/39949425661347760914838482",
+        "value": -1.038565733
+       },
+       "median_fixed": {
+        "fraction": "84854397143875/18997865889002",
+        "value": 4.466522589
+       },
+       "median_rolling": {
+        "fraction": "84854397143875/18997865889002",
+        "value": 4.466522589
+       },
+       "n_fixed": 5,
+       "n_rolling": 5,
+       "percentile_rolling": {
+        "fraction": "125/3",
+        "value": 41.666666667
+       },
+       "rank_rolling": 4,
+       "target": {
+        "fraction": "7208436379960/2102837544741",
+        "value": 3.427956857
+       },
+       "year": 2021
+      },
+      {
+       "ahead": true,
+       "gap_fixed": {
+        "fraction": "37886536510585868980/17139522179874472743",
+        "value": 2.210477988
+       },
+       "gap_rolling": {
+        "fraction": "37886536510585868980/17139522179874472743",
+        "value": 2.210477988
+       },
+       "median_fixed": {
+        "fraction": "118087360/28270709",
+        "value": 4.177021524
+       },
+       "median_rolling": {
+        "fraction": "118087360/28270709",
+        "value": 4.177021524
+       },
+       "n_fixed": 5,
+       "n_rolling": 5,
+       "percentile_rolling": {
+        "fraction": "75/1",
+        "value": 75.0
+       },
+       "rank_rolling": 2,
+       "target": {
+        "fraction": "3872513051300/606264320427",
+        "value": 6.387499513
+       },
+       "year": 2022
+      },
+      {
+       "ahead": true,
+       "gap_fixed": {
+        "fraction": "3287747541287664440008900/974034231036489724337769",
+        "value": 3.375392195
+       },
+       "gap_rolling": {
+        "fraction": "3287747541287664440008900/974034231036489724337769",
+        "value": 3.375392195
+       },
+       "median_fixed": {
+        "fraction": "187011884000/64378651377",
+        "value": 2.904874209
+       },
+       "median_rolling": {
+        "fraction": "187011884000/64378651377",
+        "value": 2.904874209
+       },
+       "n_fixed": 5,
+       "n_rolling": 5,
+       "percentile_rolling": {
+        "fraction": "275/3",
+        "value": 91.666666667
+       },
+       "rank_rolling": 1,
+       "target": {
+        "fraction": "95018990409700/15129770664697",
+        "value": 6.280266404
+       },
+       "year": 2023
+      },
+      {
+       "ahead": true,
+       "gap_fixed": {
+        "fraction": "469183180484794111499960/843249983674717525521117",
+        "value": 0.556398683
+       },
+       "gap_rolling": {
+        "fraction": "469183180484794111499960/843249983674717525521117",
+        "value": 0.556398683
+       },
+       "median_fixed": {
+        "fraction": "4309196757500/1319780200489",
+        "value": 3.265086683
+       },
+       "median_rolling": {
+        "fraction": "4309196757500/1319780200489",
+        "value": 3.265086683
+       },
+       "n_fixed": 5,
+       "n_rolling": 5,
+       "percentile_rolling": {
+        "fraction": "175/3",
+        "value": 58.333333333
+       },
+       "rank_rolling": 3,
+       "target": {
+        "fraction": "2441669811140/638932136853",
+        "value": 3.821485366
+       },
+       "year": 2024
+      },
+      {
+       "ahead": false,
+       "gap_fixed": {
+        "fraction": "-485258077375342696625303500/270687640378164308145047931",
+        "value": -1.792686495
+       },
+       "gap_rolling": {
+        "fraction": "-485258077375342696625303500/270687640378164308145047931",
+        "value": -1.792686495
+       },
+       "median_fixed": {
+        "fraction": "61467398129000/16505363663913",
+        "value": 3.724086266
+       },
+       "median_rolling": {
+        "fraction": "61467398129000/16505363663913",
+        "value": 3.724086266
+       },
+       "n_fixed": 5,
+       "n_rolling": 5,
+       "percentile_rolling": {
+        "fraction": "25/1",
+        "value": 25.0
+       },
+       "rank_rolling": 5,
+       "target": {
+        "fraction": "31674918351500/16399980387587",
+        "value": 1.93139977
+       },
+       "year": 2025
+      }
+     ],
+     "start_year": 2021,
+     "unit": "%",
+     "zh_name": "销售净利率"
+    },
+    "result_id": "R9",
+    "signals": [],
+    "summary": [
+     "R9 长安汽车 销售净利率与同行中位数之差（A股·汽车整车，不含本公司）：2021 年 -1.04 个百分点，2025 年 -1.79 个百分点",
+     "R9 固定样本（区间内每年都有数据的同行）5 家",
+     "R9 可判断的 5 个年份中，3 个年份处在同行中位数的较好一侧",
+     "R9 差距变化 -0.75 个百分点 = 自身变化 -1.50 个百分点 − 同行整体变化 -0.74 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "metrics": [
+      "net_margin",
+      "gross_margin_pct",
+      "period_expense_ratio_pct",
+      "asset_turnover",
+      "revenue_growth_pct",
+      "assets_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "op": "series",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "base_year": 2021,
+     "company": "000625",
+     "kind": "profit",
+     "year": 2025
+    },
+    "op": "decompose",
+    "sub_question": "Q2"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "net_margin",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "gross_margin_pct",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H2"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "period_expense_ratio_pct",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H2"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "asset_turnover",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H4"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "revenue",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H4"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "assets",
+     "start_year": 2021
+    },
+    "op": "trend",
+    "sub_question": "H4"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "company": "000625",
+     "end_year": 2025,
+     "metric": "net_margin",
+     "start_year": 2021
+    },
+    "op": "peer_persistence",
+    "sub_question": "H5"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "诊断长安汽车 2021–2025 年销售净利率下降的原因：先确认现象，再逐个检验假设",
+   "reason": null,
+   "source": "rule_topic"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

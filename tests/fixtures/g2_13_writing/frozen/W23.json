@@ -1,0 +1,37 @@
+{
+ "case": {
+  "id": "W23",
+  "category": "premise_or_evidence",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "贵州茅台2024年的总资产收益率（ROA）和存贷比是多少？",
+  "source": "测试报告 前端多角色探索性测试",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": null,
+  "parse_rule": {
+   "status": "missing_data",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "parse_model": {
+   "status": "missing_data",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  }
+ }
+}

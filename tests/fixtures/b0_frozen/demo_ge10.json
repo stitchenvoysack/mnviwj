@@ -1,0 +1,80 @@
+{
+  "version": "0.1",
+  "dataset": "9372c73ad6288b66de146edcc404b88cc524cd0f88a20fd6a2e63463a6d693d0",
+  "params": {
+    "year": 2023,
+    "industry": "制造业",
+    "op": "ge",
+    "threshold_pp": 10
+  },
+  "records": [
+    {
+      "code": "001",
+      "name": "甲",
+      "gap_pp": 20.0,
+      "roa_pct": 8.0,
+      "next_roa_pct": 6.0,
+      "down": true,
+      "observed": true
+    },
+    {
+      "code": "002",
+      "name": "乙",
+      "gap_pp": 15.0,
+      "roa_pct": 5.0,
+      "next_roa_pct": 6.0,
+      "down": false,
+      "observed": true
+    },
+    {
+      "code": "003",
+      "name": "丙",
+      "gap_pp": 5.0,
+      "roa_pct": 7.0,
+      "next_roa_pct": 4.0,
+      "down": true,
+      "observed": false
+    },
+    {
+      "code": "004",
+      "name": "丁",
+      "gap_pp": 0.0,
+      "roa_pct": 6.0,
+      "next_roa_pct": 6.0,
+      "down": false,
+      "observed": false
+    },
+    {
+      "code": "005",
+      "name": "戊",
+      "gap_pp": -5.0,
+      "roa_pct": 9.0,
+      "next_roa_pct": 8.0,
+      "down": true,
+      "observed": false
+    },
+    {
+      "code": "006",
+      "name": "己",
+      "gap_pp": -10.0,
+      "roa_pct": 3.0,
+      "next_roa_pct": 5.0,
+      "down": false,
+      "observed": false
+    }
+  ],
+  "excluded": {},
+  "groups": [
+    {
+      "n": 2,
+      "down": 1,
+      "rate": 0.5
+    },
+    {
+      "n": 4,
+      "down": 2,
+      "rate": 0.5
+    }
+  ],
+  "id": "bd5fbc9266b3ae57"
+}

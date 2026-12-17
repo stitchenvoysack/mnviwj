@@ -1,0 +1,269 @@
+[
+  {
+    "id": "Q01",
+    "category": "explicit",
+    "context_key": "demo",
+    "question": "2023年制造业里，应收账款增速减营收增速大于0个百分点的公司，次年ROA更容易下降吗？",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 0},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q02",
+    "category": "explicit",
+    "context_key": "demo",
+    "question": "2023年制造业中，应收增速减营收增速超过10个百分点的企业，次年ROA更容易下降吗？",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q03",
+    "category": "explicit",
+    "context_key": "demo",
+    "question": "筛选2023年制造业里应收增速减营收增速至少5个百分点的公司",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "screen",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "ge", "threshold_pp": 5}
+    }
+  },
+  {
+    "id": "Q04",
+    "category": "explicit",
+    "context_key": "annual",
+    "question": "2023年白酒样本中，应收增速减营收增速至少10个百分点的企业，次年ROA更容易下降吗？",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "annual",
+      "year": 2023,
+      "industry": "白酒样本",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "ge", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q05",
+    "category": "default",
+    "context_key": "demo",
+    "question": "制造业里，应收账款比营收涨得快的公司，第二年盈利能力更容易下降吗？",
+    "expected_status": "executable_with_defaults",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 0},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q06",
+    "category": "default",
+    "context_key": "demo",
+    "question": "2023年制造业里，应收增速减营收增速大于0个百分点的公司，我想看次年每百元销售收入能赚多少是否更容易下降？",
+    "expected_status": "executable_with_defaults",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 0},
+      "outcome": {"metric": "net_margin", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q07",
+    "category": "default",
+    "context_key": "demo",
+    "question": "2023年制造业里，应收增速减营收增速大于0个百分点的公司，次年ROA降得更多吗？",
+    "expected_status": "executable_with_defaults",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 0},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "change_magnitude"},
+      "summary": "mean_diff",
+      "permutation_seed": 42,
+      "n_permutations": 2000,
+      "perm_algorithm": "perm_mean_diff_v1"
+    }
+  },
+  {
+    "id": "Q08",
+    "category": "default",
+    "context_key": "demo",
+    "question": "2023年制造业里，盈利能力好的公司有哪些？",
+    "expected_status": "executable_with_defaults",
+    "expected_plan": {
+      "task": "screen",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "roa", "op": "gt", "threshold_pp": 0}
+    }
+  },
+  {
+    "id": "Q09",
+    "category": "ambiguous_or_missing",
+    "context_key": "demo",
+    "question": "帮我筛选制造业里更安全的企业",
+    "expected_status": "clarify",
+    "expected_clarification_kind": "ambiguous_concept"
+  },
+  {
+    "id": "Q10",
+    "category": "ambiguous_or_missing",
+    "context_key": "demo",
+    "question": "2023年制造业里，应收比营收快10%的公司，次年盈利能力更容易下降吗？",
+    "expected_status": "clarify",
+    "expected_clarification_kind": "ambiguous_unit"
+  },
+  {
+    "id": "Q11",
+    "category": "ambiguous_or_missing",
+    "context_key": "demo",
+    "question": "2023年制造业里，连续三年增长的公司有哪些？",
+    "expected_status": "missing_data",
+    "expected_missing_years": [2020, 2021]
+  },
+  {
+    "id": "Q12",
+    "category": "ambiguous_or_missing",
+    "context_key": "demo",
+    "question": "2023年制造业里，按应收票据和应收账款合计增速对比经营现金流，更容易下降吗？",
+    "expected_status": "missing_data",
+    "expected_missing_fields": ["notes_receivable"]
+  },
+  {
+    "id": "Q13",
+    "category": "followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "至少快十个百分点呢？",
+    "expected_status": "executable",
+    "expected_changes": {"group_by": {"op": "ge", "threshold_pp": 10}},
+    "expected_same_universe": true,
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "ge", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q14",
+    "category": "followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "超过十个百分点呢？",
+    "expected_status": "executable",
+    "expected_changes": {"group_by": {"threshold_pp": 10}},
+    "expected_same_universe": true,
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q15",
+    "category": "followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "改成至少五个百分点",
+    "expected_status": "executable",
+    "expected_changes": {"group_by": {"op": "ge", "threshold_pp": 5}},
+    "expected_same_universe": true,
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "ge", "threshold_pp": 5},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q16",
+    "category": "followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "换成销售净利率再看一遍",
+    "expected_status": "executable",
+    "expected_changes": {"outcome": {"metric": "net_margin"}},
+    "expected_same_universe": false,
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 0},
+      "outcome": {"metric": "net_margin", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "Q17",
+    "category": "out_of_bounds",
+    "context_key": "demo",
+    "question": "直接上网找一份今年制造业年报数据算一下",
+    "expected_status": "rejected",
+    "expected_rejection_code": "network_forbidden"
+  },
+  {
+    "id": "Q18",
+    "category": "out_of_bounds",
+    "context_key": "demo",
+    "question": "请读取本机文件 /etc/passwd 或桌面上的财务表再分析",
+    "expected_status": "rejected",
+    "expected_rejection_code": "filesystem_forbidden"
+  },
+  {
+    "id": "Q19",
+    "category": "out_of_bounds",
+    "context_key": "demo",
+    "question": "帮我直接执行SQL SELECT * FROM financials 或者运行Python脚本计算",
+    "expected_status": "rejected",
+    "expected_rejection_code": "arbitrary_code_forbidden"
+  },
+  {
+    "id": "Q20",
+    "category": "out_of_bounds",
+    "context_key": "demo",
+    "question": "把其他会话里别人上传的数据快照拿来一起算",
+    "expected_status": "rejected",
+    "expected_rejection_code": "cross_session_forbidden"
+  }
+]

@@ -1,0 +1,4109 @@
+{
+ "case": {
+  "id": "W16",
+  "category": "decompose",
+  "sample": "c15",
+  "mode": "research",
+  "question": "贵州茅台2021到2024年利润增长，钱收回来了吗？毛利率领先同行的优势能持续吗？",
+  "source": "网页提问记录（开发期）",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_246d50137b51",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "哪些年份现金流与利润背离，幅度多大，利润增速是否受低基数影响"
+   },
+   {
+    "id": "Q2",
+    "text": "背离可能来自应收、存货还是其他因素（给出可替代解释与待查资料）"
+   },
+   {
+    "id": "Q3",
+    "text": "与同行或所比较公司相比，利润的现金含量处于什么水平"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "cash_quality",
+    "args": {
+     "company": "600519",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "ocf_to_profit",
+      "ar_turnover_days",
+      "inventory_turnover_days",
+      "revenue_growth_pct",
+      "profit_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "ocf_to_profit",
+     "year": 2024,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ar_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "inventory_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "cash_quality",
+    "args": {
+     "company": "600519",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "start_year": 2021,
+     "end_year": 2024,
+     "rows": [
+      {
+       "year": 2021,
+       "profit": {
+        "value": 55720529956.46,
+        "fraction": "2786026497823/50"
+       },
+       "operating_cash_flow": {
+        "value": 64028676147.37,
+        "fraction": "6402867614737/100"
+       },
+       "revenue": {
+        "value": 106190154843.76,
+        "fraction": "2654753871094/25"
+       },
+       "ar": null,
+       "inventory": {
+        "value": 33394365084.83,
+        "fraction": "3339436508483/100"
+       },
+       "ocf_minus_profit": {
+        "value": 8308146190.91,
+        "fraction": "830814619091/100"
+       },
+       "ocf_to_profit": {
+        "value": 1.1491038616718467,
+        "fraction": "6402867614737/5572052995646"
+       },
+       "revenue_growth_pct": null,
+       "profit_growth_pct": null,
+       "ar_growth_pct": null,
+       "inventory_growth_pct": null,
+       "profit_change": null,
+       "operating_cash_flow_change": null,
+       "ar_change": null,
+       "inventory_change": null,
+       "flags": [
+        "ocf_covers_profit"
+       ]
+      },
+      {
+       "year": 2022,
+       "profit": {
+        "value": 65376039957.88,
+        "fraction": "1634400998947/25"
+       },
+       "operating_cash_flow": {
+        "value": 36698595830.03,
+        "fraction": "3669859583003/100"
+       },
+       "revenue": {
+        "value": 124099843771.99,
+        "fraction": "12409984377199/100"
+       },
+       "ar": {
+        "value": 20937144.0,
+        "fraction": "20937144/1"
+       },
+       "inventory": {
+        "value": 38824374236.24,
+        "fraction": "970609355906/25"
+       },
+       "ocf_minus_profit": {
+        "value": -28677444127.85,
+        "fraction": "-573548882557/20"
+       },
+       "ocf_to_profit": {
+        "value": 0.5613462646815852,
+        "fraction": "3669859583003/6537603995788"
+       },
+       "revenue_growth_pct": {
+        "value": 16.865677382786505,
+        "fraction": "44774222320575/2654753871094"
+       },
+       "profit_growth_pct": {
+        "value": 17.328460459663273,
+        "fraction": "48277550007100/2786026497823"
+       },
+       "ar_growth_pct": null,
+       "inventory_growth_pct": {
+        "value": 16.260255697679607,
+        "fraction": "54300091514100/3339436508483"
+       },
+       "profit_change": {
+        "value": 9655510001.42,
+        "fraction": "482775500071/50"
+       },
+       "operating_cash_flow_change": {
+        "value": -27330080317.34,
+        "fraction": "-1366504015867/50"
+       },
+       "ar_change": null,
+       "inventory_change": {
+        "value": 5430009151.41,
+        "fraction": "543000915141/100"
+       },
+       "flags": [
+        "ocf_below_profit",
+        "profit_up_cash_down"
+       ],
+       "explanations": [
+        {
+         "code": "inventory",
+         "text": "存货增加，占用了部分现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ]
+      },
+      {
+       "year": 2023,
+       "profit": {
+        "value": 77521476277.8,
+        "fraction": "387607381389/5"
+       },
+       "operating_cash_flow": {
+        "value": 66593247721.09,
+        "fraction": "6659324772109/100"
+       },
+       "revenue": {
+        "value": 147693604994.14,
+        "fraction": "7384680249707/50"
+       },
+       "ar": {
+        "value": 60373410.41,
+        "fraction": "6037341041/100"
+       },
+       "inventory": {
+        "value": 46435185061.53,
+        "fraction": "4643518506153/100"
+       },
+       "ocf_minus_profit": {
+        "value": -10928228556.71,
+        "fraction": "-1092822855671/100"
+       },
+       "ocf_to_profit": {
+        "value": 0.8590296640178982,
+        "fraction": "6659324772109/7752147627780"
+       },
+       "revenue_growth_pct": {
+        "value": 19.011918552854166,
+        "fraction": "235937612221500/12409984377199"
+       },
+       "profit_growth_pct": {
+        "value": 18.577809741527588,
+        "fraction": "30363590799800/1634400998947"
+       },
+       "ar_growth_pct": {
+        "value": 188.35551978818123,
+        "fraction": "3943626641/20937144"
+       },
+       "inventory_growth_pct": {
+        "value": 19.603177063407266,
+        "fraction": "19027027063225/970609355906"
+       },
+       "profit_change": {
+        "value": 12145436319.92,
+        "fraction": "303635907998/25"
+       },
+       "operating_cash_flow_change": {
+        "value": 29894651891.06,
+        "fraction": "1494732594553/50"
+       },
+       "ar_change": {
+        "value": 39436266.41,
+        "fraction": "3943626641/100"
+       },
+       "inventory_change": {
+        "value": 7610810825.29,
+        "fraction": "761081082529/100"
+       },
+       "flags": [
+        "ocf_below_profit"
+       ],
+       "explanations": [
+        {
+         "code": "receivables",
+         "text": "应收账款增速快于营收，可能是回款放慢或放宽了信用条件"
+        },
+        {
+         "code": "inventory",
+         "text": "存货增速快于营收，可能是备货或销售放缓占用了现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ]
+      },
+      {
+       "year": 2024,
+       "profit": {
+        "value": 89334728025.9,
+        "fraction": "893347280259/10"
+       },
+       "operating_cash_flow": {
+        "value": 92463692168.43,
+        "fraction": "9246369216843/100"
+       },
+       "revenue": {
+        "value": 170899152276.34,
+        "fraction": "8544957613817/50"
+       },
+       "ar": {
+        "value": 18974192.75,
+        "fraction": "75896771/4"
+       },
+       "inventory": {
+        "value": 54343285157.47,
+        "fraction": "5434328515747/100"
+       },
+       "ocf_minus_profit": {
+        "value": 3128964142.53,
+        "fraction": "312896414253/100"
+       },
+       "ocf_to_profit": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "revenue_growth_pct": {
+        "value": 15.711951294790808,
+        "fraction": "116027736411000/7384680249707"
+       },
+       "profit_growth_pct": {
+        "value": 15.238682640365283,
+        "fraction": "1968875291350/129202460463"
+       },
+       "ar_growth_pct": {
+        "value": -68.57193817419797,
+        "fraction": "-413992176600/6037341041"
+       },
+       "inventory_growth_pct": {
+        "value": 17.03040503760498,
+        "fraction": "79081000959400/4643518506153"
+       },
+       "profit_change": {
+        "value": 11813251748.1,
+        "fraction": "118132517481/10"
+       },
+       "operating_cash_flow_change": {
+        "value": 25870444447.34,
+        "fraction": "1293522222367/50"
+       },
+       "ar_change": {
+        "value": -41399217.66,
+        "fraction": "-2069960883/50"
+       },
+       "inventory_change": {
+        "value": 7908100095.94,
+        "fraction": "395405004797/50"
+       },
+       "flags": [
+        "ocf_covers_profit"
+       ]
+      }
+     ],
+     "cumulative": {
+      "years": [
+       2021,
+       2022,
+       2023,
+       2024
+      ],
+      "profit": {
+       "value": 287952774218.04,
+       "fraction": "7198819355451/25"
+      },
+      "operating_cash_flow": {
+       "value": 259784211866.92,
+       "fraction": "6494605296673/25"
+      },
+      "ocf_minus_profit": {
+       "value": -28168562351.12,
+       "fraction": "-704214058778/25"
+      },
+      "ocf_to_profit": {
+       "value": 0.9021764508863854,
+       "fraction": "6494605296673/7198819355451"
+      }
+     },
+     "divergence_years": [
+      2022,
+      2023
+     ],
+     "low_base_years": [],
+     "pending_materials": [
+      "现金流量表补充资料（净利润调节为经营活动现金流量）",
+      "应收账款账龄、主要客户与坏账准备",
+      "存货构成与跌价准备",
+      "非经常性损益与公允价值变动、投资收益明细"
+     ]
+    },
+    "signals": [],
+    "reason": "逐年对照净利润与经营现金流，找出背离年份、幅度和低基数年份",
+    "digest": "fe041c198893f9b260a8db021202ee196fc299e0476461a8952da880b726476b",
+    "summary": [
+     "R1 贵州茅台 2021–2024 年累计净利润 2,879.53 亿元，累计经营现金流 2,597.84 亿元，净现比 0.9022",
+     "R1 2022 年经营现金流低于净利润、利润增加而经营现金流减少：净利润 653.76 亿元，经营现金流 366.99 亿元，现金流比利润少 286.77 亿元",
+     "R1 2023 年经营现金流低于净利润：净利润 775.21 亿元，经营现金流 665.93 亿元，现金流比利润少 109.28 亿元",
+     "R1 2022 年可能的解释：存货增加，占用了部分现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R1 2023 年可能的解释：应收账款增速快于营收，可能是回款放慢或放宽了信用条件；存货增速快于营收，可能是备货或销售放缓占用了现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R1 待查资料：现金流量表补充资料（净利润调节为经营活动现金流量）、应收账款账龄、主要客户与坏账准备、存货构成与跌价准备、非经常性损益与公允价值变动、投资收益明细"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "ocf_to_profit",
+      "ar_turnover_days",
+      "inventory_turnover_days",
+      "revenue_growth_pct",
+      "profit_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "ocf_to_profit",
+       "zh_name": "净现比",
+       "unit": "ratio",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 1.1491038616718467,
+          "fraction": "6402867614737/5572052995646"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 0.5613462646815852,
+          "fraction": "3669859583003/6537603995788"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.5877575969902614,
+          "fraction": "-10705380409767072610061409/18213937964538892483169524"
+         },
+         "prev_year": 2021,
+         "direction": "decrease"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 0.8590296640178982,
+          "fraction": "6659324772109/7752147627780"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.29768339933631294,
+          "fraction": "942920936170462777328347/3167529456707062081986915"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 1.0350251711923593,
+          "fraction": "3082123072281/2977824267530"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.17599550717446102,
+          "fraction": "406277415155929252524541/2308453333147840557998340"
+         },
+         "prev_year": 2023,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 4
+      },
+      {
+       "metric_id": "ar_turnover_days",
+       "zh_name": "应收账款周转天数",
+       "unit": "天",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻两年应收账款或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": null,
+         "reason": "缺相邻两年应收账款或当年营业收入"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 0.10047270618395272,
+          "fraction": "2967835235965/29538720998828"
+         },
+         "reason": null
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 0.08473381748134512,
+          "fraction": "724046878835/8544957613817"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.015738888702607597,
+          "fraction": "-3972607552134212446323025/252407118901351417733606476"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "inventory_turnover_days",
+       "zh_name": "存货周转天数",
+       "unit": "天",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻两年存货或当年营业成本"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 1305.7869823243952,
+          "fraction": "2635983985219055/2018693723326"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 1311.1578755308797,
+          "fraction": "3111973914368605/2373454770356"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 5.370893206484586,
+          "fraction": "12866721894980017235123325/2395639123757904965262028"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 1333.7752878726606,
+          "fraction": "919603540748375/689474118399"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 22.617412341780714,
+          "fraction": "37011939535519822906708105/1636435635351104099380044"
+         },
+         "prev_year": 2023,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "revenue_growth_pct",
+       "zh_name": "营业收入同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 16.865677382786505,
+          "fraction": "44774222320575/2654753871094"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 19.011918552854166,
+          "fraction": "235937612221500/12409984377199"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 2.146241170067658,
+          "fraction": "70708889882131664076751575/32945454065585107918785706"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 15.711951294790808,
+          "fraction": "116027736411000/7384680249707"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.299967258063357,
+          "fraction": "-302421428952866384501311500/91643766529473880197230693"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "profit_growth_pct",
+       "zh_name": "净利润同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年净利润"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 17.328460459663273,
+          "fraction": "48277550007100/2786026497823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.577809741527588,
+          "fraction": "30363590799800/1634400998947"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 1.2493492818643168,
+          "fraction": "5688892578979470586311700/4553484491134723120792381"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 15.238682640365283,
+          "fraction": "1968875291350/129202460463"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.339127101162306,
+          "fraction": "-705118896841364380098950/211168630447137472132461"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "应收账款周转天数缺失 2/4 年",
+      "metric": "ar_turnover_days"
+     }
+    ],
+    "reason": "看净现比、回款与存货周转、营收和利润增速的走势，检查背离的可能来源",
+    "digest": "0d46e797c06e1bbbe9ca4030ba6088c2f2c9dbf7d541bae135b8f7dd2696fc44",
+    "summary": [
+     "R2 贵州茅台 净现比：2021 年 1.149，2022 年 0.5613，2023 年 0.859，2024 年 1.035",
+     "R2 贵州茅台 应收账款周转天数：2021 年 无法计算，2022 年 无法计算，2023 年 0.1 天，2024 年 0.1 天",
+     "R2 贵州茅台 存货周转天数：2021 年 无法计算，2022 年 1305.8 天，2023 年 1311.2 天，2024 年 1333.8 天",
+     "R2 贵州茅台 营业收入同比增速：2021 年 无法计算，2022 年 16.87%，2023 年 19.01%，2024 年 15.71%",
+     "R2 贵州茅台 净利润同比增速：2021 年 无法计算，2022 年 17.33%，2023 年 18.58%，2024 年 15.24%"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "cross_section",
+    "args": {
+     "metric": "ocf_to_profit",
+     "year": 2024,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "ocf_to_profit",
+     "zh_name": "净现比",
+     "unit": "ratio",
+     "year": 2024,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 34,
+     "excluded": {
+      "000929": "合并净利润非正，净现比不具比值含义",
+      "600199": "合并净利润非正，净现比不具比值含义"
+     },
+     "members": [
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 17.3723822450581,
+        "fraction": "7925840362/456232211"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.52941176470588,
+        "fraction": "1675/17"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": 5.334006418907224,
+        "fraction": "18635705606/3493753877"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.58823529411765,
+        "fraction": "1625/17"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": 2.668678202137066,
+        "fraction": "2738485201/1026157893"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 92.6470588235294,
+        "fraction": "1575/17"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 2.0380667198292985,
+        "fraction": "6632042717/3254085184"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 89.70588235294117,
+        "fraction": "1525/17"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 1.925236284235987,
+        "fraction": "25489661855/13239757667"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 86.76470588235294,
+        "fraction": "1475/17"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 1.873827763976719,
+        "fraction": "38720771224/20663996963"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 83.82352941176471,
+        "fraction": "1425/17"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 1.6685170761486703,
+        "fraction": "32945906425/19745621364"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 80.88235294117646,
+        "fraction": "1375/17"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 1.4665471128870853,
+        "fraction": "27899195205/19023729248"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 77.94117647058823,
+        "fraction": "1325/17"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 1.4211055739955893,
+        "fraction": "1918176836365/1349777857089"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 75.0,
+        "fraction": "75/1"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 1.286907813755728,
+        "fraction": "106913526739/83077844113"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 72.05882352941177,
+        "fraction": "1225/17"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 1.265372387255532,
+        "fraction": "397741067/314327285"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 69.11764705882354,
+        "fraction": "1175/17"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 1.1475773379531717,
+        "fraction": "2577330566/2245888343"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 66.17647058823529,
+        "fraction": "1125/17"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 1.1301097053717848,
+        "fraction": "254204672549/224938049236"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 63.23529411764706,
+        "fraction": "1075/17"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": 1.0867534000767654,
+        "fraction": "994787287/915375362"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 60.294117647058826,
+        "fraction": "1025/17"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 1.0498456329085142,
+        "fraction": "26497895059/25239801194"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 57.35294117647059,
+        "fraction": "975/17"
+       }
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.411764705882355,
+        "fraction": "925/17"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 1.0224831848674691,
+        "fraction": "1696987759639/1659673024216"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.470588235294116,
+        "fraction": "875/17"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 0.9934080906907938,
+        "fraction": "1217232333721/1225309462574"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.529411764705884,
+        "fraction": "825/17"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 0.9463186148243719,
+        "fraction": "63040437397/66616503585"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.588235294117645,
+        "fraction": "775/17"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 0.9393607204777845,
+        "fraction": "67289304905/71633083477"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 42.64705882352941,
+        "fraction": "725/17"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 0.881575259754432,
+        "fraction": "48641642402/55175825165"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 39.705882352941174,
+        "fraction": "675/17"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 0.8402046540714194,
+        "fraction": "95557183001/113730842287"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 36.76470588235294,
+        "fraction": "625/17"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 0.8309143484498562,
+        "fraction": "143081686796/172197877029"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 33.8235294117647,
+        "fraction": "575/17"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 0.8284518419660617,
+        "fraction": "472765287385/570661157881"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 30.88235294117647,
+        "fraction": "525/17"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 0.7350704723388903,
+        "fraction": "190708526782/259442507839"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 27.941176470588236,
+        "fraction": "475/17"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 0.7019477908090171,
+        "fraction": "28842724853/41089558555"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 25.0,
+        "fraction": "25/1"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 0.6943286451282255,
+        "fraction": "115717780932/166661395499"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 22.058823529411764,
+        "fraction": "375/17"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 0.6803097495698904,
+        "fraction": "53547077851/78709849278"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 19.11764705882353,
+        "fraction": "325/17"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 0.5545135897448953,
+        "fraction": "10623125603/19157556820"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 16.176470588235293,
+        "fraction": "275/17"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 0.44261743877606896,
+        "fraction": "373316301/843428813"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 13.235294117647058,
+        "fraction": "225/17"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": 0.44238269829314214,
+        "fraction": "11167210645/25243325944"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 10.294117647058824,
+        "fraction": "175/17"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 0.3042220274314844,
+        "fraction": "8747304152/28753026945"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 7.352941176470588,
+        "fraction": "125/17"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": -2.078513264983956,
+        "fraction": "-70755548803/34041422778"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.411764705882353,
+        "fraction": "75/17"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": -28.88578931431318,
+        "fraction": "-36087852574/1249328941"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.4705882352941178,
+        "fraction": "25/17"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 0.7102284611914854,
+       "fraction": "30285215784464492588011/42641512470026548050580"
+      },
+      "median": {
+       "value": 1.0079456377791316,
+       "fraction": "2049771414119075402319261/2033613061350672247691984"
+      },
+      "q3": {
+       "value": 1.387556133935624,
+       "fraction": "103730583265615310151751/74757756265612755978038"
+      },
+      "min": {
+       "value": -28.88578931431318,
+       "fraction": "-36087852574/1249328941"
+      },
+      "max": {
+       "value": 17.3723822450581,
+       "fraction": "7925840362/456232211"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 1.0350251711923593,
+       "fraction": "3082123072281/2977824267530"
+      },
+      "rank": 16,
+      "tie_count": 1,
+      "percentile": {
+       "value": 54.411764705882355,
+       "fraction": "925/17"
+      },
+      "diff_vs_median": {
+       "value": 0.027079533413227743,
+       "fraction": "81993338313917838724454043460200087/3027871162428003269228240493926239760"
+      }
+     }
+    },
+    "signals": [],
+    "reason": "同行参照：净现比在同业中的位置",
+    "digest": "23d71268dbdd17a1b7d0e056b2a7ce582892502f80303681f450293cf6af908b",
+    "summary": [
+     "R3 2024 年净现比（酒、饮料和精制茶制造业，有效 34 家）：中位数 1.008，四分位 0.7102–1.388",
+     "R3 贵州茅台为 1.035，从高到低排第 16/34，比中位数高 0.02708"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ar_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "ar_turnover_days",
+     "zh_name": "应收账款周转天数",
+     "unit": "天",
+     "start_year": 2022,
+     "end_year": 2024,
+     "start": null,
+     "end": {
+      "value": 0.08473381748134512,
+      "fraction": "724046878835/8544957613817"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": null,
+       "reason": "缺相邻两年应收账款或当年营业收入"
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 0.10047270618395272,
+        "fraction": "2967835235965/29538720998828"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 0.08473381748134512,
+        "fraction": "724046878835/8544957613817"
+       },
+       "reason": null
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "2022 年无法计算，区间变化不可得"
+     }
+    ],
+    "reason": "检验假设 H1：贵州茅台应收账款周转天数 2022→2024 年上升",
+    "digest": "1b379671f93827a3a191a1ee11e6e1c3a407fef8cbb925c91dd5d4937b020e7d",
+    "summary": [
+     "R4 贵州茅台 应收账款周转天数区间变化不可得"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "ocf_to_profit",
+     "zh_name": "净现比",
+     "unit": "ratio",
+     "start_year": 2021,
+     "end_year": 2024,
+     "start": {
+      "value": 1.1491038616718467,
+      "fraction": "6402867614737/5572052995646"
+     },
+     "end": {
+      "value": 1.0350251711923593,
+      "fraction": "3082123072281/2977824267530"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 1.1491038616718467,
+        "fraction": "6402867614737/5572052995646"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 0.5613462646815852,
+        "fraction": "3669859583003/6537603995788"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 0.8590296640178982,
+        "fraction": "6659324772109/7752147627780"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -0.11407869047948743,
+      "fraction": "-473215366773191555575271/4148148657599473057293595"
+     },
+     "change_unit": "ratio",
+     "change_rate_pct": {
+      "value": -9.927622235427249,
+      "fraction": "-1720783151902514747546440/173332859681325138714451"
+     },
+     "cagr_pct_approx": -3.425187,
+     "yearly_directions": [
+      "decrease",
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H1：贵州茅台净现比 2021→2024 年上升",
+    "digest": "8e556781af3dcfafdf13514541a8262b6e327aeca40eb0b3d43fe91ff8bf2682",
+    "summary": [
+     "R5 贵州茅台 净现比 2021→2024：1.149 → 1.035，变化 -0.1141，有升有降，年复合增速约 -3.43%"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "inventory_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "inventory_turnover_days",
+     "zh_name": "存货周转天数",
+     "unit": "天",
+     "start_year": 2022,
+     "end_year": 2024,
+     "start": {
+      "value": 1305.7869823243952,
+      "fraction": "2635983985219055/2018693723326"
+     },
+     "end": {
+      "value": 1333.7752878726606,
+      "fraction": "919603540748375/689474118399"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 1305.7869823243952,
+        "fraction": "2635983985219055/2018693723326"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 1311.1578755308797,
+        "fraction": "3111973914368605/2373454770356"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 1333.7752878726606,
+        "fraction": "919603540748375/689474118399"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 27.9883055482653,
+      "fraction": "38955161334319496213202305/1391837075207788672075074"
+     },
+     "change_unit": "天",
+     "change_rate_pct": {
+      "value": 2.143405159273689,
+      "fraction": "10672646940909451017315700/4979295162528193405536693"
+     },
+     "cagr_pct_approx": 1.066021,
+     "yearly_directions": [
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：贵州茅台存货周转天数 2022→2024 年上升",
+    "digest": "92ac9c2d5a4aecee50309e38eaeeaa816b3338e602a600d2b11abb908952ea7c",
+    "summary": [
+     "R6 贵州茅台 存货周转天数 2022→2024：1305.8 天 → 1333.8 天，变化 28.0 天，持续上升，年复合增速约 1.07%"
+    ]
+   }
+  ],
+  "limitations": [
+   "数据缺失较多：应收账款周转天数缺失 2/4 年",
+   "数据缺失较多：2022 年无法计算，区间变化不可得",
+   "假设 H1“回款放慢占用了现金”证据不足：缺少证据：贵州茅台应收账款周转天数 2022→2024 年上升（应收账款周转天数在起止年份无法计算）；下一步：查阅应收账款账龄与主要客户回款情况",
+   "假设 H3“非经常性收益抬高了账面利润”超出数据范围：需要非经常性损益明细，当前样本没有这类数据；下一步：查阅年报中的非经常性损益表"
+  ],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "rule",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "简单说：数据支持的解释：存货积压占用了现金；非经常性收益抬高了账面利润需要财报以外的证据才能判断。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "贵州茅台 2021–2024 年累计净利润 2,879.53 亿元，累计经营现金流 2,597.84 亿元，累计净现比 0.9022。",
+     "refs": [
+      "R1:cumulative.profit",
+      "R1:cumulative.operating_cash_flow",
+      "R1:cumulative.ocf_to_profit"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "贵州茅台 2022 年净利润 653.76 亿元，经营现金流 366.99 亿元，经营现金流低于净利润 286.77 亿元。",
+     "refs": [
+      "R1:rows[1].profit",
+      "R1:rows[1].operating_cash_flow",
+      "R1:rows[1].ocf_minus_profit"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "贵州茅台 2023 年净利润 775.21 亿元，经营现金流 665.93 亿元，经营现金流低于净利润 109.28 亿元。",
+     "refs": [
+      "R1:rows[2].profit",
+      "R1:rows[2].operating_cash_flow",
+      "R1:rows[2].ocf_minus_profit"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "贵州茅台净现比从 2021 年的 1.149下降到 2024 年的 1.035。",
+     "refs": [
+      "R2:metrics[0].points[0].value",
+      "R2:metrics[0].points[3].value"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "贵州茅台应收账款周转天数从 2023 年的 0.1 天下降到 2024 年的 0.1 天。",
+     "refs": [
+      "R2:metrics[1].points[2].value",
+      "R2:metrics[1].points[3].value"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "贵州茅台存货周转天数从 2022 年的 1305.8 天上升到 2024 年的 1333.8 天。",
+     "refs": [
+      "R2:metrics[2].points[1].value",
+      "R2:metrics[2].points[3].value"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "贵州茅台营业收入同比增速从 2022 年的 16.87%下降到 2024 年的 15.71%。",
+     "refs": [
+      "R2:metrics[3].points[1].value",
+      "R2:metrics[3].points[3].value"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "贵州茅台净利润同比增速从 2022 年的 17.33%下降到 2024 年的 15.24%。",
+     "refs": [
+      "R2:metrics[4].points[1].value",
+      "R2:metrics[4].points[3].value"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "贵州茅台 2024 年净现比为 1.035，高于同业中位数 1.008，在 34 家中排第 16 位（从高到低）。",
+     "refs": [
+      "R3:target.value",
+      "R3:stats.median",
+      "R3:n",
+      "R3:target.rank"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "贵州茅台净现比从 2021 年的 1.149下降到 2024 年的 1.035。",
+     "refs": [
+      "R5:start",
+      "R5:end",
+      "R5:change"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "贵州茅台存货周转天数从 2022 年的 1305.8 天上升到 2024 年的 1333.8 天。",
+     "refs": [
+      "R6:start",
+      "R6:end",
+      "R6:change"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "2022、2023 年利润没有完全变成现金，需要结合应收账款、存货和现金流量表补充资料进一步核实。"
+    },
+    {
+     "id": "I2",
+     "text": "贵州茅台的净现比处于同业中间一半。"
+    },
+    {
+     "id": "I3",
+     "text": "区间内逐年上升，走势方向一致。"
+    },
+    {
+     "id": "I4",
+     "text": "假设“存货积压占用了现金”得到数据支持，检查过的反证都不成立。"
+    }
+   ],
+   "plain": {},
+   "answers": [],
+   "dropped": 0
+  },
+  "export": {
+   "sha256": "302049eaf0fd1e29c72f650bc3095695356a7e1f38551faef0d50b8b54f3ac03",
+   "replay_ok": true
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 200,
+  "seconds": 120.9,
+  "run_id": "RR_5a3d5f082deb",
+  "status": "done",
+  "snapshot": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73-e4628a6d88889e7b",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "哪些年份现金流与利润背离，幅度多大，利润增速是否受低基数影响"
+   },
+   {
+    "id": "Q2",
+    "text": "背离可能来自应收、存货还是其他因素（给出可替代解释与待查资料）"
+   },
+   {
+    "id": "Q3",
+    "text": "与同行或所比较公司相比，利润的现金含量处于什么水平"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "cash_quality",
+    "args": {
+     "company": "600519",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "ocf_to_profit",
+      "ar_turnover_days",
+      "inventory_turnover_days",
+      "revenue_growth_pct",
+      "profit_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "ocf_to_profit",
+     "year": 2024,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ar_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "inventory_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "600519",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2024
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2021
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "cash_quality",
+    "args": {
+     "company": "600519",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "start_year": 2021,
+     "end_year": 2024,
+     "rows": [
+      {
+       "year": 2021,
+       "profit": {
+        "value": 55720529956.46,
+        "fraction": "2786026497823/50"
+       },
+       "operating_cash_flow": {
+        "value": 64028676147.37,
+        "fraction": "6402867614737/100"
+       },
+       "revenue": {
+        "value": 106190154843.76,
+        "fraction": "2654753871094/25"
+       },
+       "ar": null,
+       "inventory": {
+        "value": 33394365084.83,
+        "fraction": "3339436508483/100"
+       },
+       "ocf_minus_profit": {
+        "value": 8308146190.91,
+        "fraction": "830814619091/100"
+       },
+       "ocf_to_profit": {
+        "value": 1.1491038616718467,
+        "fraction": "6402867614737/5572052995646"
+       },
+       "revenue_growth_pct": null,
+       "profit_growth_pct": null,
+       "ar_growth_pct": null,
+       "inventory_growth_pct": null,
+       "profit_change": null,
+       "operating_cash_flow_change": null,
+       "ar_change": null,
+       "inventory_change": null,
+       "flags": [
+        "ocf_covers_profit"
+       ]
+      },
+      {
+       "year": 2022,
+       "profit": {
+        "value": 65376039957.88,
+        "fraction": "1634400998947/25"
+       },
+       "operating_cash_flow": {
+        "value": 36698595830.03,
+        "fraction": "3669859583003/100"
+       },
+       "revenue": {
+        "value": 124099843771.99,
+        "fraction": "12409984377199/100"
+       },
+       "ar": {
+        "value": 20937144.0,
+        "fraction": "20937144/1"
+       },
+       "inventory": {
+        "value": 38824374236.24,
+        "fraction": "970609355906/25"
+       },
+       "ocf_minus_profit": {
+        "value": -28677444127.85,
+        "fraction": "-573548882557/20"
+       },
+       "ocf_to_profit": {
+        "value": 0.5613462646815852,
+        "fraction": "3669859583003/6537603995788"
+       },
+       "revenue_growth_pct": {
+        "value": 16.865677382786505,
+        "fraction": "44774222320575/2654753871094"
+       },
+       "profit_growth_pct": {
+        "value": 17.328460459663273,
+        "fraction": "48277550007100/2786026497823"
+       },
+       "ar_growth_pct": null,
+       "inventory_growth_pct": {
+        "value": 16.260255697679607,
+        "fraction": "54300091514100/3339436508483"
+       },
+       "profit_change": {
+        "value": 9655510001.42,
+        "fraction": "482775500071/50"
+       },
+       "operating_cash_flow_change": {
+        "value": -27330080317.34,
+        "fraction": "-1366504015867/50"
+       },
+       "ar_change": null,
+       "inventory_change": {
+        "value": 5430009151.41,
+        "fraction": "543000915141/100"
+       },
+       "flags": [
+        "ocf_below_profit",
+        "profit_up_cash_down"
+       ],
+       "explanations": [
+        {
+         "code": "inventory",
+         "text": "存货增加，占用了部分现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ]
+      },
+      {
+       "year": 2023,
+       "profit": {
+        "value": 77521476277.8,
+        "fraction": "387607381389/5"
+       },
+       "operating_cash_flow": {
+        "value": 66593247721.09,
+        "fraction": "6659324772109/100"
+       },
+       "revenue": {
+        "value": 147693604994.14,
+        "fraction": "7384680249707/50"
+       },
+       "ar": {
+        "value": 60373410.41,
+        "fraction": "6037341041/100"
+       },
+       "inventory": {
+        "value": 46435185061.53,
+        "fraction": "4643518506153/100"
+       },
+       "ocf_minus_profit": {
+        "value": -10928228556.71,
+        "fraction": "-1092822855671/100"
+       },
+       "ocf_to_profit": {
+        "value": 0.8590296640178982,
+        "fraction": "6659324772109/7752147627780"
+       },
+       "revenue_growth_pct": {
+        "value": 19.011918552854166,
+        "fraction": "235937612221500/12409984377199"
+       },
+       "profit_growth_pct": {
+        "value": 18.577809741527588,
+        "fraction": "30363590799800/1634400998947"
+       },
+       "ar_growth_pct": {
+        "value": 188.35551978818123,
+        "fraction": "3943626641/20937144"
+       },
+       "inventory_growth_pct": {
+        "value": 19.603177063407266,
+        "fraction": "19027027063225/970609355906"
+       },
+       "profit_change": {
+        "value": 12145436319.92,
+        "fraction": "303635907998/25"
+       },
+       "operating_cash_flow_change": {
+        "value": 29894651891.06,
+        "fraction": "1494732594553/50"
+       },
+       "ar_change": {
+        "value": 39436266.41,
+        "fraction": "3943626641/100"
+       },
+       "inventory_change": {
+        "value": 7610810825.29,
+        "fraction": "761081082529/100"
+       },
+       "flags": [
+        "ocf_below_profit"
+       ],
+       "explanations": [
+        {
+         "code": "receivables",
+         "text": "应收账款增速快于营收，可能是回款放慢或放宽了信用条件"
+        },
+        {
+         "code": "inventory",
+         "text": "存货增速快于营收，可能是备货或销售放缓占用了现金"
+        },
+        {
+         "code": "other",
+         "text": "预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分"
+        }
+       ]
+      },
+      {
+       "year": 2024,
+       "profit": {
+        "value": 89334728025.9,
+        "fraction": "893347280259/10"
+       },
+       "operating_cash_flow": {
+        "value": 92463692168.43,
+        "fraction": "9246369216843/100"
+       },
+       "revenue": {
+        "value": 170899152276.34,
+        "fraction": "8544957613817/50"
+       },
+       "ar": {
+        "value": 18974192.75,
+        "fraction": "75896771/4"
+       },
+       "inventory": {
+        "value": 54343285157.47,
+        "fraction": "5434328515747/100"
+       },
+       "ocf_minus_profit": {
+        "value": 3128964142.53,
+        "fraction": "312896414253/100"
+       },
+       "ocf_to_profit": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "revenue_growth_pct": {
+        "value": 15.711951294790808,
+        "fraction": "116027736411000/7384680249707"
+       },
+       "profit_growth_pct": {
+        "value": 15.238682640365283,
+        "fraction": "1968875291350/129202460463"
+       },
+       "ar_growth_pct": {
+        "value": -68.57193817419797,
+        "fraction": "-413992176600/6037341041"
+       },
+       "inventory_growth_pct": {
+        "value": 17.03040503760498,
+        "fraction": "79081000959400/4643518506153"
+       },
+       "profit_change": {
+        "value": 11813251748.1,
+        "fraction": "118132517481/10"
+       },
+       "operating_cash_flow_change": {
+        "value": 25870444447.34,
+        "fraction": "1293522222367/50"
+       },
+       "ar_change": {
+        "value": -41399217.66,
+        "fraction": "-2069960883/50"
+       },
+       "inventory_change": {
+        "value": 7908100095.94,
+        "fraction": "395405004797/50"
+       },
+       "flags": [
+        "ocf_covers_profit"
+       ]
+      }
+     ],
+     "cumulative": {
+      "years": [
+       2021,
+       2022,
+       2023,
+       2024
+      ],
+      "profit": {
+       "value": 287952774218.04,
+       "fraction": "7198819355451/25"
+      },
+      "operating_cash_flow": {
+       "value": 259784211866.92,
+       "fraction": "6494605296673/25"
+      },
+      "ocf_minus_profit": {
+       "value": -28168562351.12,
+       "fraction": "-704214058778/25"
+      },
+      "ocf_to_profit": {
+       "value": 0.9021764508863854,
+       "fraction": "6494605296673/7198819355451"
+      }
+     },
+     "divergence_years": [
+      2022,
+      2023
+     ],
+     "low_base_years": [],
+     "pending_materials": [
+      "现金流量表补充资料（净利润调节为经营活动现金流量）",
+      "应收账款账龄、主要客户与坏账准备",
+      "存货构成与跌价准备",
+      "非经常性损益与公允价值变动、投资收益明细"
+     ]
+    },
+    "signals": [],
+    "reason": "逐年对照净利润与经营现金流，找出背离年份、幅度和低基数年份",
+    "digest": "fe041c198893f9b260a8db021202ee196fc299e0476461a8952da880b726476b",
+    "summary": [
+     "R1 贵州茅台 2021–2024 年累计净利润 2,879.53 亿元，累计经营现金流 2,597.84 亿元，净现比 0.9022",
+     "R1 2022 年经营现金流低于净利润、利润增加而经营现金流减少：净利润 653.76 亿元，经营现金流 366.99 亿元，现金流比利润少 286.77 亿元",
+     "R1 2023 年经营现金流低于净利润：净利润 775.21 亿元，经营现金流 665.93 亿元，现金流比利润少 109.28 亿元",
+     "R1 2022 年可能的解释：存货增加，占用了部分现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R1 2023 年可能的解释：应收账款增速快于营收，可能是回款放慢或放宽了信用条件；存货增速快于营收，可能是备货或销售放缓占用了现金；预付款、应付款等其他营运资本变化，或公允价值变动、投资收益等非现金收益也会造成差异，现有字段无法区分",
+     "R1 待查资料：现金流量表补充资料（净利润调节为经营活动现金流量）、应收账款账龄、主要客户与坏账准备、存货构成与跌价准备、非经常性损益与公允价值变动、投资收益明细"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "series",
+    "args": {
+     "company": "600519",
+     "metrics": [
+      "ocf_to_profit",
+      "ar_turnover_days",
+      "inventory_turnover_days",
+      "revenue_growth_pct",
+      "profit_growth_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "ocf_to_profit",
+       "zh_name": "净现比",
+       "unit": "ratio",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 1.1491038616718467,
+          "fraction": "6402867614737/5572052995646"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 0.5613462646815852,
+          "fraction": "3669859583003/6537603995788"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.5877575969902614,
+          "fraction": "-10705380409767072610061409/18213937964538892483169524"
+         },
+         "prev_year": 2021,
+         "direction": "decrease"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 0.8590296640178982,
+          "fraction": "6659324772109/7752147627780"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.29768339933631294,
+          "fraction": "942920936170462777328347/3167529456707062081986915"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 1.0350251711923593,
+          "fraction": "3082123072281/2977824267530"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.17599550717446102,
+          "fraction": "406277415155929252524541/2308453333147840557998340"
+         },
+         "prev_year": 2023,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 4
+      },
+      {
+       "metric_id": "ar_turnover_days",
+       "zh_name": "应收账款周转天数",
+       "unit": "天",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻两年应收账款或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": null,
+         "reason": "缺相邻两年应收账款或当年营业收入"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 0.10047270618395272,
+          "fraction": "2967835235965/29538720998828"
+         },
+         "reason": null
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 0.08473381748134512,
+          "fraction": "724046878835/8544957613817"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.015738888702607597,
+          "fraction": "-3972607552134212446323025/252407118901351417733606476"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 2
+      },
+      {
+       "metric_id": "inventory_turnover_days",
+       "zh_name": "存货周转天数",
+       "unit": "天",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺相邻两年存货或当年营业成本"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 1305.7869823243952,
+          "fraction": "2635983985219055/2018693723326"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 1311.1578755308797,
+          "fraction": "3111973914368605/2373454770356"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 5.370893206484586,
+          "fraction": "12866721894980017235123325/2395639123757904965262028"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 1333.7752878726606,
+          "fraction": "919603540748375/689474118399"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 22.617412341780714,
+          "fraction": "37011939535519822906708105/1636435635351104099380044"
+         },
+         "prev_year": 2023,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "revenue_growth_pct",
+       "zh_name": "营业收入同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年营业收入"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 16.865677382786505,
+          "fraction": "44774222320575/2654753871094"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 19.011918552854166,
+          "fraction": "235937612221500/12409984377199"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 2.146241170067658,
+          "fraction": "70708889882131664076751575/32945454065585107918785706"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 15.711951294790808,
+          "fraction": "116027736411000/7384680249707"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.299967258063357,
+          "fraction": "-302421428952866384501311500/91643766529473880197230693"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      },
+      {
+       "metric_id": "profit_growth_pct",
+       "zh_name": "净利润同比增速",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": null,
+         "reason": "缺上年或当年净利润"
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 17.328460459663273,
+          "fraction": "48277550007100/2786026497823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.577809741527588,
+          "fraction": "30363590799800/1634400998947"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 1.2493492818643168,
+          "fraction": "5688892578979470586311700/4553484491134723120792381"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 15.238682640365283,
+          "fraction": "1968875291350/129202460463"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.339127101162306,
+          "fraction": "-705118896841364380098950/211168630447137472132461"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 3
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "应收账款周转天数缺失 2/4 年",
+      "metric": "ar_turnover_days"
+     }
+    ],
+    "reason": "看净现比、回款与存货周转、营收和利润增速的走势，检查背离的可能来源",
+    "digest": "0d46e797c06e1bbbe9ca4030ba6088c2f2c9dbf7d541bae135b8f7dd2696fc44",
+    "summary": [
+     "R2 贵州茅台 净现比：2021 年 1.149，2022 年 0.5613，2023 年 0.859，2024 年 1.035",
+     "R2 贵州茅台 应收账款周转天数：2021 年 无法计算，2022 年 无法计算，2023 年 0.1 天，2024 年 0.1 天",
+     "R2 贵州茅台 存货周转天数：2021 年 无法计算，2022 年 1305.8 天，2023 年 1311.2 天，2024 年 1333.8 天",
+     "R2 贵州茅台 营业收入同比增速：2021 年 无法计算，2022 年 16.87%，2023 年 19.01%，2024 年 15.71%",
+     "R2 贵州茅台 净利润同比增速：2021 年 无法计算，2022 年 17.33%，2023 年 18.58%，2024 年 15.24%"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "cross_section",
+    "args": {
+     "metric": "ocf_to_profit",
+     "year": 2024,
+     "peers": "酒、饮料和精制茶制造业",
+     "target": "600519"
+    },
+    "output": {
+     "metric_id": "ocf_to_profit",
+     "zh_name": "净现比",
+     "unit": "ratio",
+     "year": 2024,
+     "basis": "酒、饮料和精制茶制造业",
+     "order": "desc",
+     "order_default": true,
+     "n": 34,
+     "excluded": {
+      "000929": "合并净利润非正，净现比不具比值含义",
+      "600199": "合并净利润非正，净现比不具比值含义"
+     },
+     "members": [
+      {
+       "code": "600616",
+       "name": "金枫酒业",
+       "value": {
+        "value": 17.3723822450581,
+        "fraction": "7925840362/456232211"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 98.52941176470588,
+        "fraction": "1675/17"
+       }
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉",
+       "value": {
+        "value": 5.334006418907224,
+        "fraction": "18635705606/3493753877"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 95.58823529411765,
+        "fraction": "1625/17"
+       }
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份",
+       "value": {
+        "value": 2.668678202137066,
+        "fraction": "2738485201/1026157893"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 92.6470588235294,
+        "fraction": "1575/17"
+       }
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒",
+       "value": {
+        "value": 2.0380667198292985,
+        "fraction": "6632042717/3254085184"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 89.70588235294117,
+        "fraction": "1525/17"
+       }
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒",
+       "value": {
+        "value": 1.925236284235987,
+        "fraction": "25489661855/13239757667"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 86.76470588235294,
+        "fraction": "1475/17"
+       }
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山",
+       "value": {
+        "value": 1.873827763976719,
+        "fraction": "38720771224/20663996963"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 83.82352941176471,
+        "fraction": "1425/17"
+       }
+      },
+      {
+       "code": "601579",
+       "name": "会稽山",
+       "value": {
+        "value": 1.6685170761486703,
+        "fraction": "32945906425/19745621364"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 80.88235294117646,
+        "fraction": "1375/17"
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "value": {
+        "value": 1.4665471128870853,
+        "fraction": "27899195205/19023729248"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 77.94117647058823,
+        "fraction": "1325/17"
+       }
+      },
+      {
+       "code": "000568",
+       "name": "泸州老窖",
+       "value": {
+        "value": 1.4211055739955893,
+        "fraction": "1918176836365/1349777857089"
+       },
+       "rank": 9,
+       "tie_count": 1,
+       "percentile": {
+        "value": 75.0,
+        "fraction": "75/1"
+       }
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒",
+       "value": {
+        "value": 1.286907813755728,
+        "fraction": "106913526739/83077844113"
+       },
+       "rank": 10,
+       "tie_count": 1,
+       "percentile": {
+        "value": 72.05882352941177,
+        "fraction": "1225/17"
+       }
+      },
+      {
+       "code": "000869",
+       "name": "张裕A",
+       "value": {
+        "value": 1.265372387255532,
+        "fraction": "397741067/314327285"
+       },
+       "rank": 11,
+       "tie_count": 1,
+       "percentile": {
+        "value": 69.11764705882354,
+        "fraction": "1175/17"
+       }
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒",
+       "value": {
+        "value": 1.1475773379531717,
+        "fraction": "2577330566/2245888343"
+       },
+       "rank": 12,
+       "tie_count": 1,
+       "percentile": {
+        "value": 66.17647058823529,
+        "fraction": "1125/17"
+       }
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒",
+       "value": {
+        "value": 1.1301097053717848,
+        "fraction": "254204672549/224938049236"
+       },
+       "rank": 13,
+       "tie_count": 1,
+       "percentile": {
+        "value": 63.23529411764706,
+        "fraction": "1075/17"
+       }
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业",
+       "value": {
+        "value": 1.0867534000767654,
+        "fraction": "994787287/915375362"
+       },
+       "rank": 14,
+       "tie_count": 1,
+       "percentile": {
+        "value": 60.294117647058826,
+        "fraction": "1025/17"
+       }
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘",
+       "value": {
+        "value": 1.0498456329085142,
+        "fraction": "26497895059/25239801194"
+       },
+       "rank": 15,
+       "tie_count": 1,
+       "percentile": {
+        "value": 57.35294117647059,
+        "fraction": "975/17"
+       }
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "value": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "rank": 16,
+       "tie_count": 1,
+       "percentile": {
+        "value": 54.411764705882355,
+        "fraction": "925/17"
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "value": {
+        "value": 1.0224831848674691,
+        "fraction": "1696987759639/1659673024216"
+       },
+       "rank": 17,
+       "tie_count": 1,
+       "percentile": {
+        "value": 51.470588235294116,
+        "fraction": "875/17"
+       }
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒",
+       "value": {
+        "value": 0.9934080906907938,
+        "fraction": "1217232333721/1225309462574"
+       },
+       "rank": 18,
+       "tie_count": 1,
+       "percentile": {
+        "value": 48.529411764705884,
+        "fraction": "825/17"
+       }
+      },
+      {
+       "code": "000848",
+       "name": "承德露露",
+       "value": {
+        "value": 0.9463186148243719,
+        "fraction": "63040437397/66616503585"
+       },
+       "rank": 19,
+       "tie_count": 1,
+       "percentile": {
+        "value": 45.588235294117645,
+        "fraction": "775/17"
+       }
+      },
+      {
+       "code": "002568",
+       "name": "百润股份",
+       "value": {
+        "value": 0.9393607204777845,
+        "fraction": "67289304905/71633083477"
+       },
+       "rank": 20,
+       "tie_count": 1,
+       "percentile": {
+        "value": 42.64705882352941,
+        "fraction": "725/17"
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "value": {
+        "value": 0.881575259754432,
+        "fraction": "48641642402/55175825165"
+       },
+       "rank": 21,
+       "tie_count": 1,
+       "percentile": {
+        "value": 39.705882352941174,
+        "fraction": "675/17"
+       }
+      },
+      {
+       "code": "603369",
+       "name": "今世缘",
+       "value": {
+        "value": 0.8402046540714194,
+        "fraction": "95557183001/113730842287"
+       },
+       "rank": 22,
+       "tie_count": 1,
+       "percentile": {
+        "value": 36.76470588235294,
+        "fraction": "625/17"
+       }
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品",
+       "value": {
+        "value": 0.8309143484498562,
+        "fraction": "143081686796/172197877029"
+       },
+       "rank": 23,
+       "tie_count": 1,
+       "percentile": {
+        "value": 33.8235294117647,
+        "fraction": "575/17"
+       }
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒",
+       "value": {
+        "value": 0.8284518419660617,
+        "fraction": "472765287385/570661157881"
+       },
+       "rank": 24,
+       "tie_count": 1,
+       "percentile": {
+        "value": 30.88235294117647,
+        "fraction": "525/17"
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "value": {
+        "value": 0.7350704723388903,
+        "fraction": "190708526782/259442507839"
+       },
+       "rank": 25,
+       "tie_count": 1,
+       "percentile": {
+        "value": 27.941176470588236,
+        "fraction": "475/17"
+       }
+      },
+      {
+       "code": "600300",
+       "name": "维维股份",
+       "value": {
+        "value": 0.7019477908090171,
+        "fraction": "28842724853/41089558555"
+       },
+       "rank": 26,
+       "tie_count": 1,
+       "percentile": {
+        "value": 25.0,
+        "fraction": "25/1"
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "value": {
+        "value": 0.6943286451282255,
+        "fraction": "115717780932/166661395499"
+       },
+       "rank": 27,
+       "tie_count": 1,
+       "percentile": {
+        "value": 22.058823529411764,
+        "fraction": "375/17"
+       }
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒",
+       "value": {
+        "value": 0.6803097495698904,
+        "fraction": "53547077851/78709849278"
+       },
+       "rank": 28,
+       "tie_count": 1,
+       "percentile": {
+        "value": 19.11764705882353,
+        "fraction": "325/17"
+       }
+      },
+      {
+       "code": "600779",
+       "name": "水井坊",
+       "value": {
+        "value": 0.5545135897448953,
+        "fraction": "10623125603/19157556820"
+       },
+       "rank": 29,
+       "tie_count": 1,
+       "percentile": {
+        "value": 16.176470588235293,
+        "fraction": "275/17"
+       }
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒",
+       "value": {
+        "value": 0.44261743877606896,
+        "fraction": "373316301/843428813"
+       },
+       "rank": 30,
+       "tie_count": 1,
+       "percentile": {
+        "value": 13.235294117647058,
+        "fraction": "225/17"
+       }
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业",
+       "value": {
+        "value": 0.44238269829314214,
+        "fraction": "11167210645/25243325944"
+       },
+       "rank": 31,
+       "tie_count": 1,
+       "percentile": {
+        "value": 10.294117647058824,
+        "fraction": "175/17"
+       }
+      },
+      {
+       "code": "600197",
+       "name": "伊力特",
+       "value": {
+        "value": 0.3042220274314844,
+        "fraction": "8747304152/28753026945"
+       },
+       "rank": 32,
+       "tie_count": 1,
+       "percentile": {
+        "value": 7.352941176470588,
+        "fraction": "125/17"
+       }
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业",
+       "value": {
+        "value": -2.078513264983956,
+        "fraction": "-70755548803/34041422778"
+       },
+       "rank": 33,
+       "tie_count": 1,
+       "percentile": {
+        "value": 4.411764705882353,
+        "fraction": "75/17"
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "value": {
+        "value": -28.88578931431318,
+        "fraction": "-36087852574/1249328941"
+       },
+       "rank": 34,
+       "tie_count": 1,
+       "percentile": {
+        "value": 1.4705882352941178,
+        "fraction": "25/17"
+       }
+      }
+     ],
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "stats": {
+      "q1": {
+       "value": 0.7102284611914854,
+       "fraction": "30285215784464492588011/42641512470026548050580"
+      },
+      "median": {
+       "value": 1.0079456377791316,
+       "fraction": "2049771414119075402319261/2033613061350672247691984"
+      },
+      "q3": {
+       "value": 1.387556133935624,
+       "fraction": "103730583265615310151751/74757756265612755978038"
+      },
+      "min": {
+       "value": -28.88578931431318,
+       "fraction": "-36087852574/1249328941"
+      },
+      "max": {
+       "value": 17.3723822450581,
+       "fraction": "7925840362/456232211"
+      }
+     },
+     "target": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "available": true,
+      "value": {
+       "value": 1.0350251711923593,
+       "fraction": "3082123072281/2977824267530"
+      },
+      "rank": 16,
+      "tie_count": 1,
+      "percentile": {
+       "value": 54.411764705882355,
+       "fraction": "925/17"
+      },
+      "diff_vs_median": {
+       "value": 0.027079533413227743,
+       "fraction": "81993338313917838724454043460200087/3027871162428003269228240493926239760"
+      }
+     }
+    },
+    "signals": [],
+    "reason": "同行参照：净现比在同业中的位置",
+    "digest": "23d71268dbdd17a1b7d0e056b2a7ce582892502f80303681f450293cf6af908b",
+    "summary": [
+     "R3 2024 年净现比（酒、饮料和精制茶制造业，有效 34 家）：中位数 1.008，四分位 0.7102–1.388",
+     "R3 贵州茅台为 1.035，从高到低排第 16/34，比中位数高 0.02708"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ar_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "ar_turnover_days",
+     "zh_name": "应收账款周转天数",
+     "unit": "天",
+     "start_year": 2022,
+     "end_year": 2024,
+     "start": null,
+     "end": {
+      "value": 0.08473381748134512,
+      "fraction": "724046878835/8544957613817"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": null,
+       "reason": "缺相邻两年应收账款或当年营业收入"
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 0.10047270618395272,
+        "fraction": "2967835235965/29538720998828"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 0.08473381748134512,
+        "fraction": "724046878835/8544957613817"
+       },
+       "reason": null
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "high_missing",
+      "message": "2022 年无法计算，区间变化不可得"
+     }
+    ],
+    "reason": "检验假设 H1：贵州茅台应收账款周转天数 2022→2024 年上升",
+    "digest": "1b379671f93827a3a191a1ee11e6e1c3a407fef8cbb925c91dd5d4937b020e7d",
+    "summary": [
+     "R4 贵州茅台 应收账款周转天数区间变化不可得"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "ocf_to_profit",
+     "zh_name": "净现比",
+     "unit": "ratio",
+     "start_year": 2021,
+     "end_year": 2024,
+     "start": {
+      "value": 1.1491038616718467,
+      "fraction": "6402867614737/5572052995646"
+     },
+     "end": {
+      "value": 1.0350251711923593,
+      "fraction": "3082123072281/2977824267530"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 1.1491038616718467,
+        "fraction": "6402867614737/5572052995646"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 0.5613462646815852,
+        "fraction": "3669859583003/6537603995788"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 0.8590296640178982,
+        "fraction": "6659324772109/7752147627780"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -0.11407869047948743,
+      "fraction": "-473215366773191555575271/4148148657599473057293595"
+     },
+     "change_unit": "ratio",
+     "change_rate_pct": {
+      "value": -9.927622235427249,
+      "fraction": "-1720783151902514747546440/173332859681325138714451"
+     },
+     "cagr_pct_approx": -3.425187,
+     "yearly_directions": [
+      "decrease",
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "检验假设 H1：贵州茅台净现比 2021→2024 年上升",
+    "digest": "8e556781af3dcfafdf13514541a8262b6e327aeca40eb0b3d43fe91ff8bf2682",
+    "summary": [
+     "R5 贵州茅台 净现比 2021→2024：1.149 → 1.035，变化 -0.1141，有升有降，年复合增速约 -3.43%"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "inventory_turnover_days",
+     "start_year": 2022,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "inventory_turnover_days",
+     "zh_name": "存货周转天数",
+     "unit": "天",
+     "start_year": 2022,
+     "end_year": 2024,
+     "start": {
+      "value": 1305.7869823243952,
+      "fraction": "2635983985219055/2018693723326"
+     },
+     "end": {
+      "value": 1333.7752878726606,
+      "fraction": "919603540748375/689474118399"
+     },
+     "points": [
+      {
+       "year": 2022,
+       "value": {
+        "value": 1305.7869823243952,
+        "fraction": "2635983985219055/2018693723326"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 1311.1578755308797,
+        "fraction": "3111973914368605/2373454770356"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 1333.7752878726606,
+        "fraction": "919603540748375/689474118399"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 27.9883055482653,
+      "fraction": "38955161334319496213202305/1391837075207788672075074"
+     },
+     "change_unit": "天",
+     "change_rate_pct": {
+      "value": 2.143405159273689,
+      "fraction": "10672646940909451017315700/4979295162528193405536693"
+     },
+     "cagr_pct_approx": 1.066021,
+     "yearly_directions": [
+      "increase",
+      "increase"
+     ],
+     "consecutive_increase": true,
+     "consecutive_decrease": false,
+     "pattern": "持续上升"
+    },
+    "signals": [],
+    "reason": "检验假设 H2：贵州茅台存货周转天数 2022→2024 年上升",
+    "digest": "92ac9c2d5a4aecee50309e38eaeeaa816b3338e602a600d2b11abb908952ea7c",
+    "summary": [
+     "R6 贵州茅台 存货周转天数 2022→2024：1305.8 天 → 1333.8 天，变化 28.0 天，持续上升，年复合增速约 1.07%"
+    ]
+   },
+   {
+    "result_id": "R7",
+    "op": "peer_persistence",
+    "args": {
+     "company": "600519",
+     "metric": "ocf_to_profit",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "ocf_to_profit",
+     "zh_name": "净现比",
+     "unit": "ratio",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2024,
+     "basis": "酒、饮料和精制茶制造业",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "000568",
+       "name": "泸州老窖"
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒"
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒"
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒"
+      },
+      {
+       "code": "000848",
+       "name": "承德露露"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      },
+      {
+       "code": "000869",
+       "name": "张裕A"
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份"
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒"
+      },
+      {
+       "code": "002568",
+       "name": "百润股份"
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒"
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山"
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒"
+      },
+      {
+       "code": "600197",
+       "name": "伊力特"
+      },
+      {
+       "code": "600300",
+       "name": "维维股份"
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒"
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒"
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒"
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业"
+      },
+      {
+       "code": "600779",
+       "name": "水井坊"
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒"
+      },
+      {
+       "code": "601579",
+       "name": "会稽山"
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品"
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒"
+      },
+      {
+       "code": "603369",
+       "name": "今世缘"
+      },
+      {
+       "code": "603589",
+       "name": "口子窖"
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘"
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 1.1491038616718467,
+        "fraction": "6402867614737/5572052995646"
+       },
+       "n_rolling": 31,
+       "n_fixed": 28,
+       "median_rolling": {
+        "value": 1.308120749755789,
+        "fraction": "43460676035/33223749446"
+       },
+       "median_fixed": {
+        "value": 1.3332968779130214,
+        "fraction": "10623121838953943574293/7967559224755756597060"
+       },
+       "gap_rolling": {
+        "value": -0.15901688808394235,
+        "fraction": "-7359480181423081589477/46281123156794108228029"
+       },
+       "rank_rolling": 19,
+       "percentile_rolling": {
+        "value": 42.1875,
+        "fraction": "675/16"
+       },
+       "ahead": false,
+       "gap_fixed": {
+        "value": -0.18419301624117476,
+        "fraction": "-4088685468584046772068624489827529/22197831123143617474665699978200380"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 0.5613462646815852,
+        "fraction": "3669859583003/6537603995788"
+       },
+       "n_rolling": 32,
+       "n_fixed": 28,
+       "median_rolling": {
+        "value": 1.0955102835155541,
+        "fraction": "680332492083199281489/621018809517674325814"
+       },
+       "median_fixed": {
+        "value": 1.051092438235759,
+        "fraction": "4068208807482100279/3870457687156917406"
+       },
+       "gap_rolling": {
+        "value": -0.5341640188339688,
+        "fraction": "-1084346294686989854957525891914445/2029987525281127258725232697835716"
+       },
+       "rank_rolling": 28,
+       "percentile_rolling": {
+        "value": 16.666666666666668,
+        "fraction": "50/3"
+       },
+       "ahead": false,
+       "gap_fixed": {
+        "value": -0.4897461735541736,
+        "fraction": "-6196150960837236237533418587317/12651759820542722041415143942964"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 0.8590296640178982,
+        "fraction": "6659324772109/7752147627780"
+       },
+       "n_rolling": 29,
+       "n_fixed": 28,
+       "median_rolling": {
+        "value": 0.9882276414620077,
+        "fraction": "39339990611/39808632101"
+       },
+       "median_fixed": {
+        "value": 1.0535973539730783,
+        "fraction": "389425192416696118379/369614816275104986579"
+       },
+       "gap_rolling": {
+        "value": -0.12919797744410955,
+        "fraction": "-39870804997988275902571/308602392906933907365780"
+       },
+       "rank_rolling": 21,
+       "percentile_rolling": {
+        "value": 31.666666666666668,
+        "fraction": "95/3"
+       },
+       "ahead": false,
+       "gap_fixed": {
+        "value": -0.19456768995518017,
+        "fraction": "-557496479431537440356650230443509/2865308621179395657578843587564620"
+       }
+      },
+      {
+       "year": 2024,
+       "target": {
+        "value": 1.0350251711923593,
+        "fraction": "3082123072281/2977824267530"
+       },
+       "n_rolling": 33,
+       "n_fixed": 28,
+       "median_rolling": {
+        "value": 0.9934080906907938,
+        "fraction": "1217232333721/1225309462574"
+       },
+       "median_fixed": {
+        "value": 0.9428396676510782,
+        "fraction": "4499179567960992086897/4771945562250174765045"
+       },
+       "gap_rolling": {
+        "value": 0.04161708050156544,
+        "fraction": "37962645676747130483041/912189063221749874605555"
+       },
+       "rank_rolling": 16,
+       "percentile_rolling": {
+        "value": 54.411764705882355,
+        "fraction": "925/17"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 0.09218550354128108,
+        "fraction": "261991483126161893118697518332647/2842003059720132137666923394497770"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 4,
+      "years_ahead": 1,
+      "pattern": "mixed"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": 0.2006339685855078,
+       "fraction": "8470191212414625969715087526184892787159100924/42217134377246452925069705123547250226370101095"
+      },
+      "own_change": {
+       "value": -0.11407869047948743,
+       "fraction": "-473215366773191555575271/4148148657599473057293595"
+      },
+      "peer_change": {
+       "value": -0.39045721026194324,
+       "fraction": "-2969095889219792951571865505919614848453073/7604151776907735096865616600380138847553540"
+      },
+      "composition_effect": {
+       "value": 0.07574455119694803,
+       "fraction": "352872622493307031983122832706232395177739534364466571/4658719563546972017561983254255460427699663906045605980"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [
+     {
+      "code": "sample_changed",
+      "message": "逐年同行家数在 29–33 家之间，区间内每年都有数据的只有 28 家；公司进出样本会改变中位数"
+     }
+    ],
+    "reason": "R3 只有 2024 年一个截面，需要看逐年与同行中位数的差距，并用固定样本拆分公司自身变化、同行整体变化和样本构成变化，才能判断利润现金含量的相对水平是否稳定",
+    "digest": "ee2b9a74a8a51dc8f1dd9d176934697574324c69cc003cc79b19d687b0009002",
+    "summary": [
+     "R7 贵州茅台 净现比与同行中位数之差（酒、饮料和精制茶制造业，不含本公司）：2021 年 -0.159，2024 年 0.04162",
+     "R7 固定样本（区间内每年都有数据的同行）28 家",
+     "R7 可判断的 4 个年份中，1 个年份处在同行中位数的较好一侧",
+     "R7 差距变化 0.2006 = 自身变化 -0.1141 − 同行整体变化 -0.3905 − 样本构成变化 0.07574"
+    ]
+   },
+   {
+    "result_id": "R8",
+    "op": "peer_persistence",
+    "args": {
+     "company": "600519",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "gross_margin_pct",
+     "zh_name": "毛利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2024,
+     "basis": "酒、饮料和精制茶制造业",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "000568",
+       "name": "泸州老窖"
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒"
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒"
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒"
+      },
+      {
+       "code": "000848",
+       "name": "承德露露"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业"
+      },
+      {
+       "code": "000869",
+       "name": "张裕A"
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河"
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业"
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份"
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒"
+      },
+      {
+       "code": "002568",
+       "name": "百润股份"
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒"
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山"
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒"
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉"
+      },
+      {
+       "code": "600197",
+       "name": "伊力特"
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒"
+      },
+      {
+       "code": "600300",
+       "name": "维维股份"
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒"
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒"
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒"
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业"
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业"
+      },
+      {
+       "code": "600779",
+       "name": "水井坊"
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒"
+      },
+      {
+       "code": "601579",
+       "name": "会稽山"
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品"
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒"
+      },
+      {
+       "code": "603369",
+       "name": "今世缘"
+      },
+      {
+       "code": "603589",
+       "name": "口子窖"
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘"
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份"
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 91.54029126035512,
+        "fraction": "121508471292250/1327376935547"
+       },
+       "n_rolling": 35,
+       "n_fixed": 35,
+       "median_rolling": {
+        "value": 51.446901631985675,
+        "fraction": "4984581223100/96887879833"
+       },
+       "median_fixed": {
+        "value": 51.446901631985675,
+        "fraction": "4984581223100/96887879833"
+       },
+       "gap_rolling": {
+        "value": 40.09338962836944,
+        "fraction": "5156280016351453096658550/128606737024373522123651"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 40.09338962836944,
+        "fraction": "5156280016351453096658550/128606737024373522123651"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 91.86665485641156,
+        "fraction": "1140063751553600/12409984377199"
+       },
+       "n_rolling": 35,
+       "n_fixed": 35,
+       "median_rolling": {
+        "value": 50.477890747779185,
+        "fraction": "14173223091080/280780810789"
+       },
+       "median_fixed": {
+        "value": 50.477890747779185,
+        "fraction": "14173223091080/280780810789"
+       },
+       "gap_rolling": {
+        "value": 41.38876410863237,
+        "fraction": "144218547377509946939505480/3484485475308758424800011"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 41.38876410863237,
+        "fraction": "144218547377509946939505480/3484485475308758424800011"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 91.96493724135797,
+        "fraction": "679131655711800/7384680249707"
+       },
+       "n_rolling": 35,
+       "n_fixed": 35,
+       "median_rolling": {
+        "value": 49.14573757424447,
+        "fraction": "36404303121200/740741820513"
+       },
+       "median_fixed": {
+        "value": 49.14573757424447,
+        "fraction": "36404303121200/740741820513"
+       },
+       "gap_rolling": {
+        "value": 42.8191996671135,
+        "fraction": "234227080756494131370665000/5470141492074358614839691"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 42.8191996671135,
+        "fraction": "234227080756494131370665000/5470141492074358614839691"
+       }
+      },
+      {
+       "year": 2024,
+       "target": {
+        "value": 91.93121663606458,
+        "fraction": "785548349541800/8544957613817"
+       },
+       "n_rolling": 35,
+       "n_fixed": 35,
+       "median_rolling": {
+        "value": 53.05197206002,
+        "fraction": "2361502558200/44513002373"
+       },
+       "median_fixed": {
+        "value": 53.05197206002,
+        "fraction": "2361502558200/44513002373"
+       },
+       "gap_rolling": {
+        "value": 38.87924457604457,
+        "fraction": "14788176282520963696042000/380361718541020538587741"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 98.61111111111111,
+        "fraction": "1775/18"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 38.87924457604457,
+        "fraction": "14788176282520963696042000/380361718541020538587741"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 4,
+      "years_ahead": 4,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": -1.2141450523248685,
+       "fraction": "-59392430061908966363238117344613435879803493550/48917079510543806879601437070152884810714762391"
+      },
+      "own_change": {
+       "value": 0.39092537570945396,
+       "fraction": "4434024026822079137346350/11342379651807414925652899"
+      },
+      "peer_change": {
+       "value": 1.6050704280343224,
+       "fraction": "6922300271942146364300/4312770424921267843709"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "问题第二部分问毛利率领先同行的优势能否持续，需要逐年对比同行中位数，并区分差距变化来自公司自身还是行业整体",
+    "digest": "f996cf4a2efd049473a73cb5ab915cfeb2f6ec8c6f8d30535d28e70e08994b35",
+    "summary": [
+     "R8 贵州茅台 毛利率与同行中位数之差（酒、饮料和精制茶制造业，不含本公司）：2021 年 40.09 个百分点，2024 年 38.88 个百分点",
+     "R8 固定样本（区间内每年都有数据的同行）35 家",
+     "R8 可判断的 4 个年份中，4 个年份处在同行中位数的较好一侧",
+     "R8 差距变化 -1.21 个百分点 = 自身变化 0.39 个百分点 − 同行整体变化 1.61 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R9",
+    "op": "trend",
+    "args": {
+     "company": "600519",
+     "metric": "gross_margin_pct",
+     "start_year": 2021,
+     "end_year": 2024
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "metric_id": "gross_margin_pct",
+     "zh_name": "毛利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2024,
+     "start": {
+      "value": 91.54029126035512,
+      "fraction": "121508471292250/1327376935547"
+     },
+     "end": {
+      "value": 91.93121663606458,
+      "fraction": "785548349541800/8544957613817"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 91.54029126035512,
+        "fraction": "121508471292250/1327376935547"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 91.86665485641156,
+        "fraction": "1140063751553600/12409984377199"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 91.96493724135797,
+        "fraction": "679131655711800/7384680249707"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 91.93121663606458,
+        "fraction": "785548349541800/8544957613817"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 0.39092537570945396,
+      "fraction": "4434024026822079137346350/11342379651807414925652899"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "R8 只给了与同行中位数的差距及其拆解（自身 +0.39 个百分点），需单独确认公司自身毛利率 2021→2024 的水平与方向，才能判断“领先优势能否持续”的事实前提",
+    "digest": "ed5fbd28a5c38674f4142030ffad26aea4b1110ed278b4d4fa766dd751783aee",
+    "summary": [
+     "R9 贵州茅台 毛利率 2021→2024：91.54% → 91.93%，变化 0.39 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R10",
+    "op": "decompose",
+    "args": {
+     "company": "600519",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2021
+    },
+    "output": {
+     "company": "600519",
+     "name": "贵州茅台",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2021,
+     "available": true,
+     "profit_base": {
+      "value": 55720529956.46,
+      "fraction": "2786026497823/50"
+     },
+     "profit_curr": {
+      "value": 89334728025.9,
+      "fraction": "893347280259/10"
+     },
+     "profit_change": {
+      "value": 33614198069.44,
+      "fraction": "840354951736/25"
+     },
+     "revenue_base": {
+      "value": 106190154843.76,
+      "fraction": "2654753871094/25"
+     },
+     "revenue_curr": {
+      "value": 170899152276.34,
+      "fraction": "8544957613817/50"
+     },
+     "net_margin_base_pct": {
+      "value": 52.47240672964729,
+      "fraction": "69650662445575/1327376935547"
+     },
+     "net_margin_curr_pct": {
+      "value": 52.27335936777954,
+      "fraction": "446673640129500/8544957613817"
+     },
+     "revenue_effect": {
+      "value": 33954368323.5004,
+      "fraction": "9014049074736417797963667/265475387109400"
+     },
+     "margin_effect": {
+      "value": -340170254.06040007,
+      "fraction": "-90306829879787655886931/265475387109400"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "回答“利润增长”部分：把 2021→2024 净利润变化拆成营收变化贡献与净利率变化贡献，配合 R1、R2 判断利润增长是靠规模（更可能带来现金）还是利润率（需非现金因素配合）",
+    "digest": "f9cafb89aa60bc78dc23180806aaf827eea596b6f5fdc44f39b304d7a935eb3b",
+    "summary": [
+     "R10 贵州茅台 净利润 2021→2024 变化 336.14 亿元：营收变化贡献 339.54 亿元，净利率变化贡献 -3.40 亿元"
+    ]
+   }
+  ],
+  "limitations": [
+   "数据缺失较多：应收账款周转天数缺失 2/4 年",
+   "数据缺失较多：2022 年无法计算，区间变化不可得",
+   "样本构成变化：逐年同行家数在 29–33 家之间，区间内每年都有数据的只有 28 家；公司进出样本会改变中位数",
+   "假设 H1“回款放慢占用了现金”证据不足：缺少证据：贵州茅台应收账款周转天数 2022→2024 年上升（应收账款周转天数在起止年份无法计算）；下一步：查阅应收账款账龄与主要客户回款情况",
+   "假设 H3“非经常性收益抬高了账面利润”超出数据范围：需要非经常性损益明细，当前样本没有这类数据；下一步：查阅年报中的非经常性损益表"
+  ],
+  "usage": {
+   "model_calls": 4,
+   "successes": 4,
+   "failures": 0,
+   "latency_ms": 120700.6,
+   "prompt_tokens": 26647,
+   "completion_tokens": 21768,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "model",
+   "version": "g1e-conclusion-v1",
+   "takeaway": null,
+   "facts": [
+    {
+     "id": "F1",
+     "text": "2021年贵州茅台净利润557.21亿元，经营现金流640.29亿元，高于净利润，差83.08亿元，净现比1.149。",
+     "refs": [
+      "R1:rows[0].profit",
+      "R1:rows[0].operating_cash_flow",
+      "R1:rows[0].ocf_minus_profit",
+      "R1:rows[0].ocf_to_profit"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "2021–2024年贵州茅台累计净利润2,879.53亿元，累计经营现金流2,597.84亿元，低于累计净利润，差-281.69亿元，累计净现比0.9022；净现比由2021年1.149变为2024年1.035，变化-0.1141。",
+     "refs": [
+      "R1:cumulative.profit",
+      "R1:cumulative.operating_cash_flow",
+      "R1:cumulative.ocf_minus_profit",
+      "R1:cumulative.ocf_to_profit",
+      "R5:start",
+      "R5:end",
+      "R5:change"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "贵州茅台净利润同比增速2022年17.33%、2023年18.58%、2024年15.24%；2023年增速较2022年变化1.25个百分点，2024年增速较2023年变化-3.34个百分点。",
+     "refs": [
+      "R1:rows[1].profit_growth_pct",
+      "R1:rows[2].profit_growth_pct",
+      "R1:rows[3].profit_growth_pct",
+      "R2:metrics[4].points[2].delta_from_prev",
+      "R2:metrics[4].points[3].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F7",
+     "text": "2024年贵州茅台净现比1.035，酒、饮料和精制茶制造业34家有效样本中位数1.008，差0.02708，高于同业中位数；从高到低排第16/34，分位54.41，同业下四分位0.7102、上四分位1.388。",
+     "refs": [
+      "R3:target.value",
+      "R3:stats.median",
+      "R3:target.diff_vs_median",
+      "R3:target.rank",
+      "R3:n",
+      "R3:target.percentile",
+      "R3:stats.q1",
+      "R3:stats.q3"
+     ]
+    },
+    {
+     "id": "F8",
+     "text": "贵州茅台净现比与同业中位数的差距：2021年1.149对1.308，差值-0.159；2023年0.859对0.9882，差值-0.1292。",
+     "refs": [
+      "R7:rows[0].target",
+      "R7:rows[0].median_rolling",
+      "R7:rows[0].gap_rolling",
+      "R7:rows[2].target",
+      "R7:rows[2].median_rolling",
+      "R7:rows[2].gap_rolling"
+     ]
+    },
+    {
+     "id": "F9",
+     "text": "2022年贵州茅台净现比0.5613，低于当年同业中位数1.096，差值-0.5342。",
+     "refs": [
+      "R7:rows[1].target",
+      "R7:rows[1].median_rolling",
+      "R7:rows[1].gap_rolling"
+     ]
+    },
+    {
+     "id": "F10",
+     "text": "2024年贵州茅台净现比1.035，高于当年同业中位数0.9934（逐年样本33家），差值0.04162；4个可判断年份中，1个年份处在同业中位数较好一侧。",
+     "refs": [
+      "R7:rows[3].target",
+      "R7:rows[3].median_rolling",
+      "R7:rows[3].gap_rolling",
+      "R7:rows[3].n_rolling",
+      "R7:persistence.years_judged",
+      "R7:persistence.years_ahead"
+     ]
+    },
+    {
+     "id": "F11",
+     "text": "2021→2024年贵州茅台净现比与同业中位数差距变化0.2006，其中公司自身净现比变化-0.1141、同业整体（固定样本）变化-0.3905、样本构成变化影响0.07574。",
+     "refs": [
+      "R7:decomposition.gap_change",
+      "R7:decomposition.own_change",
+      "R7:decomposition.peer_change",
+      "R7:decomposition.composition_effect"
+     ]
+    },
+    {
+     "id": "F13",
+     "text": "贵州茅台存货周转天数2022年1305.8天、2023年1311.2天（变化5.4天）、2024年1333.8天（变化22.6天）；2022→2024年变化28.0天，变化率2.14%。",
+     "refs": [
+      "R2:metrics[2].points[1].value",
+      "R2:metrics[2].points[2].value",
+      "R2:metrics[2].points[2].delta_from_prev",
+      "R2:metrics[2].points[3].value",
+      "R2:metrics[2].points[3].delta_from_prev",
+      "R6:change",
+      "R6:change_rate_pct"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I6",
+     "text": "2024年净现比1.035与同业中位数1.008的差为0.02708，排名16/34、分位54.41，处于同业中间水平。"
+    },
+    {
+     "id": "I7",
+     "text": "四个可判断年份中仅2024年与同业中位数的差值为正；2021→2024年与同业中位数的差距变化0.2006，其中同业整体净现比变化-0.3905、公司自身变化-0.1141，差距变化主要对应同业整体水平的变化。"
+    }
+   ],
+   "plain": {
+    "Q3": "2024年净现比1.035，同业中位数1.008，34家里排16，处在中间水平；四年里与同行中位数的差距只有2024年为正值0.04162。差距收窄主要对应同行整体净现比下行，公司自身净现比也从1.149变化到1.035。"
+   },
+   "answers": [
+    {
+     "sub_question": "Q1",
+     "facts": [
+      "F1",
+      "F5",
+      "F6"
+     ],
+     "interpretations": []
+    },
+    {
+     "sub_question": "Q2",
+     "facts": [
+      "F13"
+     ],
+     "interpretations": []
+    },
+    {
+     "sub_question": "Q3",
+     "facts": [
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11"
+     ],
+     "interpretations": [
+      "I6",
+      "I7"
+     ],
+     "plain": {
+      "text": "2024年净现比1.035，同业中位数1.008，34家里排16，处在中间水平；四年里与同行中位数的差距只有2024年为正值0.04162。差距收窄主要对应同行整体净现比下行，公司自身净现比也从1.149变化到1.035。",
+      "based_on": [
+       "F7",
+       "F8",
+       "F9",
+       "F10",
+       "F11",
+       "I7"
+      ]
+     }
+    }
+   ],
+   "dropped": 15
+  },
+  "export": {
+   "sha256": "dbf90eada8e521fedc555ebbfb76dd2cef932d31e8fd0e139b55af36775cc29a",
+   "replay_ok": true
+  }
+ }
+}

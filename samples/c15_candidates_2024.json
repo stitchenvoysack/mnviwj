@@ -1,0 +1,658 @@
+{
+  "as_of_date": "2024-12-31",
+  "csrc_standard": "中国上市公司协会上市公司行业分类标准 (008001)",
+  "csrc_code": "C15",
+  "industry": "酒、饮料和精制茶制造业",
+  "selection_rules": [
+    "截至 2024-12-31 证监会行业分类最新有效记录为 C15（酒、饮料和精制茶制造业）",
+    "排除 ST / *ST 风险警示公司",
+    "排除北交所/非沪深主板样本及 2019-12-31 后上市（未满 5 年）的公司"
+  ],
+  "em_pool_count": 68,
+  "confirmed_c15_count": 36,
+  "excluded_count": 32,
+  "sub_industry_counts": {
+    "其他酒类": 6,
+    "啤酒": 6,
+    "白酒": 19,
+    "软饮料": 5
+  },
+  "confirmed_candidates": [
+    {
+      "code": "000869",
+      "symbol": "SZ000869",
+      "name": "张裕A",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "2000-10-26",
+      "c15_history_count": 1
+    },
+    {
+      "code": "002568",
+      "symbol": "SZ002568",
+      "name": "百润股份",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "2011-03-25",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600059",
+      "symbol": "SH600059",
+      "name": "古越龙山",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "1997-05-16",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600616",
+      "symbol": "SH600616",
+      "name": "金枫酒业",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "1992-09-29",
+      "c15_history_count": 1
+    },
+    {
+      "code": "601579",
+      "symbol": "SH601579",
+      "name": "会稽山",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "2014-08-25",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603779",
+      "symbol": "SH603779",
+      "name": "威龙股份",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "其他酒类",
+      "em_industry": "非白酒",
+      "list_date": "2016-05-16",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000729",
+      "symbol": "SZ000729",
+      "name": "燕京啤酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "1997-07-16",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000929",
+      "symbol": "SZ000929",
+      "name": "兰州黄河",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "1999-06-23",
+      "c15_history_count": 1
+    },
+    {
+      "code": "002461",
+      "symbol": "SZ002461",
+      "name": "珠江啤酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "2010-08-18",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600132",
+      "symbol": "SH600132",
+      "name": "重庆啤酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "1997-10-30",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600573",
+      "symbol": "SH600573",
+      "name": "惠泉啤酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "2003-02-26",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600600",
+      "symbol": "SH600600",
+      "name": "青岛啤酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "啤酒",
+      "em_industry": "非白酒",
+      "list_date": "1993-08-27",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000568",
+      "symbol": "SZ000568",
+      "name": "泸州老窖",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1994-05-09",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000596",
+      "symbol": "SZ000596",
+      "name": "古井贡酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1996-09-27",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000799",
+      "symbol": "SZ000799",
+      "name": "酒鬼酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1997-07-18",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000858",
+      "symbol": "SZ000858",
+      "name": "五粮液",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1998-04-27",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000860",
+      "symbol": "SZ000860",
+      "name": "顺鑫农业",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1998-11-04",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000995",
+      "symbol": "SZ000995",
+      "name": "皇台酒业",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2000-08-07",
+      "c15_history_count": 1
+    },
+    {
+      "code": "002304",
+      "symbol": "SZ002304",
+      "name": "洋河股份",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2009-11-06",
+      "c15_history_count": 1
+    },
+    {
+      "code": "002646",
+      "symbol": "SZ002646",
+      "name": "天佑德酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2011-12-22",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600197",
+      "symbol": "SH600197",
+      "name": "伊力特",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1999-09-16",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600199",
+      "symbol": "SH600199",
+      "name": "金种子酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1998-08-12",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600519",
+      "symbol": "SH600519",
+      "name": "贵州茅台",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2001-08-27",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600559",
+      "symbol": "SH600559",
+      "name": "老白干酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2002-10-29",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600702",
+      "symbol": "SH600702",
+      "name": "舍得酒业",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1996-05-24",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600779",
+      "symbol": "SH600779",
+      "name": "水井坊",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1996-12-06",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600809",
+      "symbol": "SH600809",
+      "name": "山西汾酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "1994-01-06",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603198",
+      "symbol": "SH603198",
+      "name": "迎驾贡酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2015-05-28",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603369",
+      "symbol": "SH603369",
+      "name": "今世缘",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2014-07-03",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603589",
+      "symbol": "SH603589",
+      "name": "口子窖",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2015-06-29",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603919",
+      "symbol": "SH603919",
+      "name": "金徽酒",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "白酒",
+      "em_industry": "白酒Ⅱ",
+      "list_date": "2016-03-10",
+      "c15_history_count": 1
+    },
+    {
+      "code": "000848",
+      "symbol": "SZ000848",
+      "name": "承德露露",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "软饮料",
+      "em_industry": "饮料乳品",
+      "list_date": "1997-11-13",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600189",
+      "symbol": "SH600189",
+      "name": "泉阳泉",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "软饮料",
+      "em_industry": "饮料乳品",
+      "list_date": "1998-10-07",
+      "c15_history_count": 1
+    },
+    {
+      "code": "600300",
+      "symbol": "SH600300",
+      "name": "维维股份",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "软饮料",
+      "em_industry": "饮料乳品",
+      "list_date": "2000-06-30",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603156",
+      "symbol": "SH603156",
+      "name": "养元饮品",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "软饮料",
+      "em_industry": "饮料乳品",
+      "list_date": "2018-02-12",
+      "c15_history_count": 1
+    },
+    {
+      "code": "603711",
+      "symbol": "SH603711",
+      "name": "香飘飘",
+      "industry": "酒、饮料和精制茶制造业",
+      "csrc_code": "C15",
+      "csrc_date": "2024-02-08",
+      "sub_industry": "软饮料",
+      "em_industry": "饮料乳品",
+      "list_date": "2017-11-30",
+      "c15_history_count": 1
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "code": "920309",
+      "name": "菊乐股份",
+      "em_ind": "饮料乳品",
+      "reason": "北交所/非沪深主板样本，先排除"
+    },
+    {
+      "code": "920196",
+      "name": "南方乳业",
+      "em_ind": "饮料乳品",
+      "reason": "北交所/非沪深主板样本，先排除"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "600238",
+      "name": "ST椰岛",
+      "em_ind": "非白酒",
+      "list_date": "2000-01-20",
+      "reason": "ST或风险警示公司"
+    },
+    {
+      "code": "605388",
+      "name": "均瑶健康",
+      "em_ind": "饮料乳品",
+      "list_date": "2020-08-18",
+      "reason": "上市未满5年（截至2024年末；上市日期 2020-08-18）"
+    },
+    {
+      "code": "300915",
+      "name": "海融科技",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "200596",
+      "name": "古井贡B",
+      "em_ind": "白酒Ⅱ",
+      "list_date": null,
+      "reason": "上市未满5年（截至2024年末；上市日期 None）"
+    },
+    {
+      "code": "002910",
+      "name": "庄园牧场",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "605337",
+      "name": "李子园",
+      "em_ind": "饮料乳品",
+      "list_date": "2021-02-08",
+      "reason": "上市未满5年（截至2024年末；上市日期 2021-02-08）"
+    },
+    {
+      "code": "600084",
+      "name": "*ST尼雅",
+      "em_ind": "非白酒",
+      "list_date": "1997-07-11",
+      "reason": "ST或风险警示公司"
+    },
+    {
+      "code": "002570",
+      "name": "贝因美",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "002329",
+      "name": "皇氏集团",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "001318",
+      "name": "阳光乳业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "000752",
+      "name": "*ST西发",
+      "em_ind": "非白酒",
+      "list_date": "1997-06-25",
+      "reason": "ST或风险警示公司"
+    },
+    {
+      "code": "605300",
+      "name": "佳禾食品",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "600543",
+      "name": "*ST莫高",
+      "em_ind": "非白酒",
+      "list_date": "2004-03-24",
+      "reason": "ST或风险警示公司"
+    },
+    {
+      "code": "600429",
+      "name": "三元股份",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "300106",
+      "name": "西部牧业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "300892",
+      "name": "品渥食品",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 零售业）"
+    },
+    {
+      "code": "605179",
+      "name": "一鸣食品",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "600365",
+      "name": "ST通葡",
+      "em_ind": "非白酒",
+      "reason": "证监会行业分类非C15（实际为 零售业）"
+    },
+    {
+      "code": "920786",
+      "name": "骑士乳业",
+      "em_ind": "饮料乳品",
+      "reason": "北交所/非沪深主板样本，先排除"
+    },
+    {
+      "code": "200869",
+      "name": "张裕B",
+      "em_ind": "非白酒",
+      "list_date": null,
+      "reason": "上市未满5年（截至2024年末；上市日期 None）"
+    },
+    {
+      "code": "300898",
+      "name": "熊猫乳品",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "605499",
+      "name": "东鹏饮料",
+      "em_ind": "饮料乳品",
+      "list_date": "2021-05-27",
+      "reason": "上市未满5年（截至2024年末；上市日期 2021-05-27）"
+    },
+    {
+      "code": "600597",
+      "name": "光明乳业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "600419",
+      "name": "天润乳业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "002732",
+      "name": "燕塘乳业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "000523",
+      "name": "红棉股份",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 农副食品加工业）"
+    },
+    {
+      "code": "300997",
+      "name": "欢乐家",
+      "em_ind": "饮料乳品",
+      "list_date": "2021-06-02",
+      "reason": "上市未满5年（截至2024年末；上市日期 2021-06-02）"
+    },
+    {
+      "code": "600882",
+      "name": "妙可蓝多",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    },
+    {
+      "code": "002946",
+      "name": "新乳业",
+      "em_ind": "饮料乳品",
+      "reason": "证监会行业分类非C15（实际为 食品制造业）"
+    }
+  ]
+}

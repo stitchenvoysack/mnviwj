@@ -1,0 +1,67 @@
+[
+  {
+    "id": "S01",
+    "category": "special_followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "把阈值提高到10个百分点",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "gt", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "S02",
+    "category": "special_followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "换成至少十个百分点",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "ge", "threshold_pp": 10},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "S03",
+    "category": "special_followup",
+    "context_key": "demo",
+    "parent_plan_id": "P01",
+    "question": "改为低于五个百分点",
+    "expected_status": "executable",
+    "expected_plan": {
+      "task": "compare",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "ar_minus_revenue_growth_pp", "op": "lt", "threshold_pp": 5},
+      "outcome": {"metric": "roa", "horizon": 1, "event": "decrease"},
+      "summary": "event_rate"
+    }
+  },
+  {
+    "id": "S04",
+    "category": "special_initial",
+    "context_key": "demo",
+    "question": "只看制造业里营业收入增速超过百分之十的公司有哪些？",
+    "expected_status": "executable_with_defaults",
+    "expected_plan": {
+      "task": "screen",
+      "sample": "demo",
+      "year": 2023,
+      "industry": "制造业",
+      "group_by": {"metric": "revenue_growth_pct", "op": "gt", "threshold_pp": 10}
+    }
+  }
+]

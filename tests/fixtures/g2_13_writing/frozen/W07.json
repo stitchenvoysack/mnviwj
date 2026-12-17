@@ -1,0 +1,243 @@
+{
+ "case": {
+  "id": "W07",
+  "category": "trend",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "泸州老窖2021到2024年资产负债率怎么变的？",
+  "source": "开发题库 intent_benchmark_m2_50 M2_CL05",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "rule",
+  "parse_rule": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "company_code": "000568",
+    "industry": "酒、饮料和精制茶制造业",
+    "metrics": [
+     "debt_to_assets"
+    ],
+    "sample": "c15",
+    "task": "company_lookup",
+    "year": 2024,
+    "years": [
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "parent_plan_id": "PL_5fc20af4e289",
+   "diff": [
+    {
+     "field": "company_code",
+     "new": "000568",
+     "old": "600519"
+    },
+    {
+     "field": "metrics",
+     "new": [
+      "debt_to_assets"
+     ],
+     "old": [
+      "gross_margin_pct"
+     ]
+    },
+    {
+     "field": "years",
+     "new": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "old": [
+      2022,
+      2023,
+      2024
+     ]
+    }
+   ],
+   "same_universe": false,
+   "mode": "rule",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "312ef88ef8d78438",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "company_code": "000568",
+     "industry": "酒、饮料和精制茶制造业",
+     "metrics": [
+      "debt_to_assets"
+     ],
+     "sample": "c15",
+     "task": "company_lookup",
+     "year": 2024,
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "groups": [
+     {
+      "available_points": 4,
+      "company_code": "000568",
+      "metrics_count": 1,
+      "missing_points": 0,
+      "n": 1,
+      "rate": 1,
+      "years_count": 4
+     }
+    ],
+    "records": [
+     {
+      "code": "000568",
+      "metric_fraction": "104132944644350/3416729778229",
+      "metric_value": 30.477372049692917,
+      "metrics": {
+       "debt_to_assets": {
+        "depends_on": [
+         "total_liabilities",
+         "assets"
+        ],
+        "formula": "100 * total_liabilities[t] / assets[t]",
+        "metric_id": "debt_to_assets",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "assets@2021": "1080294550142/25",
+           "total_liabilities@2021": "301490417657/20"
+          },
+          "reason": null,
+          "value": 34.88520996627383,
+          "value_fraction": "37686302207125/1080294550142",
+          "year": 2021
+         },
+         {
+          "available": true,
+          "delta_from_prev": -1.6916191537209946,
+          "delta_from_prev_fraction": "-2347606032833600201526475/1387786386592782805458546",
+          "direction": "decrease",
+          "raw_fractions": {
+           "assets@2022": "1284637033863/25",
+           "total_liabilities@2022": "426417160447/25"
+          },
+          "reason": null,
+          "value": 33.193590812552834,
+          "value_fraction": "42641716044700/1284637033863",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 1.1897487745139759,
+          "delta_from_prev_fraction": "483694750856150727377525/406552005950789778458904",
+          "direction": "increase",
+          "raw_fractions": {
+           "assets@2023": "316472276008/5",
+           "total_liabilities@2023": "87050989887/4"
+          },
+          "reason": null,
+          "value": 34.38333958706681,
+          "value_fraction": "10881373735875/316472276008",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -3.9059675373738934,
+          "delta_from_prev_fraction": "-4223523672390535373510575/1081300249420440717429832",
+          "direction": "decrease",
+          "raw_fractions": {
+           "assets@2024": "3416729778229/50",
+           "total_liabilities@2024": "2082658892887/100"
+          },
+          "reason": null,
+          "value": 30.477372049692917,
+          "value_fraction": "104132944644350/3416729778229",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": -4.407837916580912,
+         "change_fraction": "-16269658392891403041683925/3691074558728672980458518",
+         "direction": "decrease",
+         "end_year": 2024,
+         "start_year": 2021
+        },
+        "unit": "%",
+        "zh_name": "资产负债率"
+       }
+      },
+      "name": "泸州老窖",
+      "observed": true,
+      "outcome_check": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "0bfaedc3c8db6605",
+   "moved_companies": [],
+   "universe_changes": {
+    "added": [
+     "000568"
+    ],
+    "removed": [
+     "600519"
+    ]
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_5e22ba85762f",
+    "call_id": "CL_66f55bc5bfc7",
+    "result_id": "RS_898e8721e4fe",
+    "member_count": 1
+   },
+   "origin": "user",
+   "summary_zh": "查询企业 `000568` 在 2021–2024 年的资产负债率。",
+   "step_comparison": null
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "lookup_headline",
+     "lookup_stats",
+     "grid"
+    ],
+    "detail": [
+     "lookup_table"
+    ]
+   },
+   "summary": "泸州老窖 资产负债率 2021→2024 年下降 4.41 个百分点。\n资产负债率单位：%\n[图：资产负债率逐年走势]\n纵轴未从 0 开始",
+   "detail": "单公司指标逐年明细指标 2021 2022 2023 2024 公式\n资产负债率 34.89% 33.19%−1.69 个百分点\n34.38%+1.19 个百分点\n30.48%−3.91 个百分点\n100 × 负债合计 ÷ 总资产"
+  }
+ }
+}

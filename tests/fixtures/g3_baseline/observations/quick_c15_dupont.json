@@ -1,0 +1,640 @@
+{
+ "answer": {
+  "adds_to_page": false,
+  "answer": {
+   "answers": [],
+   "blocks": {
+    "items": [
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B1",
+      "source": "fact",
+      "text": "贵州茅台 ROE 从 2023 年的 36.18%变为 2024 年的 38.43%，变化 2.25 个百分点；连环替代的三项贡献：归母净利率 -0.10 个百分点，总资产周转率 2.42 个百分点，权益乘数 -0.07 个百分点，三项相加等于 ROE 的变化。",
+      "type": "answer"
+     },
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B2",
+      "kind": "interpretation",
+      "sub_question": null,
+      "text": "ROE 上升主要由总资产周转率带动，归母净利率、权益乘数起反向作用。",
+      "type": "paragraph"
+     },
+     {
+      "component": "waterfall",
+      "fact": "F1",
+      "id": "B3",
+      "result": "R1",
+      "sub_question": null,
+      "type": "figure"
+     },
+     {
+      "facts": [
+       "F1"
+      ],
+      "id": "B4",
+      "interpretations": [],
+      "sub_question": null,
+      "type": "evidence"
+     }
+    ],
+    "version": "g2-13-blocks-v1"
+   },
+   "currency": "CNY",
+   "facts": [
+    {
+     "id": "F1",
+     "refs": [
+      "R1:roe_base",
+      "R1:roe_curr",
+      "R1:delta_roe",
+      "R1:contributions.net_profit_margin_parent",
+      "R1:contributions.asset_turnover",
+      "R1:contributions.equity_multiplier"
+     ],
+     "text": "贵州茅台 ROE 从 2023 年的 36.18%变为 2024 年的 38.43%，变化 2.25 个百分点；连环替代的三项贡献：归母净利率 -0.10 个百分点，总资产周转率 2.42 个百分点，权益乘数 -0.07 个百分点，三项相加等于 ROE 的变化。",
+     "values": {
+      "R1:contributions.asset_turnover": "2.42 个百分点",
+      "R1:contributions.equity_multiplier": "-0.07 个百分点",
+      "R1:contributions.net_profit_margin_parent": "-0.10 个百分点",
+      "R1:delta_roe": "2.25 个百分点",
+      "R1:roe_base": "36.18%",
+      "R1:roe_curr": "38.43%"
+     }
+    }
+   ],
+   "findings": {
+    "items": [
+     {
+      "against": [
+       "net_profit_margin_parent",
+       "equity_multiplier"
+      ],
+      "company": "600519",
+      "id": "X1",
+      "identity_exact": true,
+      "limits": [
+       "这是财报数字的变化，不说明经营上的原因"
+      ],
+      "main": "asset_turnover",
+      "metric": "roe",
+      "name": "贵州茅台",
+      "order_sensitive": false,
+      "period": {
+       "end": 2024,
+       "start": 2023
+      },
+      "refs": [
+       "X1:total",
+       "X1:c_net_profit_margin_parent",
+       "X1:c_asset_turnover",
+       "X1:c_equity_multiplier",
+       "X1:parts_sum",
+       "X1:offset_sum"
+      ],
+      "source": "R1",
+      "subtype": "with_offset",
+      "text": "贵州茅台 2023→2024 年的ROE 变化为 2.25 个百分点，分项为：归母净利率 -0.10 个百分点，总资产周转率 2.42 个百分点，权益乘数 -0.07 个百分点；贡献最大的是总资产周转率；归母净利率、权益乘数起反向作用，合计 -0.17 个百分点；各项相加等于总变化。",
+      "type": "contribution",
+      "values": {
+       "c_asset_turnover": {
+        "formula": {
+         "op": "pick",
+         "src": "R1"
+        },
+        "fraction": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+        "kind": "change",
+        "label": "总资产周转率对贵州茅台ROE 变化的贡献",
+        "metrics": [
+         "asset_turnover",
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       },
+       "c_equity_multiplier": {
+        "formula": {
+         "op": "pick",
+         "src": "R1"
+        },
+        "fraction": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+        "kind": "change",
+        "label": "权益乘数对贵州茅台ROE 变化的贡献",
+        "metrics": [
+         "equity_multiplier",
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       },
+       "c_net_profit_margin_parent": {
+        "formula": {
+         "op": "pick",
+         "src": "R1"
+        },
+        "fraction": "-36643677210902494264948200/353033738498396472556947913",
+        "kind": "change",
+        "label": "归母净利率对贵州茅台ROE 变化的贡献",
+        "metrics": [
+         "net_margin",
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       },
+       "offset_sum": {
+        "formula": {
+         "args": [
+          "c_net_profit_margin_parent",
+          "c_equity_multiplier"
+         ],
+         "op": "sum"
+        },
+        "fraction": "-1039456850492230276401727100439108406547659780198000/6037803995033220696896632286285284165643836250277781",
+        "kind": "change",
+        "label": "贵州茅台 2023→2024 年 反向作用各项之和",
+        "metrics": [
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       },
+       "parts_sum": {
+        "formula": {
+         "args": [
+          "c_net_profit_margin_parent",
+          "c_asset_turnover",
+          "c_equity_multiplier"
+         ],
+         "op": "sum"
+        },
+        "fraction": "417257860735019380749117360/185410585295229681159483541",
+        "kind": "change",
+        "label": "贵州茅台 2023→2024 年 各项贡献之和",
+        "metrics": [
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       },
+       "total": {
+        "formula": {
+         "op": "pick",
+         "src": "R1"
+        },
+        "fraction": "417257860735019380749117360/185410585295229681159483541",
+        "kind": "change",
+        "label": "贵州茅台 2023→2024 年 ROE 变化",
+        "metrics": [
+         "roe"
+        ],
+        "names": [
+         "贵州茅台"
+        ],
+        "unit": "percentage_point",
+        "years": [
+         2023,
+         2024
+        ]
+       }
+      },
+      "zh_name": "ROE 变化"
+     }
+    ],
+    "version": "g2-13-findings-v2"
+   },
+   "format": "g2-13-quick-answer-v1",
+   "interpretations": [
+    {
+     "based_on": [
+      "F1"
+     ],
+     "id": "I1",
+     "text": "ROE 上升主要由总资产周转率带动，归母净利率、权益乘数起反向作用。"
+    }
+   ],
+   "plain": {},
+   "source": "rule",
+   "takeaway": {
+    "based_on": [
+     "I1"
+    ],
+    "text": "简单说：ROE 上升主要由总资产周转率带动，归母净利率、权益乘数起反向作用。"
+   },
+   "version": "g2-13-conclusion-v6"
+  },
+  "lead": "贵州茅台 ROE 从 2023 年的 36.18%变为 2024 年的 38.43%，变化 2.25 个百分点；连环替代的三项贡献：归母净利率 -0.10 个百分点，总资产周转率 2.42 个百分点，权益乘数 -0.07 个百分点，三项相加等于 ROE 的变化。",
+  "reason": null,
+  "status": "replayable"
+ },
+ "evidence": {
+  "currency": "CNY",
+  "entries": [
+   {
+    "display": "36.18%",
+    "exact": "1494681431015000/41314861284689",
+    "inputs": [],
+    "label": "贵州茅台 2023 年 ROE",
+    "ref": "R1:roe_base"
+   },
+   {
+    "display": "38.43%",
+    "exact": "172456292843240/4487745560069",
+    "inputs": [],
+    "label": "贵州茅台 2024 年 ROE",
+    "ref": "R1:roe_curr"
+   },
+   {
+    "display": "2.25 个百分点",
+    "exact": "417257860735019380749117360/185410585295229681159483541",
+    "inputs": [],
+    "label": "贵州茅台 ROE 2023→2024 变化",
+    "ref": "R1:delta_roe"
+   },
+   {
+    "display": "-0.10 个百分点",
+    "exact": "-36643677210902494264948200/353033738498396472556947913",
+    "inputs": [],
+    "label": "归母净利率对 ROE 变化的贡献",
+    "ref": "R1:contributions.net_profit_margin_parent"
+   },
+   {
+    "display": "2.42 个百分点",
+    "exact": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+    "inputs": [],
+    "label": "总资产周转率对 ROE 变化的贡献",
+    "ref": "R1:contributions.asset_turnover"
+   },
+   {
+    "display": "-0.07 个百分点",
+    "exact": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+    "inputs": [],
+    "label": "权益乘数对 ROE 变化的贡献",
+    "ref": "R1:contributions.equity_multiplier"
+   }
+  ],
+  "operation": "decompose",
+  "ops_reason": null,
+  "ops_status": "replayable",
+  "ops_version": "g3-ops-v9",
+  "snapshot": "1c2bcb76d3d590b5",
+  "summary": [
+   "R1 贵州茅台 ROE 2023→2024：36.18% → 38.43%；贡献：归母净利率 -0.10 个百分点，总资产周转率 +2.42 个百分点，权益乘数 -0.07 个百分点"
+  ]
+ },
+ "execution": {
+  "confirmed": true,
+  "diff": [],
+  "e1": {
+   "member_count": 1,
+   "result_id": "<id>"
+  },
+  "exclude_codes": [],
+  "group_diff_pp": null,
+  "mode": "rule",
+  "model_version": null,
+  "moved_companies": [],
+  "origin": "user",
+  "parent_plan_id": null,
+  "plan": {
+   "base_year": 2023,
+   "chain_order": [
+    "net_profit_margin_parent",
+    "asset_turnover",
+    "equity_multiplier"
+   ],
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "sample": "c15",
+   "task": "dupont",
+   "year": 2024
+  },
+  "prompt_version": null,
+  "result": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "excluded": {},
+   "groups": [
+    {
+     "available": true,
+     "base_year": 2023,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "company_code": "600519",
+     "contributions_fraction": {
+      "asset_turnover": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+      "equity_multiplier": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+      "net_profit_margin_parent": "-36643677210902494264948200/353033738498396472556947913"
+     },
+     "contributions_pp": {
+      "asset_turnover": 2.422611383,
+      "equity_multiplier": -0.068361567,
+      "net_profit_margin_parent": -0.103796531
+     },
+     "delta_roe_fraction": "417257860735019380749117360/185410585295229681159483541",
+     "delta_roe_pp": 2.250453285,
+     "dominant_factor": "asset_turnover",
+     "dominant_factors": [
+      "asset_turnover"
+     ],
+     "dominant_tied": false,
+     "factor_tree": {
+      "base": {
+       "fraction": "1494681431015000/41314861284689",
+       "value": 36.17781555
+      },
+      "children": [
+       {
+        "base": {
+         "fraction": "373670357753750/7384680249707",
+         "value": 50.600749812
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-36643677210902494264948200/353033738498396472556947913",
+         "value": -0.103796531
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "431140732108100/8544957613817",
+         "value": 50.455572935
+        },
+        "id": "net_profit_margin_parent",
+        "label": "归母净利率",
+        "op": "mul",
+        "value_unit": "%"
+       },
+       {
+        "base": {
+         "fraction": "29538720998828/52720048618827",
+         "value": 0.560293888
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+         "value": 2.422611383
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "34179830455268/57164424001095",
+         "value": 0.597921365
+        },
+        "id": "asset_turnover",
+        "label": "总资产周转率",
+        "op": "mul",
+        "value_unit": "次"
+       },
+       {
+        "base": {
+         "fraction": "52720048618827/41314861284689",
+         "value": 1.276055322
+        },
+        "children": [],
+        "contribution": {
+         "fraction": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+         "value": -0.068361567
+        },
+        "contribution_unit": "percentage_point",
+        "curr": {
+         "fraction": "11432884800219/8975491120138",
+         "value": 1.273789328
+        },
+        "id": "equity_multiplier",
+        "label": "权益乘数",
+        "op": "mul",
+        "value_unit": "次"
+       }
+      ],
+      "contribution": {
+       "fraction": "417257860735019380749117360/185410585295229681159483541",
+       "value": 2.250453285
+      },
+      "contribution_unit": "percentage_point",
+      "curr": {
+       "fraction": "172456292843240/4487745560069",
+       "value": 38.428268835
+      },
+      "id": "roe",
+      "label": "ROE（归母）",
+      "op": "mul",
+      "value_unit": "%"
+     },
+     "identity_exact": true,
+     "matched": 1,
+     "n": 1,
+     "order_sensitive": false,
+     "reverse_contributions_fraction": {
+      "asset_turnover": "1412453422335841135614230243930715547000/582390750313869774538405821550283254847",
+      "equity_multiplier": "-209324810021610503613528011002275587500/3258285023736559742747921946536563075469",
+      "net_profit_margin_parent": "-3664367721090249426494820/33140566003151823488149783"
+     },
+     "reverse_contributions_pp": {
+      "asset_turnover": 2.425267609,
+      "equity_multiplier": -0.064243861,
+      "net_profit_margin_parent": -0.110570463
+     },
+     "reverse_dominant_factors": [
+      "asset_turnover"
+     ],
+     "roe_base_fraction": "1494681431015000/41314861284689",
+     "roe_base_pct": 36.17781555,
+     "roe_curr_fraction": "172456292843240/4487745560069",
+     "roe_curr_pct": 38.428268835,
+     "same_sign_top_factors": [
+      "asset_turnover"
+     ],
+     "target_name": "贵州茅台",
+     "target_year": 2024
+    }
+   ],
+   "id": "56e986540485a607",
+   "params": {
+    "base_year": 2023,
+    "chain_order": [
+     "net_profit_margin_parent",
+     "asset_turnover",
+     "equity_multiplier"
+    ],
+    "company_code": "600519",
+    "industry": "酒、饮料和精制茶制造业",
+    "sample": "c15",
+    "task": "dupont",
+    "year": 2024
+   },
+   "records": [
+    {
+     "base_factors": {
+      "asset_turnover": 0.560293888,
+      "equity_multiplier": 1.276055322,
+      "net_profit_margin_parent": 50.600749812
+     },
+     "base_factors_fraction": {
+      "asset_turnover": "29538720998828/52720048618827",
+      "equity_multiplier": "52720048618827/41314861284689",
+      "net_profit_margin_parent": "373670357753750/7384680249707"
+     },
+     "base_year": 2023,
+     "chain_order": [
+      "net_profit_margin_parent",
+      "asset_turnover",
+      "equity_multiplier"
+     ],
+     "code": "600519",
+     "contributions_fraction": {
+      "asset_turnover": "3259376559784689428977531098078612187040/1345398020947602081400365252139797997649",
+      "equity_multiplier": "-48303778969045293213114980062344333800/706592620807179950805587017307667898493",
+      "net_profit_margin_parent": "-36643677210902494264948200/353033738498396472556947913"
+     },
+     "contributions_pp": {
+      "asset_turnover": 2.422611383,
+      "equity_multiplier": -0.068361567,
+      "net_profit_margin_parent": -0.103796531
+     },
+     "curr_factors": {
+      "asset_turnover": 0.597921365,
+      "equity_multiplier": 1.273789328,
+      "net_profit_margin_parent": 50.455572935
+     },
+     "curr_factors_fraction": {
+      "asset_turnover": "34179830455268/57164424001095",
+      "equity_multiplier": "11432884800219/8975491120138",
+      "net_profit_margin_parent": "431140732108100/8544957613817"
+     },
+     "delta_roe_fraction": "417257860735019380749117360/185410585295229681159483541",
+     "delta_roe_pp": 2.250453285,
+     "dominant_factor": "asset_turnover",
+     "dominant_factors": [
+      "asset_turnover"
+     ],
+     "dominant_tied": false,
+     "identity_exact": true,
+     "name": "贵州茅台",
+     "observed": true,
+     "order_sensitive": false,
+     "reverse_contributions_fraction": {
+      "asset_turnover": "1412453422335841135614230243930715547000/582390750313869774538405821550283254847",
+      "equity_multiplier": "-209324810021610503613528011002275587500/3258285023736559742747921946536563075469",
+      "net_profit_margin_parent": "-3664367721090249426494820/33140566003151823488149783"
+     },
+     "reverse_contributions_pp": {
+      "asset_turnover": 2.425267609,
+      "equity_multiplier": -0.064243861,
+      "net_profit_margin_parent": -0.110570463
+     },
+     "reverse_dominant_factors": [
+      "asset_turnover"
+     ],
+     "reverse_order": [
+      "equity_multiplier",
+      "asset_turnover",
+      "net_profit_margin_parent"
+     ],
+     "reverse_same_sign_top_factors": [
+      "asset_turnover"
+     ],
+     "roe_base_fraction": "1494681431015000/41314861284689",
+     "roe_base_pct": 36.17781555,
+     "roe_curr_fraction": "172456292843240/4487745560069",
+     "roe_curr_pct": 38.428268835,
+     "same_sign_top_factors": [
+      "asset_turnover"
+     ],
+     "target_year": 2024
+    }
+   ],
+   "version": "0.1"
+  },
+  "same_universe": null,
+  "summary_zh": "对企业 `600519`（酒、饮料和精制茶制造业）进行 2023→2024 年 ROE 杜邦三因子连环替代拆解（默认正序（净利率→周转率→权益乘数））。",
+  "universe_changes": {
+   "added": [],
+   "removed": []
+  },
+  "universe_digest": "eb362ff6c98e6953"
+ },
+ "export": {
+  "files": [
+   "calls.jsonl",
+   "claims.json",
+   "dataset.csv",
+   "dataset.json",
+   "env/requirements.lock.txt",
+   "env/source.lock.txt",
+   "evidence.json",
+   "manifest.json",
+   "members.csv",
+   "ops.json",
+   "plans.json",
+   "provenance.json",
+   "report.md",
+   "results.json"
+  ],
+  "manifest_replay_status": null,
+  "packaging": {
+   "included_dataset_file": "dataset.csv",
+   "shareable": true
+  },
+  "replay": {
+   "mismatches": 0,
+   "ok": true,
+   "status": null
+  }
+ },
+ "parse": {
+  "defaults_used": [
+   "默认以 2023 年为比较基准年（2023→2024）"
+  ],
+  "plan": {
+   "base_year": 2023,
+   "chain_order": [
+    "net_profit_margin_parent",
+    "asset_turnover",
+    "equity_multiplier"
+   ],
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "sample": "c15",
+   "task": "dupont",
+   "year": 2024
+  },
+  "reason": null,
+  "status": "executable_with_defaults",
+  "summary_zh": "对企业 `600519`（酒、饮料和精制茶制造业）进行 2023→2024 年 ROE 杜邦三因子连环替代拆解（默认正序（净利率→周转率→权益乘数））。"
+ }
+}

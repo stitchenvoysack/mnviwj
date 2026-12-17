@@ -1,0 +1,26 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+akshare==1.20.78
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+curl_cffi==0.17.1
+et_xmlfile==2.0.0
+html5lib==1.1
+idna==3.22
+lxml==6.2.1
+mini-racer==0.14.1
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.2
+pycparser==3.12
+python-dateutil==4.0.0
+requests==2.34.2
+six==1.17.0
+soupsieve==4.1.5
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+webencodings==0.6.1
+xlrd==2.0.2

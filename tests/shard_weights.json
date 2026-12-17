@@ -1,0 +1,20 @@
+{
+  "tests/test_g2_unified_kernel.py": 70,
+  "tests/test_g1_ops.py": 59,
+  "tests/test_g6_directory.py": 58,
+  "tests/test_g6_4a_retirement.py": 33,
+  "tests/test_g3_baseline.py": 33,
+  "tests/test_f1_catalog.py": 31,
+  "tests/test_a4_mandatory_checks.py": 27,
+  "tests/test_g1_research.py": 24,
+  "tests/test_g7_3_chain.py": 20,
+  "tests/test_g3_7_compat.py": 18,
+  "tests/test_g4_export_cache.py": 18,
+  "tests/test_report_r1.py": 16,
+  "tests/test_q3c_dupont_and_compare.py": 15,
+  "tests/test_f1_fastapi.py": 15,
+  "tests/test_g4_warmup.py": 14,
+  "tests/test_g6_2r_directory.py": 14,
+  "tests/test_takeaway_basis.py": 12,
+  "tests/test_g3_3_confirmed.py": 11
+}

@@ -1,0 +1,1449 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "比亚迪 2024 财年第二季度单季营业收入为 1,761.82 亿元。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "285924f91ab335a5ac5e5449250f2a3478744208278a5fcb8aa49f67acd843b4"
+  },
+  "q": "比亚迪2024年第二季度营收",
+  "results": [
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "002594",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "single",
+       "frequency": "quarter",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 1,
+      "units": [
+       "元"
+      ]
+     },
+     "keys": [
+      "2024Q2"
+     ],
+     "metrics": [
+      {
+       "available_n": 1,
+       "base_zh": "营业收入",
+       "metric_id": "revenue",
+       "points": [
+        {
+         "end": "2024-06-30",
+         "evidence": [
+          {
+           "field": "revenue",
+           "filed_at": [
+            "2024-08-29",
+            "2024-04-30"
+           ],
+           "filings": [
+            "SZ002594:2024-06-30",
+            "SZ002594:2024-03-31"
+           ],
+           "method": "difference",
+           "quarter": 2,
+           "revision_ids": [
+            "em@2025-08-30",
+            "em@2025-04-26"
+           ],
+           "value": {
+            "fraction": "176182316000/1",
+            "value": 176182316000.0
+           },
+           "year": 2024
+          }
+         ],
+         "filed": "2025-08-30",
+         "fiscal_year": 2024,
+         "key": "2024Q2",
+         "label": "2024 财年第二季度",
+         "method": "difference",
+         "quarter": 2,
+         "reason": null,
+         "start": "2024-04-01",
+         "value": {
+          "fraction": "176182316000/1",
+          "value": 176182316000.0
+         }
+        }
+       ],
+       "unit": "元",
+       "zh_name": "单季营业收入"
+      }
+     ],
+     "name": "比亚迪",
+     "period": {
+      "alignment": "fiscal",
+      "basis": "single",
+      "contract": "period-v1",
+      "engine": "period",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      },
+      "transform": {
+       "type": "level"
+      }
+     },
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-08-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "single",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "SZ002594:2024-06-30",
+        "SZ002594:2024-03-31"
+       ],
+       "id": "V20423d8dbd1a",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-06-30",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": "2024-04-01"
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "176182316000/1",
+        "value": 176182316000.0
+       }
+      }
+     ]
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 比亚迪 单季营业收入：2024 财年第二季度 1,761.82 亿元",
+     "R1 口径：按各公司财季，单季值"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "company": "002594",
+     "metrics": [
+      "revenue"
+     ],
+     "period": {
+      "basis": "single",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      }
+     }
+    },
+    "op": "series",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "比亚迪 · 2024Q2 · 单季营业收入",
+   "reason": null,
+   "source": "quarter"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ },
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "比亚迪 2024 财年第二季度年初至今营业收入为 3,011.27 亿元。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "18921a4d887fa24b70a9e0688a505415289efd51f73c0a6887cef7ca1de45438"
+  },
+  "q": "改为上半年累计",
+  "results": [
+   {
+    "currency": null,
+    "op": "series",
+    "output": {
+     "company": "002594",
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "ytd",
+       "frequency": "quarter",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 1,
+      "units": [
+       "元"
+      ]
+     },
+     "keys": [
+      "2024Q2"
+     ],
+     "metrics": [
+      {
+       "available_n": 1,
+       "base_zh": "营业收入",
+       "metric_id": "revenue",
+       "points": [
+        {
+         "end": "2024-06-30",
+         "evidence": [
+          {
+           "field": "revenue",
+           "filed_at": [
+            "2024-08-29"
+           ],
+           "filings": [
+            "SZ002594:2024-06-30"
+           ],
+           "method": "reported_ytd",
+           "quarter": 2,
+           "revision_ids": [
+            "em@2025-08-30"
+           ],
+           "value": {
+            "fraction": "301126713000/1",
+            "value": 301126713000.0
+           },
+           "year": 2024
+          }
+         ],
+         "filed": "2025-08-30",
+         "fiscal_year": 2024,
+         "key": "2024Q2",
+         "label": "2024 财年第二季度",
+         "method": "reported_ytd",
+         "quarter": 2,
+         "reason": null,
+         "start": "2024-01-01",
+         "value": {
+          "fraction": "301126713000/1",
+          "value": 301126713000.0
+         }
+        }
+       ],
+       "unit": "元",
+       "zh_name": "年初至今营业收入"
+      }
+     ],
+     "name": "比亚迪",
+     "period": {
+      "alignment": "fiscal",
+      "basis": "ytd",
+      "contract": "period-v1",
+      "engine": "period",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      },
+      "transform": {
+       "type": "level"
+      }
+     },
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-08-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "ytd",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "SZ002594:2024-06-30"
+       ],
+       "id": "Vec2bb01c6afb",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-06-30",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": "2024-01-01"
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "301126713000/1",
+        "value": 301126713000.0
+       }
+      }
+     ]
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 比亚迪 年初至今营业收入：2024 财年第二季度 3,011.27 亿元",
+     "R1 口径：按各公司财季，年初至今累计"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "company": "002594",
+     "metrics": [
+      "revenue"
+     ],
+     "period": {
+      "basis": "ytd",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      }
+     }
+    },
+    "op": "series",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "比亚迪 · 2024Q2 · 年初至今营业收入",
+   "reason": null,
+   "source": "quarter"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ },
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "比亚迪 2024 财年第二季度年初至今营业收入为 3,011.27 亿元。",
+   "上汽集团 2024 财年第二季度年初至今营业收入为 2,770.86 亿元。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "ba8f21d83a647e636d128ea9e74eee0150ef5c6fb9339157428eedda49da6883"
+  },
+  "q": "再加上上汽集团",
+  "results": [
+   {
+    "currency": null,
+    "op": "company_compare",
+    "output": {
+     "companies": [
+      {
+       "code": "002594",
+       "name": "比亚迪"
+      },
+      {
+       "code": "600104",
+       "name": "上汽集团"
+      }
+     ],
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": null,
+       "basis": "ytd",
+       "frequency": "quarter",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 2,
+      "units": [
+       "元"
+      ]
+     },
+     "keys": [
+      "2024Q2"
+     ],
+     "metrics": [
+      {
+       "base_zh": "营业收入",
+       "by_period": [
+        {
+         "all_equal": false,
+         "fiscal_year": 2024,
+         "highest": {
+          "code": "002594",
+          "name": "比亚迪",
+          "value": {
+           "fraction": "301126713000/1",
+           "value": 301126713000.0
+          }
+         },
+         "key": "2024Q2",
+         "label": "2024 财年第二季度",
+         "lowest": {
+          "code": "600104",
+          "name": "上汽集团",
+          "value": {
+           "fraction": "27708553164219/100",
+           "value": 277085531642.19
+          }
+         },
+         "missing": [],
+         "n": 2,
+         "quarter": 2,
+         "rows": [
+          {
+           "code": "002594",
+           "end": "2024-06-30",
+           "evidence": [
+            {
+             "field": "revenue",
+             "filed_at": [
+              "2024-08-29"
+             ],
+             "filings": [
+              "SZ002594:2024-06-30"
+             ],
+             "method": "reported_ytd",
+             "quarter": 2,
+             "revision_ids": [
+              "em@2025-08-30"
+             ],
+             "value": {
+              "fraction": "301126713000/1",
+              "value": 301126713000.0
+             },
+             "year": 2024
+            }
+           ],
+           "filed": "2025-08-30",
+           "method": "reported_ytd",
+           "name": "比亚迪",
+           "rank": 1,
+           "start": "2024-01-01",
+           "tie_count": 1,
+           "value": {
+            "fraction": "301126713000/1",
+            "value": 301126713000.0
+           }
+          },
+          {
+           "code": "600104",
+           "end": "2024-06-30",
+           "evidence": [
+            {
+             "field": "revenue",
+             "filed_at": [
+              "2024-08-30"
+             ],
+             "filings": [
+              "SH600104:2024-06-30"
+             ],
+             "method": "reported_ytd",
+             "quarter": 2,
+             "revision_ids": [
+              "em@2025-08-29"
+             ],
+             "value": {
+              "fraction": "27708553164219/100",
+              "value": 277085531642.19
+             },
+             "year": 2024
+            }
+           ],
+           "filed": "2025-08-29",
+           "method": "reported_ytd",
+           "name": "上汽集团",
+           "rank": 2,
+           "start": "2024-01-01",
+           "tie_count": 1,
+           "value": {
+            "fraction": "27708553164219/100",
+            "value": 277085531642.19
+           }
+          }
+         ],
+         "spread": {
+          "fraction": "2404118135781/100",
+          "value": 24041181357.81
+         }
+        }
+       ],
+       "direction": "neutral",
+       "metric_id": "revenue",
+       "order": "desc",
+       "unit": "元",
+       "zh_name": "年初至今营业收入"
+      }
+     ],
+     "period": {
+      "alignment": "fiscal",
+      "basis": "ytd",
+      "contract": "period-v1",
+      "engine": "period",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      },
+      "transform": {
+       "type": "level"
+      }
+     },
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-08-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "ytd",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "SZ002594:2024-06-30"
+       ],
+       "id": "Vec2bb01c6afb",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-06-30",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": "2024-01-01"
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "301126713000/1",
+        "value": 301126713000.0
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-08-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": null,
+        "basis": "ytd",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "600104",
+       "currency": "CNY",
+       "evidence": [
+        "SH600104:2024-06-30"
+       ],
+       "id": "V3c4c8fc79710",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2024-06-30",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": "2024-01-01"
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "27708553164219/100",
+        "value": 277085531642.19
+       }
+      }
+     ]
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 2024 财年第二季度年初至今营业收入：比亚迪 3,011.27 亿元，上汽集团 2,770.86 亿元",
+     "R1 口径：按各公司财季，年初至今累计"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "companies": [
+      "002594",
+      "600104"
+     ],
+     "metrics": [
+      "revenue"
+     ],
+     "period": {
+      "basis": "ytd",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      }
+     }
+    },
+    "op": "company_compare",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "比亚迪、上汽集团 · 2024Q2 · 年初至今营业收入",
+   "reason": null,
+   "source": "quarter"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ },
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [],
+  "guards": [],
+  "limitations": [
+   {
+    "addressed": null,
+    "code": "target_missing"
+   }
+  ],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "725d5fc2c2394a8004fcde659c426715c1426d16a357271f940bb1615030f08b"
+  },
+  "q": "截至2024年10月31日",
+  "results": [
+   {
+    "currency": null,
+    "op": "company_compare",
+    "output": {
+     "companies": [
+      {
+       "code": "002594",
+       "name": "比亚迪"
+      },
+      {
+       "code": "600104",
+       "name": "上汽集团"
+      }
+     ],
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": "2024-10-31",
+       "basis": "ytd",
+       "frequency": "quarter",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 2,
+      "n_values": 2,
+      "units": [
+       "元"
+      ]
+     },
+     "keys": [
+      "2024Q2"
+     ],
+     "metrics": [
+      {
+       "base_zh": "营业收入",
+       "by_period": [
+        {
+         "fiscal_year": 2024,
+         "key": "2024Q2",
+         "label": "2024 财年第二季度",
+         "missing": [
+          {
+           "code": "002594",
+           "name": "比亚迪",
+           "reason": "截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-30 才可用"
+          },
+          {
+           "code": "600104",
+           "name": "上汽集团",
+           "reason": "截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-29 才可用"
+          }
+         ],
+         "n": 0,
+         "quarter": 2,
+         "rows": []
+        }
+       ],
+       "direction": "neutral",
+       "metric_id": "revenue",
+       "order": "desc",
+       "unit": "元",
+       "zh_name": "年初至今营业收入"
+      }
+     ],
+     "period": {
+      "alignment": "fiscal",
+      "as_of": "2024-10-31",
+      "basis": "ytd",
+      "contract": "period-v1",
+      "engine": "period",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      },
+      "transform": {
+       "type": "level"
+      }
+     },
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-03-25",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "ytd",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [],
+       "id": "Vac665417185d",
+       "metric_id": "revenue",
+       "missing_reason": "截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-30 才可用",
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": null
+       },
+       "unit": "元",
+       "value": null
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2025-04-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "ytd",
+        "frequency": "quarter",
+        "transform": "level"
+       },
+       "company": "600104",
+       "currency": "CNY",
+       "evidence": [],
+       "id": "V2bff172a6152",
+       "metric_id": "revenue",
+       "missing_reason": "截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-29 才可用",
+       "period": {
+        "end": "2024-12-31",
+        "fiscal_year": 2024,
+        "key": "2024Q2",
+        "label": "2024 财年第二季度",
+        "quarter": 2,
+        "start": null
+       },
+       "unit": "元",
+       "value": null
+      }
+     ]
+    },
+    "result_id": "R1",
+    "signals": [
+     {
+      "code": "target_missing",
+      "message": "年初至今营业收入无法计算：比亚迪 2024 财年第二季度、上汽集团 2024 财年第二季度",
+      "metric": "revenue"
+     }
+    ],
+    "summary": [
+     "R1 2024 财年第二季度年初至今营业收入：均无法计算；无法计算：比亚迪（截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-30 才可用）、上汽集团（截至 2024-10-31 2024 财年第二季度营业收入尚未披露或无法确认当时原值；后续版本于 2025-08-29 才可用）",
+     "R1 口径：按各公司财季，年初至今累计，只用截至 2024-10-31 已披露的数据"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "companies": [
+      "002594",
+      "600104"
+     ],
+     "metrics": [
+      "revenue"
+     ],
+     "period": {
+      "as_of": "2024-10-31",
+      "basis": "ytd",
+      "frequency": "quarter",
+      "range": {
+       "periods": [
+        "2024Q2"
+       ],
+       "type": "list"
+      }
+     }
+    },
+    "op": "company_compare",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "比亚迪、上汽集团 · 2024Q2 · 年初至今营业收入",
+   "reason": null,
+   "source": "quarter"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ },
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "比亚迪营业收入：2021 年 2,161.42 亿元，2022 年 4,240.61 亿元，2023 年 6,023.15 亿元。",
+   "上汽集团营业收入：2021 年 7,599.15 亿元，2022 年 7,209.88 亿元，2023 年 7,261.99 亿元。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "fd411b2553a2f0efa71d6f71f6cd2ab4f88be4a8203cfd6a7511c96ec7a911af",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "38c8e120d822f87da586d682b4abba5e207147ed2aed21c286056a46d48310a0"
+  },
+  "q": "切回年度",
+  "results": [
+   {
+    "currency": null,
+    "op": "company_compare",
+    "output": {
+     "companies": [
+      {
+       "code": "002594",
+       "name": "比亚迪"
+      },
+      {
+       "code": "600104",
+       "name": "上汽集团"
+      }
+     ],
+     "comparability": {
+      "accounting_standards": [
+       "中国企业会计准则"
+      ],
+      "basis": {
+       "alignment": "fiscal",
+       "as_of": "2024-10-31",
+       "basis": "reported",
+       "frequency": "annual",
+       "transform": "level"
+      },
+      "contract": "fin-value-v1",
+      "currency": "CNY",
+      "n_missing": 0,
+      "n_values": 6,
+      "units": [
+       "元"
+      ]
+     },
+     "keys": [
+      "2021",
+      "2022",
+      "2023"
+     ],
+     "metrics": [
+      {
+       "base_zh": "营业收入",
+       "by_period": [
+        {
+         "all_equal": false,
+         "fiscal_year": 2021,
+         "highest": {
+          "code": "600104",
+          "name": "上汽集团",
+          "value": {
+           "fraction": "18997865889002/25",
+           "value": 759914635560.08
+          }
+         },
+         "key": "2021",
+         "label": "2021 年",
+         "lowest": {
+          "code": "002594",
+          "name": "比亚迪",
+          "value": {
+           "fraction": "216142395000/1",
+           "value": 216142395000.0
+          }
+         },
+         "missing": [],
+         "n": 2,
+         "rows": [
+          {
+           "code": "600104",
+           "end": "2021-12-31",
+           "filed": "2022-04-30",
+           "method": "annual",
+           "name": "上汽集团",
+           "rank": 1,
+           "tie_count": 1,
+           "value": {
+            "fraction": "18997865889002/25",
+            "value": 759914635560.08
+           }
+          },
+          {
+           "code": "002594",
+           "end": "2021-12-31",
+           "filed": "2022-03-30",
+           "method": "annual",
+           "name": "比亚迪",
+           "rank": 2,
+           "tie_count": 1,
+           "value": {
+            "fraction": "216142395000/1",
+            "value": 216142395000.0
+           }
+          }
+         ],
+         "spread": {
+          "fraction": "13594306014002/25",
+          "value": 543772240560.08
+         }
+        },
+        {
+         "all_equal": false,
+         "fiscal_year": 2022,
+         "highest": {
+          "code": "600104",
+          "name": "上汽集团",
+          "value": {
+           "fraction": "72098752830203/100",
+           "value": 720987528302.03
+          }
+         },
+         "key": "2022",
+         "label": "2022 年",
+         "lowest": {
+          "code": "002594",
+          "name": "比亚迪",
+          "value": {
+           "fraction": "424060635000/1",
+           "value": 424060635000.0
+          }
+         },
+         "missing": [],
+         "n": 2,
+         "rows": [
+          {
+           "code": "600104",
+           "end": "2022-12-31",
+           "filed": "2023-04-29",
+           "method": "annual",
+           "name": "上汽集团",
+           "rank": 1,
+           "tie_count": 1,
+           "value": {
+            "fraction": "72098752830203/100",
+            "value": 720987528302.03
+           }
+          },
+          {
+           "code": "002594",
+           "end": "2022-12-31",
+           "filed": "2023-03-29",
+           "method": "annual",
+           "name": "比亚迪",
+           "rank": 2,
+           "tie_count": 1,
+           "value": {
+            "fraction": "424060635000/1",
+            "value": 424060635000.0
+           }
+          }
+         ],
+         "spread": {
+          "fraction": "29692689330203/100",
+          "value": 296926893302.03
+         }
+        },
+        {
+         "all_equal": false,
+         "fiscal_year": 2023,
+         "highest": {
+          "code": "600104",
+          "name": "上汽集团",
+          "value": {
+           "fraction": "36309955518487/50",
+           "value": 726199110369.74
+          }
+         },
+         "key": "2023",
+         "label": "2023 年",
+         "lowest": {
+          "code": "002594",
+          "name": "比亚迪",
+          "value": {
+           "fraction": "602315354000/1",
+           "value": 602315354000.0
+          }
+         },
+         "missing": [],
+         "n": 2,
+         "rows": [
+          {
+           "code": "600104",
+           "end": "2023-12-31",
+           "filed": "2024-03-30",
+           "method": "annual",
+           "name": "上汽集团",
+           "rank": 1,
+           "tie_count": 1,
+           "value": {
+            "fraction": "36309955518487/50",
+            "value": 726199110369.74
+           }
+          },
+          {
+           "code": "002594",
+           "end": "2023-12-31",
+           "filed": "2024-03-27",
+           "method": "annual",
+           "name": "比亚迪",
+           "rank": 2,
+           "tie_count": 1,
+           "value": {
+            "fraction": "602315354000/1",
+            "value": 602315354000.0
+           }
+          }
+         ],
+         "spread": {
+          "fraction": "6194187818487/50",
+          "value": 123883756369.74
+         }
+        }
+       ],
+       "direction": "neutral",
+       "metric_id": "revenue",
+       "order": "desc",
+       "unit": "元",
+       "zh_name": "营业收入"
+      }
+     ],
+     "period": {
+      "alignment": "fiscal",
+      "as_of": "2024-10-31",
+      "basis": "reported",
+      "contract": "period-v1",
+      "engine": "period",
+      "frequency": "annual",
+      "range": {
+       "count": 3,
+       "type": "latest"
+      },
+      "transform": {
+       "type": "level"
+      }
+     },
+     "values": [
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-04-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600104",
+       "currency": "CNY",
+       "evidence": [
+        "row:600104:2021"
+       ],
+       "id": "V0badc8a28caf",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "18997865889002/25",
+        "value": 759914635560.08
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2022-03-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "row:002594:2021"
+       ],
+       "id": "Vbb2e047a1f99",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2021-12-31",
+        "fiscal_year": 2021,
+        "key": "2021",
+        "label": "2021 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "216142395000/1",
+        "value": 216142395000.0
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-04-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600104",
+       "currency": "CNY",
+       "evidence": [
+        "row:600104:2022"
+       ],
+       "id": "V49c8704f31f8",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "72098752830203/100",
+        "value": 720987528302.03
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2023-03-29",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "row:002594:2022"
+       ],
+       "id": "Vf30ecca5e05e",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2022-12-31",
+        "fiscal_year": 2022,
+        "key": "2022",
+        "label": "2022 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "424060635000/1",
+        "value": 424060635000.0
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-03-30",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "600104",
+       "currency": "CNY",
+       "evidence": [
+        "row:600104:2023"
+       ],
+       "id": "V07dbd4479dcb",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "36309955518487/50",
+        "value": 726199110369.74
+       }
+      },
+      {
+       "accounting_standard": "中国企业会计准则",
+       "available_on": "2024-03-27",
+       "basis": {
+        "alignment": "fiscal",
+        "as_of": "2024-10-31",
+        "basis": "reported",
+        "frequency": "annual",
+        "transform": "level"
+       },
+       "company": "002594",
+       "currency": "CNY",
+       "evidence": [
+        "row:002594:2023"
+       ],
+       "id": "V9aac5dd1994f",
+       "metric_id": "revenue",
+       "missing_reason": null,
+       "period": {
+        "end": "2023-12-31",
+        "fiscal_year": 2023,
+        "key": "2023",
+        "label": "2023 年",
+        "start": null
+       },
+       "unit": "元",
+       "value": {
+        "fraction": "602315354000/1",
+        "value": 602315354000.0
+       }
+      }
+     ]
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 2021 年营业收入：上汽集团 7,599.15 亿元，比亚迪 2,161.42 亿元",
+     "R1 2022 年营业收入：上汽集团 7,209.88 亿元，比亚迪 4,240.61 亿元",
+     "R1 2023 年营业收入：上汽集团 7,261.99 亿元，比亚迪 6,023.15 亿元",
+     "R1 口径：只用截至 2024-10-31 已披露的数据"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "companies": [
+      "002594",
+      "600104"
+     ],
+     "metrics": [
+      "revenue"
+     ],
+     "period": {
+      "as_of": "2024-10-31",
+      "frequency": "annual",
+      "range": {
+       "count": 3,
+       "type": "latest"
+      }
+     }
+    },
+    "op": "company_compare",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "比亚迪、上汽集团 · 最近 3 个财年 · 营业收入",
+   "reason": null,
+   "source": "quarter"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

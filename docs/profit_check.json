@@ -1,0 +1,13 @@
+{
+  "symbol": "SH600519",
+  "years": 3,
+  "fields": [
+    "REPORT_DATE",
+    "OPERATE_INCOME",
+    "TOTAL_OPERATE_INCOME",
+    "NETPROFIT",
+    "PARENT_NETPROFIT"
+  ],
+  "different_profit": 3,
+  "different_revenue": 3
+}

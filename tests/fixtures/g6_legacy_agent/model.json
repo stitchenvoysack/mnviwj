@@ -1,0 +1,414 @@
+{
+  "alternative_perspective_evidence": [],
+  "budget": {
+    "cache_hits": 0,
+    "max_calls": 12,
+    "remaining_calls": 9,
+    "retry_count": 0,
+    "used_calls": 3
+  },
+  "charts": [],
+  "contrary_evidence": [],
+  "created_at": "2026-12-21T09:54:24.680486",
+  "degraded_mode": false,
+  "failed_checks": [],
+  "inconclusive_evidence": [],
+  "loaded_skills": [
+    "financial_semantics",
+    "research_design",
+    "eda",
+    "statistical_analysis",
+    "robustness_critique",
+    "research_writing"
+  ],
+  "mandatory_checks": {
+    "batch_no": 1,
+    "checks": [
+      {
+        "check_id": "compare_threshold_ge_10",
+        "check_type": "mandatory_threshold_sensitivity",
+        "details": {
+          "comparison_status": "compared",
+          "empty_group": false,
+          "group_diff_pp": 0.0,
+          "moved_companies": [
+            {
+              "code": "003",
+              "from_observed": true,
+              "name": "丙",
+              "to_observed": false
+            }
+          ],
+          "threshold_pp": 10
+        },
+        "plan_id": "PL_9057faba84f3",
+        "reason": "门槛调整为 >= 10",
+        "reason_code": "threshold_adjusted",
+        "ref_result_id": "RS_eb6918f29f90",
+        "result_id": "RS_aad1912671fb",
+        "status": "completed",
+        "summary_zh": "门槛 ≥ 10：组间差 +0.00 pp，换组 1 家",
+        "task_id": "compare"
+      },
+      {
+        "check_id": "compare_threshold_ge_20",
+        "check_type": "mandatory_threshold_sensitivity",
+        "details": {
+          "comparison_status": "compared",
+          "empty_group": false,
+          "group_diff_pp": 60.0,
+          "moved_companies": [
+            {
+              "code": "002",
+              "from_observed": true,
+              "name": "乙",
+              "to_observed": false
+            },
+            {
+              "code": "003",
+              "from_observed": true,
+              "name": "丙",
+              "to_observed": false
+            }
+          ],
+          "threshold_pp": 20
+        },
+        "plan_id": "PL_796574c7e09a",
+        "reason": "门槛调整为 >= 20",
+        "reason_code": "threshold_adjusted",
+        "ref_result_id": "RS_eb6918f29f90",
+        "result_id": "RS_072aac71e528",
+        "status": "completed",
+        "summary_zh": "门槛 ≥ 20：组间差 +60.00 pp，换组 2 家",
+        "task_id": "compare"
+      }
+    ],
+    "checks_version": "a4-mandatory-v1",
+    "completed_count": 2,
+    "failed_count": 0,
+    "next_round_no": 4,
+    "primary_plan_id": "PL_652ecdaf4da8",
+    "primary_result_id": "RS_eb6918f29f90",
+    "reused_existing": true,
+    "run_id": "MC_1735bf9ee6ce",
+    "skipped_count": 0,
+    "task_id": "compare"
+  },
+  "model_call_log": [
+    {
+      "error": null,
+      "latency_ms": 0.0,
+      "model": "mock-agent-model",
+      "ok": true,
+      "prompt_version": "c2-agent-v3",
+      "role": "explorer"
+    }
+  ],
+  "model_usage": {
+    "failures": 0,
+    "model_calls": 1,
+    "successes": 1
+  },
+  "model_version": "mock-agent-model",
+  "open_questions": [],
+  "per_company_summary": [
+    {
+      "code": "001",
+      "event_hit": true,
+      "metric_value": 20.0,
+      "name": "甲",
+      "next_outcome_pct": 6.0,
+      "observed": true,
+      "outcome_pct": 8.0
+    },
+    {
+      "code": "002",
+      "event_hit": false,
+      "metric_value": 15.0,
+      "name": "乙",
+      "next_outcome_pct": 6.0,
+      "observed": true,
+      "outcome_pct": 5.0
+    },
+    {
+      "code": "003",
+      "event_hit": true,
+      "metric_value": 5.0,
+      "name": "丙",
+      "next_outcome_pct": 4.0,
+      "observed": true,
+      "outcome_pct": 7.0
+    },
+    {
+      "code": "004",
+      "event_hit": false,
+      "metric_value": 0.0,
+      "name": "丁",
+      "next_outcome_pct": 6.0,
+      "observed": false,
+      "outcome_pct": 6.0
+    },
+    {
+      "code": "005",
+      "event_hit": true,
+      "metric_value": -5.0,
+      "name": "戊",
+      "next_outcome_pct": 8.0,
+      "observed": false,
+      "outcome_pct": 9.0
+    },
+    {
+      "code": "006",
+      "event_hit": false,
+      "metric_value": -10.0,
+      "name": "己",
+      "next_outcome_pct": 5.0,
+      "observed": false,
+      "outcome_pct": 3.0
+    }
+  ],
+  "primary_plan_id": "PL_652ecdaf4da8",
+  "primary_result_id": "RS_eb6918f29f90",
+  "prompt_version": "c2-agent-v3",
+  "question": "对研究 ST_a98b8a7d5d44（主结果 RS_eb6918f29f90）执行受控稳健性探索",
+  "run_id": "AR_5e78c15e180f",
+  "run_metrics": {
+    "completed_comparisons": 1,
+    "executed_checks": 1,
+    "model_requests": 1,
+    "rejected_requests": 0,
+    "skipped_requests": 0,
+    "valid_proposals": 1
+  },
+  "run_mode": "model",
+  "service_error": null,
+  "session_id": "fixture",
+  "skills_manifest": {
+    "skills": [
+      {
+        "exit_conditions": [
+          "全部指标通过字典依赖、年份窗口及行业覆盖检查，或明确返回 missing_data / clarify。"
+        ],
+        "skill_id": "financial_semantics",
+        "stage": "intake",
+        "title": "财务语义 Financial Semantics",
+        "trigger": "用户提出自然语言财报问题或请求切换/解释财务指标口径时触发。"
+      },
+      {
+        "exit_conditions": [
+          "主方案通过确认并完成 E1 持久化登记。"
+        ],
+        "skill_id": "research_design",
+        "stage": "primary",
+        "title": "研究设计 Research Design",
+        "trigger": "主方案已由用户确认，准备固定研究主假设、对照逻辑与父子追踪关系时触发。"
+      },
+      {
+        "exit_conditions": [
+          "样本有效数、有效基准年数及边界企业情况均已明确。"
+        ],
+        "skill_id": "eda",
+        "stage": "explore",
+        "title": "数据探索 EDA",
+        "trigger": "主分析前了解字段覆盖、样本规模、极值分布，或绘制图表绑定底表时触发。"
+      },
+      {
+        "exit_conditions": [
+          "完成精确计算，或在触发空组/小样本保护时安全终止比例推断。"
+        ],
+        "skill_id": "statistical_analysis",
+        "stage": "primary",
+        "title": "统计分析 Statistical Analysis",
+        "trigger": "执行分组比较、空组保护或切换事件/均值统计口径时触发。"
+      },
+      {
+        "exit_conditions": [
+          "达到最多 3 轮补充分析、预算耗尽、模型建议停止、触发小样本停止或用户中止。"
+        ],
+        "skill_id": "robustness_critique",
+        "stage": "supplemental",
+        "title": "反例审查 Robustness & Critique",
+        "trigger": "主分析完成后评估结论是否对门槛、单家敏感样本、基准年或替代盈利指标高度敏感时触发。"
+      },
+      {
+        "exit_conditions": [
+          "生成完整会话结论包并关联全部 E1 结果与声明引用。"
+        ],
+        "skill_id": "research_writing",
+        "stage": "synthesis",
+        "title": "研究写作 Research Writing",
+        "trigger": "汇总各轮支持证据、反例、缺失限制与剩余问题形成结构化研究结论时触发。"
+      }
+    ],
+    "version": "0.2.1"
+  },
+  "skills_version": "0.2.1",
+  "skipped_checks": [],
+  "snapshot_id": "f304def328e85a9c",
+  "steps": [
+    {
+      "call_id": "CL_26414cbf817f",
+      "empty_group": false,
+      "empty_groups": [],
+      "excluded": {},
+      "expected_criterion": "主分析分组人数、事件比例及组间差",
+      "exploratory": false,
+      "group_diff_pp": 33.333333333333336,
+      "groups": [
+        {
+          "down": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        {
+          "down": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        }
+      ],
+      "is_primary": true,
+      "parent_plan_id": null,
+      "plan_id": "PL_652ecdaf4da8",
+      "reason": "执行经用户确认的主分析方案并固化主结果。",
+      "result_id": "RS_eb6918f29f90",
+      "round_no": 1,
+      "skill_id": "statistical_analysis",
+      "step_no": 1,
+      "tool_name": "group_compare"
+    },
+    {
+      "call_id": "CL_2fb954e1ccc2",
+      "check_type": "threshold_sensitivity",
+      "comparison": {
+        "actual_removed_codes": [],
+        "added_codes": [],
+        "base_group_diff_pp": 33.333333333333336,
+        "base_is_zero": false,
+        "both_zero": false,
+        "check_type": "threshold_sensitivity",
+        "classification_note": null,
+        "comparability_reason": null,
+        "comparable": true,
+        "compare_direction": "positive",
+        "compare_group_diff_pp": 33.333333333333336,
+        "compare_is_zero": false,
+        "diff_disappeared": false,
+        "diff_emerged": false,
+        "direction_reversed": false,
+        "empty_group": false,
+        "empty_groups": [],
+        "estimand_differences": [],
+        "expected_criterion": "组间差异方向",
+        "group_diff_change_pp": 0.0,
+        "groups": [
+          {
+            "down": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          {
+            "down": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          }
+        ],
+        "inconclusive_reason": null,
+        "modification_hints": [],
+        "moved_companies": [],
+        "partial_exclusion_warning": null,
+        "plan_id": "PL_251db3a0dba4",
+        "reason": "检查阈值敏感性",
+        "removed_codes": [],
+        "requested_exclude_codes": [],
+        "result_id": "RS_bb40d6f0a750",
+        "sensitivity_flag": null,
+        "skill_id": "robustness_critique",
+        "unmatched_exclude_codes": []
+      },
+      "comparison_status": "supporting",
+      "empty_group": false,
+      "empty_groups": [],
+      "excluded": {},
+      "expected_criterion": "组间差异方向",
+      "exploratory": true,
+      "group_diff_pp": 33.333333333333336,
+      "groups": [
+        {
+          "down": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        {
+          "down": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        }
+      ],
+      "is_primary": false,
+      "moved_companies": [],
+      "parent_plan_id": "PL_652ecdaf4da8",
+      "partial_exclusion_warning": null,
+      "plan_id": "PL_251db3a0dba4",
+      "reason": "检查阈值敏感性",
+      "removed_codes": [],
+      "requested_exclude_codes": [],
+      "result_id": "RS_bb40d6f0a750",
+      "round_no": 2,
+      "skill_id": "robustness_critique",
+      "step_no": 2,
+      "tool_name": "group_compare",
+      "unmatched_exclude_codes": []
+    }
+  ],
+  "stop_explanation": "已完成主分析及全部 1 轮补充检验（达到默认上限 1 轮），输出全部支持与相反证据。",
+  "stop_reason": "max_extra_rounds_reached",
+  "study_id": "ST_a98b8a7d5d44",
+  "supporting_evidence": [
+    {
+      "actual_removed_codes": [],
+      "added_codes": [],
+      "base_group_diff_pp": 33.333333333333336,
+      "base_is_zero": false,
+      "both_zero": false,
+      "check_type": "threshold_sensitivity",
+      "classification_note": null,
+      "comparability_reason": null,
+      "comparable": true,
+      "compare_direction": "positive",
+      "compare_group_diff_pp": 33.333333333333336,
+      "compare_is_zero": false,
+      "diff_disappeared": false,
+      "diff_emerged": false,
+      "direction_reversed": false,
+      "empty_group": false,
+      "empty_groups": [],
+      "estimand_differences": [],
+      "expected_criterion": "组间差异方向",
+      "group_diff_change_pp": 0.0,
+      "groups": [
+        {
+          "down": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        {
+          "down": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        }
+      ],
+      "inconclusive_reason": null,
+      "modification_hints": [],
+      "moved_companies": [],
+      "partial_exclusion_warning": null,
+      "plan_id": "PL_251db3a0dba4",
+      "reason": "检查阈值敏感性",
+      "removed_codes": [],
+      "requested_exclude_codes": [],
+      "result_id": "RS_bb40d6f0a750",
+      "sensitivity_flag": null,
+      "skill_id": "robustness_critique",
+      "unmatched_exclude_codes": []
+    }
+  ]
+}

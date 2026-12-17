@@ -1,0 +1,11 @@
+{
+ "note": "韩国上市公司中文名对照，由组内维护；程序只读。键为 6 位股票代码。未列入的公司显示韩文名，英文名作为别名可检索。",
+ "companies": {
+  "005380": {"zh": "现代汽车", "aliases": ["现代", "Hyundai Motor"]},
+  "000270": {"zh": "起亚", "aliases": ["起亚汽车", "Kia"]},
+  "003620": {"zh": "KG Mobility", "aliases": ["双龙汽车", "KG 移动"]},
+  "000660": {"zh": "SK海力士", "aliases": ["海力士", "SK hynix"]},
+  "000990": {"zh": "DB HiTek", "aliases": ["东部高科"]},
+  "005930": {"zh": "三星电子", "aliases": ["三星", "Samsung Electronics"]}
+ }
+}

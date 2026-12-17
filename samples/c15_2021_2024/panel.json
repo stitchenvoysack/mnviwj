@@ -1,0 +1,417 @@
+{
+  "schema_version": "2.0",
+  "source": "AKShare 1.20.78 东财单公司年报接口 + 巨潮资讯 2023–2024 年报 PDF 抽核（C15 酒、饮料和精制茶制造业，36 家 × 4 年）",
+  "as_of": "2024-12-31",
+  "selection_as_of": "2024-12-31",
+  "report_periods": [
+    "2021-12-31",
+    "2022-12-31",
+    "2023-12-31",
+    "2024-12-31"
+  ],
+  "info_available_as_of": "2025-04-30",
+  "point_in_time_note": "as_of/selection_as_of=2024-12-31 为选样与报告期截止日；各期年报最晚公告日 info_available_as_of=2025-04-30，仅用于回顾性研究，不可视同 2024-12-31 时点已全部可得。",
+  "unit": "元",
+  "scope": "合并",
+  "industry_standard": "中国上市公司协会上市公司行业分类标准 (008001)",
+  "industry_version": "2024-12-31",
+  "license_scope": "public_research",
+  "fields": [
+    "cash",
+    "notes_receivable",
+    "ar",
+    "inventory",
+    "current_assets",
+    "fixed_assets",
+    "assets",
+    "ap",
+    "current_liabilities",
+    "total_liabilities",
+    "total_equity",
+    "parent_equity",
+    "revenue",
+    "cost_of_revenue",
+    "sales_expense",
+    "admin_expense",
+    "rd_expense",
+    "finance_expense",
+    "operating_profit",
+    "profit",
+    "parent_profit",
+    "operating_cash_flow",
+    "cash_for_long_term_assets"
+  ],
+  "value_states": {
+    "002568|2021|notes_receivable": "api_missing",
+    "002568|2022|notes_receivable": "api_missing",
+    "002568|2023|notes_receivable": "api_missing",
+    "002568|2024|notes_receivable": "api_missing",
+    "600059|2021|notes_receivable": "api_missing",
+    "600059|2022|notes_receivable": "api_missing",
+    "600059|2023|notes_receivable": "api_missing",
+    "600059|2024|notes_receivable": "api_missing",
+    "600616|2022|notes_receivable": "api_missing",
+    "601579|2021|notes_receivable": "api_missing",
+    "601579|2022|notes_receivable": "api_missing",
+    "601579|2023|notes_receivable": "api_missing",
+    "601579|2024|notes_receivable": "api_missing",
+    "000729|2021|notes_receivable": "api_missing",
+    "000929|2023|notes_receivable": "api_missing",
+    "000929|2024|notes_receivable": "reported_zero",
+    "000929|2024|rd_expense": "api_missing",
+    "002461|2021|notes_receivable": "api_missing",
+    "002461|2022|notes_receivable": "api_missing",
+    "002461|2023|notes_receivable": "api_missing",
+    "002461|2024|notes_receivable": "api_missing",
+    "600132|2021|notes_receivable": "api_missing",
+    "600132|2022|notes_receivable": "api_missing",
+    "600132|2023|notes_receivable": "api_missing",
+    "600132|2024|notes_receivable": "api_missing",
+    "600573|2021|notes_receivable": "api_missing",
+    "600573|2021|ar": "api_missing",
+    "600573|2022|notes_receivable": "api_missing",
+    "600573|2022|ar": "api_missing",
+    "600573|2023|notes_receivable": "api_missing",
+    "600573|2024|notes_receivable": "api_missing",
+    "600600|2023|notes_receivable": "not_separately_reported",
+    "600600|2024|notes_receivable": "not_separately_reported",
+    "000568|2021|notes_receivable": "api_missing",
+    "000568|2022|notes_receivable": "api_missing",
+    "000568|2023|notes_receivable": "api_missing",
+    "000568|2024|notes_receivable": "api_missing",
+    "000596|2021|notes_receivable": "api_missing",
+    "000596|2022|notes_receivable": "api_missing",
+    "000596|2023|notes_receivable": "api_missing",
+    "000596|2024|notes_receivable": "api_missing",
+    "000858|2023|notes_receivable": "api_missing",
+    "000995|2021|notes_receivable": "api_missing",
+    "000995|2021|rd_expense": "api_missing",
+    "000995|2022|notes_receivable": "api_missing",
+    "000995|2022|rd_expense": "api_missing",
+    "000995|2023|notes_receivable": "api_missing",
+    "000995|2023|rd_expense": "api_missing",
+    "000995|2024|rd_expense": "api_missing",
+    "002646|2021|notes_receivable": "api_missing",
+    "002646|2022|notes_receivable": "api_missing",
+    "002646|2023|notes_receivable": "api_missing",
+    "002646|2024|notes_receivable": "api_missing",
+    "600199|2021|notes_receivable": "api_missing",
+    "600199|2022|notes_receivable": "api_missing",
+    "600199|2023|notes_receivable": "api_missing",
+    "600199|2024|notes_receivable": "api_missing",
+    "600519|2021|notes_receivable": "api_missing",
+    "600519|2021|ar": "api_missing",
+    "600779|2021|notes_receivable": "api_missing",
+    "600779|2022|notes_receivable": "api_missing",
+    "600779|2023|notes_receivable": "api_missing",
+    "600779|2024|notes_receivable": "api_missing",
+    "600809|2021|notes_receivable": "api_missing",
+    "600809|2022|notes_receivable": "api_missing",
+    "600809|2023|notes_receivable": "not_separately_reported",
+    "600809|2024|notes_receivable": "not_separately_reported",
+    "603198|2021|notes_receivable": "api_missing",
+    "603198|2022|notes_receivable": "api_missing",
+    "603198|2024|notes_receivable": "api_missing",
+    "603369|2021|notes_receivable": "api_missing",
+    "603369|2022|notes_receivable": "api_missing",
+    "603369|2023|notes_receivable": "api_missing",
+    "603369|2024|notes_receivable": "api_missing",
+    "603919|2023|notes_receivable": "api_missing",
+    "603919|2024|notes_receivable": "api_missing",
+    "000848|2021|notes_receivable": "api_missing",
+    "000848|2022|notes_receivable": "api_missing",
+    "000848|2023|notes_receivable": "api_missing",
+    "000848|2024|notes_receivable": "api_missing",
+    "600300|2021|notes_receivable": "api_missing",
+    "600300|2022|notes_receivable": "api_missing",
+    "603711|2021|notes_receivable": "api_missing",
+    "603711|2022|notes_receivable": "api_missing",
+    "603711|2023|notes_receivable": "api_missing",
+    "603711|2024|notes_receivable": "api_missing"
+  },
+  "candidate_count": 36,
+  "kind": "eastmoney",
+  "release_stage": "d2-3-official",
+  "reports": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "annual_report": 2024,
+      "covers": [
+        2023,
+        2024
+      ],
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+      "balance_pages": "58-60",
+      "income_pages": "63-64",
+      "cashflow_pages": "66-67"
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "annual_report": 2024,
+      "covers": [
+        2023,
+        2024
+      ],
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414537.PDF",
+      "balance_pages": "50-51",
+      "income_pages": "54-55",
+      "cashflow_pages": "57-58"
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "annual_report": 2024,
+      "covers": [
+        2023,
+        2024
+      ],
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962014.PDF",
+      "balance_pages": "85-86",
+      "income_pages": "87",
+      "cashflow_pages": "88"
+    }
+  ],
+  "exclusions_summary": {
+    "em_pool_count": 68,
+    "confirmed_c15_count": 36,
+    "excluded_count": 32,
+    "sub_industry_counts": {
+      "其他酒类": 6,
+      "啤酒": 6,
+      "白酒": 19,
+      "软饮料": 5
+    },
+    "selection_rules": [
+      "截至 2024-12-31 证监会行业分类最新有效记录为 C15（酒、饮料和精制茶制造业）",
+      "排除 ST / *ST 风险警示公司",
+      "排除北交所/非沪深主板样本及 2019-12-31 后上市（未满 5 年）的公司"
+    ],
+    "excluded_candidates": [
+      {
+        "code": "920309",
+        "name": "菊乐股份",
+        "em_ind": "饮料乳品",
+        "reason": "北交所/非沪深主板样本，先排除"
+      },
+      {
+        "code": "920196",
+        "name": "南方乳业",
+        "em_ind": "饮料乳品",
+        "reason": "北交所/非沪深主板样本，先排除"
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "600238",
+        "name": "ST椰岛",
+        "em_ind": "非白酒",
+        "list_date": "2000-01-20",
+        "reason": "ST或风险警示公司"
+      },
+      {
+        "code": "605388",
+        "name": "均瑶健康",
+        "em_ind": "饮料乳品",
+        "list_date": "2020-08-18",
+        "reason": "上市未满5年（截至2024年末；上市日期 2020-08-18）"
+      },
+      {
+        "code": "300915",
+        "name": "海融科技",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "200596",
+        "name": "古井贡B",
+        "em_ind": "白酒Ⅱ",
+        "list_date": null,
+        "reason": "上市未满5年（截至2024年末；上市日期 None）"
+      },
+      {
+        "code": "002910",
+        "name": "庄园牧场",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "605337",
+        "name": "李子园",
+        "em_ind": "饮料乳品",
+        "list_date": "2021-02-08",
+        "reason": "上市未满5年（截至2024年末；上市日期 2021-02-08）"
+      },
+      {
+        "code": "600084",
+        "name": "*ST尼雅",
+        "em_ind": "非白酒",
+        "list_date": "1997-07-11",
+        "reason": "ST或风险警示公司"
+      },
+      {
+        "code": "002570",
+        "name": "贝因美",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "002329",
+        "name": "皇氏集团",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "001318",
+        "name": "阳光乳业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "000752",
+        "name": "*ST西发",
+        "em_ind": "非白酒",
+        "list_date": "1997-06-25",
+        "reason": "ST或风险警示公司"
+      },
+      {
+        "code": "605300",
+        "name": "佳禾食品",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "600543",
+        "name": "*ST莫高",
+        "em_ind": "非白酒",
+        "list_date": "2004-03-24",
+        "reason": "ST或风险警示公司"
+      },
+      {
+        "code": "600429",
+        "name": "三元股份",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "300106",
+        "name": "西部牧业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "300892",
+        "name": "品渥食品",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 零售业）"
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "600365",
+        "name": "ST通葡",
+        "em_ind": "非白酒",
+        "reason": "证监会行业分类非C15（实际为 零售业）"
+      },
+      {
+        "code": "920786",
+        "name": "骑士乳业",
+        "em_ind": "饮料乳品",
+        "reason": "北交所/非沪深主板样本，先排除"
+      },
+      {
+        "code": "200869",
+        "name": "张裕B",
+        "em_ind": "非白酒",
+        "list_date": null,
+        "reason": "上市未满5年（截至2024年末；上市日期 None）"
+      },
+      {
+        "code": "300898",
+        "name": "熊猫乳品",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "605499",
+        "name": "东鹏饮料",
+        "em_ind": "饮料乳品",
+        "list_date": "2021-05-27",
+        "reason": "上市未满5年（截至2024年末；上市日期 2021-05-27）"
+      },
+      {
+        "code": "600597",
+        "name": "光明乳业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "600419",
+        "name": "天润乳业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "002732",
+        "name": "燕塘乳业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "000523",
+        "name": "红棉股份",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 农副食品加工业）"
+      },
+      {
+        "code": "300997",
+        "name": "欢乐家",
+        "em_ind": "饮料乳品",
+        "list_date": "2021-06-02",
+        "reason": "上市未满5年（截至2024年末；上市日期 2021-06-02）"
+      },
+      {
+        "code": "600882",
+        "name": "妙可蓝多",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      },
+      {
+        "code": "002946",
+        "name": "新乳业",
+        "em_ind": "饮料乳品",
+        "reason": "证监会行业分类非C15（实际为 食品制造业）"
+      }
+    ]
+  },
+  "spot_check_summary": {
+    "crosscheck_doc": "docs/d2_3_annual_crosscheck.json",
+    "total_cells": 138,
+    "numeric_checked": 134,
+    "numeric_matched": 134,
+    "blank_not_separately_reported": 4,
+    "comparative_2023_checked": 67,
+    "comparative_2023_matched": 67,
+    "all_consistent": true
+  },
+  "dataset_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+  "verification_ledgers": [
+    {
+      "path": "docs/d2_3_auto_validation_ledger.json",
+      "basis": "auto_check:d2_3_validation_ledger"
+    },
+    {
+      "path": "docs/d2_3_annual_crosscheck.json",
+      "basis": "docs/d2_3_annual_crosscheck.json"
+    }
+  ]
+}

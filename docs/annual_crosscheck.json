@@ -1,0 +1,247 @@
+{
+  "akshare": "1.20.78",
+  "matched": 24,
+  "checked": 24,
+  "fields": [
+    {
+      "code": "600519",
+      "date": "2022-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "20937144.00",
+      "api_value": "20937144.0",
+      "notice_date": "2023-03-31 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2022-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "254500826096.02",
+      "api_value": "254500826096.02",
+      "notice_date": "2023-03-31 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2023-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "60373410.41",
+      "api_value": "60373410.41",
+      "notice_date": "2024-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2023-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "272699660092.25",
+      "api_value": "272699660092.25",
+      "notice_date": "2024-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2024-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "18974192.75",
+      "api_value": "18974192.75",
+      "notice_date": "2025-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2024-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "298944579918.70",
+      "api_value": "298944579918.7",
+      "notice_date": "2025-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2022-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "124099843771.99",
+      "api_value": "124099843771.99",
+      "notice_date": "2023-03-31 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2022-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "65376039957.88",
+      "api_value": "65376039957.88",
+      "notice_date": "2023-03-31 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2023-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "147693604994.14",
+      "api_value": "147693604994.14",
+      "notice_date": "2024-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2023-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "77521476277.80",
+      "api_value": "77521476277.8",
+      "notice_date": "2024-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2024-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "170899152276.34",
+      "api_value": "170899152276.34",
+      "notice_date": "2025-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600519",
+      "date": "2024-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "89334728025.90",
+      "api_value": "89334728025.9",
+      "notice_date": "2025-04-03 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2022-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "542856.16",
+      "api_value": "542856.16",
+      "notice_date": "2023-04-28 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2022-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "36690582226.65",
+      "api_value": "36690582226.65",
+      "notice_date": "2023-04-28 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2023-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "231112.47",
+      "api_value": "231112.47",
+      "notice_date": "2024-04-26 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2023-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "44095837995.19",
+      "api_value": "44095837995.19",
+      "notice_date": "2024-04-26 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2024-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "ACCOUNTS_RECE",
+      "report_value": "75276.00",
+      "api_value": "75276.0",
+      "notice_date": "2025-04-30 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2024-12-31",
+      "endpoint": "stock_balance_sheet_by_yearly_em",
+      "field": "TOTAL_ASSETS",
+      "report_value": "53495197888.51",
+      "api_value": "53495197888.51",
+      "notice_date": "2025-04-30 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2022-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "26213860718.30",
+      "api_value": "26213860718.3",
+      "notice_date": "2023-04-28 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2022-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "8156993796.53",
+      "api_value": "8156993796.53",
+      "notice_date": "2023-04-28 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2023-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "31928483054.02",
+      "api_value": "31928483054.02",
+      "notice_date": "2024-04-26 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2023-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "10458534732.12",
+      "api_value": "10458534732.12",
+      "notice_date": "2024-04-26 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2024-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "OPERATE_INCOME",
+      "report_value": "36010992321.46",
+      "api_value": "36010992321.46",
+      "notice_date": "2025-04-30 00:00:00",
+      "match": true
+    },
+    {
+      "code": "600809",
+      "date": "2024-12-31",
+      "endpoint": "stock_profit_sheet_by_yearly_em",
+      "field": "NETPROFIT",
+      "report_value": "12253094625.74",
+      "api_value": "12253094625.74",
+      "notice_date": "2025-04-30 00:00:00",
+      "match": true
+    }
+  ]
+}

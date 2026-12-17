@@ -1,0 +1,14 @@
+{
+  "kind": "manual",
+  "source": "六家虚构企业，仅作测试",
+  "as_of": "2026-12-13",
+  "unit": "万元",
+  "scope": "合并",
+  "industry_version": "模拟制造业",
+  "columns": {
+    "ar": "应收账款",
+    "revenue": "营业收入",
+    "assets": "总资产",
+    "profit": "净利润"
+  }
+}

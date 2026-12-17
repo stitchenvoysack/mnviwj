@@ -1,0 +1,108 @@
+{
+ "02_cross_currency_diff": {
+  "errors": [
+   [
+    "R3",
+    "mixed_currency"
+   ]
+  ]
+ },
+ "02_ratio_diff": {
+  "change": null,
+  "currency": "JPY",
+  "items": 1,
+  "keys": null,
+  "n": null,
+  "signals": []
+ },
+ "02_same_currency_diff": {
+  "change": null,
+  "currency": "USD",
+  "items": 1,
+  "keys": null,
+  "n": null,
+  "signals": []
+ },
+ "03_units_diff": {
+  "errors": [
+   [
+    "R3",
+    "diff_mismatch"
+   ]
+  ]
+ },
+ "04_basis_diff": {
+  "errors": [
+   [
+    "R3",
+    "diff_mismatch"
+   ]
+  ]
+ },
+ "07_cross_2017-01-01": {
+  "change": null,
+  "currency": null,
+  "items": 0,
+  "keys": null,
+  "n": 0,
+  "signals": [
+   "insufficient_periods"
+  ]
+ },
+ "07_cross_2019-05-01": {
+  "change": null,
+  "currency": null,
+  "items": 0,
+  "keys": null,
+  "n": 0,
+  "signals": [
+   "small_sample",
+   "high_missing"
+  ]
+ },
+ "07_trend_2017-01-01": {
+  "change": null,
+  "currency": null,
+  "items": 0,
+  "keys": [],
+  "n": null,
+  "signals": [
+   "insufficient_periods"
+  ]
+ },
+ "07_trend_2019-05-01": {
+  "change": null,
+  "currency": null,
+  "items": 0,
+  "keys": [
+   "2019Q1"
+  ],
+  "n": null,
+  "signals": [
+   "insufficient_periods"
+  ]
+ },
+ "08_replay": {
+  "clean": true,
+  "map_tampered": false,
+  "tag_tampered": false
+ },
+ "10_mixed_subset": {
+  "errors": [
+   [
+    "R2",
+    "mixed_currency"
+   ]
+  ]
+ },
+ "10_usd_subset": {
+  "change": null,
+  "currency": "USD",
+  "items": 0,
+  "keys": null,
+  "n": 2,
+  "signals": [
+   "small_sample"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "b0_frozen/annual_bundle.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "b0_frozen/demo_bundle.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "b0_frozen/private_bundle.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_c15_company_lookup.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_c15_compare.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_c15_dupont.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_c15_peer_compare.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_c15_screen.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_us_sic3711_peer_compare.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/quick_us_sic3711_screen.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": null
+ },
+ "g2_7_frozen/research_cn_1858ffc4_1_audit.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ },
+ "g2_7_frozen/research_cn_1858ffc4_1_share.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ },
+ "g2_7_frozen/research_cn_1858ffc4_2_audit.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ },
+ "g2_7_frozen/research_cn_1858ffc4_2_share.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ },
+ "g2_7_frozen/research_us_sic3711_1_audit.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ },
+ "g2_7_frozen/research_us_sic3711_1_share.zip": {
+  "mismatches": 0,
+  "ok": true,
+  "status": "replayed"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "quick": [
+  {
+   "file": "quick_c15_company_lookup.zip",
+   "sample": "c15",
+   "question": "2024年贵州茅台的毛利率和净利率是多少",
+   "task": "company_lookup",
+   "sha256": "4b20d8db7557ec5b758cf17bcd88f83576774cd2752274de32e6652a06786f64"
+  },
+  {
+   "file": "quick_c15_peer_compare.zip",
+   "sample": "c15",
+   "question": "2024年贵州茅台的资产负债率在同业中排第几",
+   "task": "peer_compare",
+   "sha256": "c9045c60972b7faee4e34bbdccf15d81a275d272e5c7b617f786d6c98fc7d434"
+  },
+  {
+   "file": "quick_c15_screen.zip",
+   "sample": "c15",
+   "question": "2024年毛利率大于60%且资产负债率小于30%的公司有哪些",
+   "task": "screen",
+   "sha256": "65e3b973d4e35992cf29d6c20133834afeb51035fc0bd869e5b8fc3265211d60"
+  },
+  {
+   "file": "quick_c15_dupont.zip",
+   "sample": "c15",
+   "question": "贵州茅台2024年ROE变化做杜邦分解",
+   "task": "dupont",
+   "sha256": "dc7462737018854a3bf092a84d26a75f415fc07f7e80672374828fbdccda4e58"
+  },
+  {
+   "file": "quick_c15_compare.zip",
+   "sample": "c15",
+   "question": "2023年净利率大于20%的公司，次年净利率更容易上升吗",
+   "task": "compare",
+   "sha256": "9634ff627ffbb2b20e329e4aa5cfb7d49275cad568fddc36d1712120d4942d85"
+  },
+  {
+   "file": "quick_us_sic3711_peer_compare.zip",
+   "sample": "us_sic3711",
+   "question": "2025年特斯拉的毛利率在同业中排第几",
+   "task": "peer_compare",
+   "sha256": "c4570074e210a504a241d78e6c79748237d6cea79784648a87be092d72302a68"
+  },
+  {
+   "file": "quick_us_sic3711_screen.zip",
+   "sample": "us_sic3711",
+   "question": "2025年毛利率大于10%的公司有哪些",
+   "task": "screen",
+   "sha256": "3c2c0326e9314d585c9c1583fedad7bd5cec82ffcd78541298ee02eb948337f5"
+  }
+ ],
+ "research": [
+  {
+   "file": "research_cn_1858ffc4_1_share.zip",
+   "sample": "cn_1858ffc4",
+   "question": "长安汽车利润为什么下降",
+   "variant": "share",
+   "sha256": "94e41fe4c20cc71b883f2885846b54abcf38d401aec11c2e946525f54a3e66c9"
+  },
+  {
+   "file": "research_cn_1858ffc4_1_audit.zip",
+   "sample": "cn_1858ffc4",
+   "question": "长安汽车利润为什么下降",
+   "variant": "audit",
+   "sha256": "6cceb3af663474b501bec71eb287560e9bbba9576d420ff82369ee6c95a5c59b"
+  },
+  {
+   "file": "research_cn_1858ffc4_2_share.zip",
+   "sample": "cn_1858ffc4",
+   "question": "比亚迪和长城汽车谁的毛利率更高？",
+   "variant": "share",
+   "sha256": "63f35ff662180a3ceab400dfafc2f4269acc7392a49644541671abbe965f0558"
+  },
+  {
+   "file": "research_cn_1858ffc4_2_audit.zip",
+   "sample": "cn_1858ffc4",
+   "question": "比亚迪和长城汽车谁的毛利率更高？",
+   "variant": "audit",
+   "sha256": "26826a780ad80f14f52eee02eb55e842f3c7868622940189e0fa089d822ba32e"
+  },
+  {
+   "file": "research_us_sic3711_1_share.zip",
+   "sample": "us_sic3711",
+   "question": "特斯拉利润增长，钱收回来了吗",
+   "variant": "share",
+   "sha256": "d51c52f5c40e8f2dce361532ca2c25678a7fade33d65b73281a0f3a90f2eaeef"
+  },
+  {
+   "file": "research_us_sic3711_1_audit.zip",
+   "sample": "us_sic3711",
+   "question": "特斯拉利润增长，钱收回来了吗",
+   "variant": "audit",
+   "sha256": "e8c6d2d1a84f2080fbf6ad2972412bcb26c342a9fa9857b60f2f04e7f54d5e6f"
+  }
+ ]
+}

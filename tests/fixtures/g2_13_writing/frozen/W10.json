@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "W10",
+  "category": "compare",
+  "sample": "us_sic3711",
+  "mode": "quick",
+  "question": "福特和特斯拉哪个厉害",
+  "source": "网页提问记录（开发期）",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": null,
+  "parse_rule": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "compare_dimension",
+    "question": "要从哪个方面比较福特汽车（Ford Motor）、特斯拉（Tesla）？",
+    "options": [
+     "比盈利能力（总资产收益率（ROA）、销售净利率、净资产收益率（ROE））",
+     "比成长能力（营业收入同比增速、净利润同比增速、总资产同比增速）",
+     "比偿债能力（资产负债率、流动比率、利息保障倍数）",
+     "比现金流质量（净现比、经营现金流营收比、自由现金流）",
+     "比规模（营业收入、总资产、净利润）"
+    ]
+   },
+   "reason": null
+  },
+  "parse_model": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "compare_dimension",
+    "question": "你想从哪个方面比较福特和特斯拉？请选一个方向，我再帮你对比两家公司同一口径的财报指标。",
+    "options": [
+     "盈利能力（如毛利率、销售净利率、ROE）",
+     "成长能力（如营业收入、净利润同比增速）",
+     "偿债能力（如资产负债率、流动比率、利息保障倍数）",
+     "现金流质量（如经营现金流净额、自由现金流、净现比）",
+     "运营效率（如应收账款周转天数、存货周转天数、总资产周转率）",
+     "规模（如营业收入、总资产、归母净利润）"
+    ]
+   },
+   "reason": null
+  }
+ }
+}

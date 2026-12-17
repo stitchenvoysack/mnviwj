@@ -1,0 +1,474 @@
+{
+  "dataset": "7f4e606e371f034f7921cc90509607654ff1c9e80f163f0925c7b8215069ec71",
+  "ops_version": "g3-ops-v9",
+  "program": {
+    "steps": [
+      {
+        "args": {
+          "company": "001",
+          "metrics": [
+            "revenue",
+            "net_margin"
+          ],
+          "years": [
+            2023,
+            2024
+          ]
+        },
+        "id": "R1",
+        "op": "series"
+      },
+      {
+        "args": {
+          "metric": "net_margin",
+          "order": "desc",
+          "target": "001",
+          "year": 2024
+        },
+        "id": "R2",
+        "op": "cross_section"
+      }
+    ]
+  },
+  "program_digest": "33caaabdeb463761cc75c443fe2c80447b0f0025a652aa408166492da3d16df4",
+  "results": [
+    {
+      "args": {
+        "company": "001",
+        "metrics": [
+          "revenue",
+          "net_margin"
+        ],
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "digest": "3f8fa49a8498a0609135cebdb4c988e338b7573233e121d74320200e45eddaed",
+      "op": "series",
+      "output": {
+        "company": "001",
+        "comparability": {
+          "accounting_standards": [
+            "中国企业会计准则"
+          ],
+          "basis": {
+            "alignment": "fiscal",
+            "as_of": null,
+            "basis": "reported",
+            "frequency": "annual",
+            "transform": "level"
+          },
+          "contract": "fin-value-v1",
+          "currency": "CNY",
+          "n_missing": 0,
+          "n_values": 4,
+          "units": [
+            "%",
+            "元"
+          ]
+        },
+        "metrics": [
+          {
+            "available_n": 2,
+            "metric_id": "revenue",
+            "points": [
+              {
+                "reason": null,
+                "value": {
+                  "fraction": "1100/1",
+                  "value": 1100.0
+                },
+                "year": 2023
+              },
+              {
+                "delta_from_prev": {
+                  "fraction": "100/1",
+                  "value": 100.0
+                },
+                "direction": "increase",
+                "prev_year": 2023,
+                "reason": null,
+                "value": {
+                  "fraction": "1200/1",
+                  "value": 1200.0
+                },
+                "year": 2024
+              }
+            ],
+            "unit": "元",
+            "zh_name": "营业收入"
+          },
+          {
+            "available_n": 2,
+            "metric_id": "net_margin",
+            "points": [
+              {
+                "reason": null,
+                "value": {
+                  "fraction": "80/11",
+                  "value": 7.2727272727272725
+                },
+                "year": 2023
+              },
+              {
+                "delta_from_prev": {
+                  "fraction": "-39/22",
+                  "value": -1.7727272727272727
+                },
+                "direction": "decrease",
+                "prev_year": 2023,
+                "reason": null,
+                "value": {
+                  "fraction": "11/2",
+                  "value": 5.5
+                },
+                "year": 2024
+              }
+            ],
+            "unit": "%",
+            "zh_name": "销售净利率"
+          }
+        ],
+        "name": "甲",
+        "values": [
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "001",
+            "currency": "CNY",
+            "evidence": [
+              "row:001:2023"
+            ],
+            "id": "Vdc84532d01f5",
+            "metric_id": "revenue",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2023,
+              "key": "2023",
+              "label": "2023 财年",
+              "start": null
+            },
+            "unit": "元",
+            "value": {
+              "fraction": "1100/1",
+              "value": 1100.0
+            }
+          },
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "001",
+            "currency": "CNY",
+            "evidence": [
+              "row:001:2024"
+            ],
+            "id": "V3238990482a2",
+            "metric_id": "revenue",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2024,
+              "key": "2024",
+              "label": "2024 财年",
+              "start": null
+            },
+            "unit": "元",
+            "value": {
+              "fraction": "1200/1",
+              "value": 1200.0
+            }
+          },
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "001",
+            "currency": null,
+            "evidence": [
+              "row:001:2023"
+            ],
+            "id": "V5aec2f779593",
+            "metric_id": "net_margin",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2023,
+              "key": "2023",
+              "label": "2023 财年",
+              "start": null
+            },
+            "unit": "%",
+            "value": {
+              "fraction": "80/11",
+              "value": 7.2727272727272725
+            }
+          },
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "001",
+            "currency": null,
+            "evidence": [
+              "row:001:2024"
+            ],
+            "id": "V8841ec423eff",
+            "metric_id": "net_margin",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2024,
+              "key": "2024",
+              "label": "2024 财年",
+              "start": null
+            },
+            "unit": "%",
+            "value": {
+              "fraction": "11/2",
+              "value": 5.5
+            }
+          }
+        ],
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "reason": null,
+      "result_id": "R1",
+      "signals": []
+    },
+    {
+      "args": {
+        "metric": "net_margin",
+        "order": "desc",
+        "target": "001",
+        "year": 2024
+      },
+      "digest": "3af2843ab899cbc8c7d3e8e523ab3ffd896fa34b2a1f404daa00b9038387eaab",
+      "op": "cross_section",
+      "output": {
+        "basis": "制造业",
+        "comparability": {
+          "accounting_standards": [
+            "中国企业会计准则"
+          ],
+          "basis": {
+            "alignment": "fiscal",
+            "as_of": null,
+            "basis": "reported",
+            "frequency": "annual",
+            "transform": "level"
+          },
+          "contract": "fin-value-v1",
+          "currency": null,
+          "n_missing": 0,
+          "n_values": 2,
+          "units": [
+            "%"
+          ]
+        },
+        "excluded": {},
+        "members": [
+          {
+            "code": "001",
+            "name": "甲",
+            "percentile": {
+              "fraction": "75/1",
+              "value": 75.0
+            },
+            "rank": 1,
+            "tie_count": 1,
+            "value": {
+              "fraction": "11/2",
+              "value": 5.5
+            }
+          },
+          {
+            "code": "002",
+            "name": "乙",
+            "percentile": {
+              "fraction": "25/1",
+              "value": 25.0
+            },
+            "rank": 2,
+            "tie_count": 1,
+            "value": {
+              "fraction": "5/1",
+              "value": 5.0
+            }
+          }
+        ],
+        "metric_id": "net_margin",
+        "n": 2,
+        "order": "desc",
+        "order_default": false,
+        "periods": {
+          "available": false,
+          "note": "样本没有记录期末日期，无法检查财年是否对齐"
+        },
+        "stats": {
+          "histogram": [
+            {
+              "count": 2,
+              "hi": 5.5,
+              "lo": 5.0
+            }
+          ],
+          "max": {
+            "fraction": "11/2",
+            "value": 5.5
+          },
+          "median": {
+            "fraction": "21/4",
+            "value": 5.25
+          },
+          "min": {
+            "fraction": "5/1",
+            "value": 5.0
+          },
+          "q1": {
+            "fraction": "41/8",
+            "value": 5.125
+          },
+          "q3": {
+            "fraction": "43/8",
+            "value": 5.375
+          }
+        },
+        "target": {
+          "available": true,
+          "code": "001",
+          "diff_vs_median": {
+            "fraction": "1/4",
+            "value": 0.25
+          },
+          "name": "甲",
+          "percentile": {
+            "fraction": "75/1",
+            "value": 75.0
+          },
+          "rank": 1,
+          "tie_count": 1,
+          "value": {
+            "fraction": "11/2",
+            "value": 5.5
+          }
+        },
+        "unit": "%",
+        "values": [
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "001",
+            "currency": null,
+            "evidence": [
+              "row:001:2024"
+            ],
+            "id": "V8841ec423eff",
+            "metric_id": "net_margin",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2024,
+              "key": "2024",
+              "label": "2024 财年",
+              "start": null
+            },
+            "unit": "%",
+            "value": {
+              "fraction": "11/2",
+              "value": 5.5
+            }
+          },
+          {
+            "accounting_standard": "中国企业会计准则",
+            "available_on": null,
+            "basis": {
+              "alignment": "fiscal",
+              "as_of": null,
+              "basis": "reported",
+              "frequency": "annual",
+              "transform": "level"
+            },
+            "company": "002",
+            "currency": null,
+            "evidence": [
+              "row:002:2024"
+            ],
+            "id": "V08f72b63071b",
+            "metric_id": "net_margin",
+            "missing_reason": null,
+            "period": {
+              "end": null,
+              "fiscal_year": 2024,
+              "key": "2024",
+              "label": "2024 财年",
+              "start": null
+            },
+            "unit": "%",
+            "value": {
+              "fraction": "5/1",
+              "value": 5.0
+            }
+          }
+        ],
+        "year": 2024,
+        "zh_name": "销售净利率"
+      },
+      "reason": null,
+      "result_id": "R2",
+      "signals": [
+        {
+          "code": "small_sample",
+          "message": "有效样本只有 2 家",
+          "n": 2
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "code": "small_sample",
+      "message": "有效样本只有 2 家",
+      "n": 2,
+      "result_id": "R2"
+    }
+  ],
+  "template": "general"
+}

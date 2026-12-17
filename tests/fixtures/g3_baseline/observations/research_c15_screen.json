@@ -1,0 +1,445 @@
+[
+ {
+  "engine": "rule",
+  "export": {
+   "files": [
+    "data/panel.csv",
+    "data/panel.json",
+    "facts.json",
+    "manifest.json",
+    "report.md",
+    "research.json"
+   ],
+   "manifest_replay_status": null,
+   "packaging": {},
+   "replay": {
+    "mismatches": 0,
+    "ok": true,
+    "status": "replayed"
+   }
+  },
+  "export_limited": null,
+  "facts": [
+   "2024 年 36 家参与筛选，7 家满足全部条件：贵州茅台、五粮液、口子窖、迎驾贡酒、洋河股份、酒鬼酒、金徽酒。"
+  ],
+  "guards": [],
+  "limitations": [],
+  "pending": [],
+  "program_run": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "ops_version": "g3-ops-v9",
+   "program_digest": "8b3ac618868408c3f4eebeb8e74db816246a7216b5d55671af519cb45ce2f9a8"
+  },
+  "q": "2024年毛利率大于60%且资产负债率小于30%的公司有哪些",
+  "results": [
+   {
+    "currency": null,
+    "op": "peer_set",
+    "output": {
+     "basis": "酒、饮料和精制茶制造业",
+     "members": [
+      {
+       "code": "000568",
+       "name": "泸州老窖"
+      },
+      {
+       "code": "000596",
+       "name": "古井贡酒"
+      },
+      {
+       "code": "000729",
+       "name": "燕京啤酒"
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒"
+      },
+      {
+       "code": "000848",
+       "name": "承德露露"
+      },
+      {
+       "code": "000858",
+       "name": "五粮液"
+      },
+      {
+       "code": "000860",
+       "name": "顺鑫农业"
+      },
+      {
+       "code": "000869",
+       "name": "张裕A"
+      },
+      {
+       "code": "000929",
+       "name": "兰州黄河"
+      },
+      {
+       "code": "000995",
+       "name": "皇台酒业"
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份"
+      },
+      {
+       "code": "002461",
+       "name": "珠江啤酒"
+      },
+      {
+       "code": "002568",
+       "name": "百润股份"
+      },
+      {
+       "code": "002646",
+       "name": "天佑德酒"
+      },
+      {
+       "code": "600059",
+       "name": "古越龙山"
+      },
+      {
+       "code": "600132",
+       "name": "重庆啤酒"
+      },
+      {
+       "code": "600189",
+       "name": "泉阳泉"
+      },
+      {
+       "code": "600197",
+       "name": "伊力特"
+      },
+      {
+       "code": "600199",
+       "name": "金种子酒"
+      },
+      {
+       "code": "600300",
+       "name": "维维股份"
+      },
+      {
+       "code": "600519",
+       "name": "贵州茅台"
+      },
+      {
+       "code": "600559",
+       "name": "老白干酒"
+      },
+      {
+       "code": "600573",
+       "name": "惠泉啤酒"
+      },
+      {
+       "code": "600600",
+       "name": "青岛啤酒"
+      },
+      {
+       "code": "600616",
+       "name": "金枫酒业"
+      },
+      {
+       "code": "600702",
+       "name": "舍得酒业"
+      },
+      {
+       "code": "600779",
+       "name": "水井坊"
+      },
+      {
+       "code": "600809",
+       "name": "山西汾酒"
+      },
+      {
+       "code": "601579",
+       "name": "会稽山"
+      },
+      {
+       "code": "603156",
+       "name": "养元饮品"
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒"
+      },
+      {
+       "code": "603369",
+       "name": "今世缘"
+      },
+      {
+       "code": "603589",
+       "name": "口子窖"
+      },
+      {
+       "code": "603711",
+       "name": "香飘飘"
+      },
+      {
+       "code": "603779",
+       "name": "威龙股份"
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒"
+      }
+     ],
+     "mode": "industry",
+     "n": 36,
+     "year": 2024
+    },
+    "result_id": "R1",
+    "signals": [],
+    "summary": [
+     "R1 比较对象：酒、饮料和精制茶制造业，2024 年共 36 家"
+    ]
+   },
+   {
+    "currency": null,
+    "op": "screen",
+    "output": {
+     "basis": "R1 名单",
+     "cutoff_tie_extended": false,
+     "eligible_n": 36,
+     "excluded": {},
+     "funnel": [
+      {
+       "filtered_out_codes": [
+        "000729",
+        "000848",
+        "000860",
+        "000869",
+        "000929",
+        "002461",
+        "002646",
+        "600059",
+        "600132",
+        "600189",
+        "600197",
+        "600199",
+        "600300",
+        "600573",
+        "600600",
+        "600616",
+        "601579",
+        "603156",
+        "603711",
+        "603779"
+       ],
+       "input_count": 36,
+       "metric": "gross_margin_pct",
+       "op": "gt",
+       "passed_count": 16,
+       "step": 1,
+       "threshold": {
+        "fraction": "60/1",
+        "value": 60.0
+       },
+       "zh_name": "毛利率"
+      },
+      {
+       "filtered_out_codes": [
+        "000568",
+        "000596",
+        "000995",
+        "002568",
+        "600559",
+        "600702",
+        "600779",
+        "600809",
+        "603369"
+       ],
+       "input_count": 16,
+       "metric": "debt_to_assets",
+       "op": "lt",
+       "passed_count": 7,
+       "step": 2,
+       "threshold": {
+        "fraction": "30/1",
+        "value": 30.0
+       },
+       "zh_name": "资产负债率"
+      }
+     ],
+     "matched": [
+      {
+       "code": "600519",
+       "name": "贵州茅台",
+       "rank": 1,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "56933264798100/2989445799187",
+         "value": 19.044755658
+        },
+        "gross_margin_pct": {
+         "fraction": "785548349541800/8544957613817",
+         "value": 91.931216636
+        }
+       }
+      },
+      {
+       "code": "000858",
+       "name": "五粮液",
+       "rank": 2,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "518574249714800/18825221870417",
+         "value": 27.546780234
+        },
+        "gross_margin_pct": {
+         "fraction": "68713755238960/891751783227",
+         "value": 77.054799925
+        }
+       }
+      },
+      {
+       "code": "603589",
+       "name": "口子窖",
+       "rank": 3,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "31445784627500/1365894841761",
+         "value": 23.022112439
+        },
+        "gross_margin_pct": {
+         "fraction": "14954100390200/200490178757",
+         "value": 74.587695432
+        }
+       }
+      },
+      {
+       "code": "603198",
+       "name": "迎驾贡酒",
+       "rank": 4,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "35175979112000/1338929909001",
+         "value": 26.271710622
+        },
+        "gross_margin_pct": {
+         "fraction": "27149745949550/367188452969",
+         "value": 73.939541753
+        }
+       }
+      },
+      {
+       "code": "002304",
+       "name": "洋河股份",
+       "rank": 5,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "78261096828700/3367263260981",
+         "value": 23.241751762
+        },
+        "gross_margin_pct": {
+         "fraction": "52812696592250/721907424839",
+         "value": 73.157159457
+        }
+       }
+      },
+      {
+       "code": "000799",
+       "name": "酒鬼酒",
+       "rank": 6,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "2781446421675/126985089272",
+         "value": 21.903724584
+        },
+        "gross_margin_pct": {
+         "fraction": "2539495387850/35583228311",
+         "value": 71.367762522
+        }
+       }
+      },
+      {
+       "code": "603919",
+       "name": "金徽酒",
+       "rank": 7,
+       "tie_count": 1,
+       "values": {
+        "debt_to_assets": {
+         "fraction": "12913827817700/460459196593",
+         "value": 28.045542175
+        },
+        "gross_margin_pct": {
+         "fraction": "18406640646000/302126452801",
+         "value": 60.923631398
+        }
+       }
+      }
+     ],
+     "matched_n": 7,
+     "periods": {
+      "available": false,
+      "note": "样本没有记录期末日期，无法检查财年是否对齐"
+     },
+     "sort_by": {
+      "metric": "gross_margin_pct",
+      "order": "desc"
+     },
+     "top_n": null,
+     "year": 2024
+    },
+    "result_id": "R2",
+    "signals": [],
+    "summary": [
+     "R2 2024 年筛选：36 家参与，7 家入选：贵州茅台、五粮液、口子窖、迎驾贡酒、洋河股份、酒鬼酒、金徽酒"
+    ]
+   }
+  ],
+  "status": "done",
+  "steps": [
+   {
+    "actor": "rule",
+    "args": {
+     "industry": "酒、饮料和精制茶制造业",
+     "year": 2024
+    },
+    "op": "peer_set",
+    "sub_question": "Q1"
+   },
+   {
+    "actor": "rule",
+    "args": {
+     "conditions": [
+      {
+       "metric": "gross_margin_pct",
+       "op": "gt",
+       "threshold": 60
+      },
+      {
+       "metric": "debt_to_assets",
+       "op": "lt",
+       "threshold": 30
+      }
+     ],
+     "peers": {
+      "ref": "R1"
+     },
+     "sort_by": {
+      "metric": "gross_margin_pct",
+      "order": "desc"
+     },
+     "year": 2024
+    },
+    "op": "screen",
+    "sub_question": "Q1"
+   }
+  ],
+  "understanding": {
+   "clarification": null,
+   "errors": null,
+   "intent": "在 2024 年酒、饮料和精制茶制造业样本中，多条件筛选（毛利率大于 60% 且 资产负债率小于 30%）。按毛利率降序排序。",
+   "reason": null,
+   "source": "rule_only"
+  },
+  "unfinished": [],
+  "usage_model_calls": 0
+ }
+]

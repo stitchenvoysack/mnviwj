@@ -1,0 +1,55 @@
+{
+ "case": {
+  "id": "W21",
+  "category": "premise_or_evidence",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "啤酒公司2023年毛利率是多少？",
+  "source": "开发题库 intent_benchmark_m2_50 M2_AO06",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": null,
+  "parse_rule": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "ambiguous_company",
+    "question": "名称“啤酒”对应多家企业，请确认要查询的具体公司：",
+    "options": [
+     "燕京啤酒（000729）",
+     "珠江啤酒（002461）",
+     "重庆啤酒（600132）",
+     "惠泉啤酒（600573）",
+     "青岛啤酒（600600）"
+    ]
+   },
+   "reason": null
+  },
+  "parse_model": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "ambiguous_industry",
+    "question": "“啤酒公司”不是本快照里的行业标签，当前数据只按“酒、饮料和精制茶制造业”分类，没有单独的啤酒子行业。您想怎么查2023年的毛利率？",
+    "options": [
+     "按“酒、饮料和精制茶制造业”整个行业看2023年毛利率情况",
+     "把几家啤酒公司（青岛啤酒、燕京啤酒、珠江啤酒、重庆啤酒、惠泉啤酒、兰州黄河）2023年毛利率放在一起比较",
+     "只看其中某一家啤酒公司2023年的毛利率（请说明是哪一家）"
+    ]
+   },
+   "reason": null
+  }
+ }
+}

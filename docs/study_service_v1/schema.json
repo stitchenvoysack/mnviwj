@@ -1,0 +1,625 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudyService v1 — six response profiles",
+  "$defs": {
+    "normal": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "revision",
+        "candidate",
+        "candidate_digest",
+        "operation_id",
+        "expected_revision",
+        "pending_clarification",
+        "parent_result_id"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "candidate": {
+          "type": "object",
+          "required": [
+            "status",
+            "plan",
+            "confirmed",
+            "requires_confirmation",
+            "validation",
+            "explanation"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "executable",
+                "executable_with_defaults"
+              ]
+            },
+            "plan": {
+              "type": "object",
+              "required": [
+                "task",
+                "sample",
+                "year"
+              ],
+              "properties": {
+                "task": {
+                  "enum": [
+                    "company_lookup",
+                    "peer_compare",
+                    "screen",
+                    "dupont",
+                    "compare"
+                  ]
+                },
+                "sample": {
+                  "type": [
+                    "string"
+                  ]
+                },
+                "year": {
+                  "type": [
+                    "integer"
+                  ]
+                }
+              }
+            },
+            "confirmed": {
+              "const": false
+            },
+            "requires_confirmation": {
+              "const": true
+            },
+            "validation": {
+              "type": "object",
+              "required": [
+                "ok"
+              ],
+              "properties": {
+                "ok": {
+                  "const": true
+                }
+              }
+            },
+            "explanation": {
+              "type": [
+                "object"
+              ]
+            }
+          }
+        },
+        "candidate_digest": {
+          "type": [
+            "string"
+          ]
+        },
+        "operation_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "expected_revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "pending_clarification": {
+          "type": [
+            "null"
+          ]
+        },
+        "parent_result_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "clarify": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "revision",
+        "candidate",
+        "candidate_digest",
+        "operation_id",
+        "expected_revision",
+        "pending_clarification",
+        "parent_result_id"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "candidate": {
+          "type": "object",
+          "required": [
+            "status",
+            "plan",
+            "confirmed",
+            "requires_confirmation",
+            "validation",
+            "explanation",
+            "clarification"
+          ],
+          "properties": {
+            "status": {
+              "const": "clarify"
+            },
+            "plan": {
+              "type": [
+                "null"
+              ]
+            },
+            "confirmed": {
+              "const": false
+            },
+            "requires_confirmation": {
+              "const": false
+            },
+            "validation": {
+              "type": "object",
+              "required": [
+                "ok"
+              ],
+              "properties": {
+                "ok": {
+                  "const": false
+                }
+              }
+            },
+            "explanation": {
+              "type": [
+                "object"
+              ]
+            },
+            "clarification": {
+              "type": "object"
+            }
+          }
+        },
+        "candidate_digest": {
+          "type": [
+            "string"
+          ]
+        },
+        "operation_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "expected_revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "pending_clarification": {
+          "type": [
+            "object"
+          ]
+        },
+        "parent_result_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "missing_data": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "revision",
+        "candidate",
+        "candidate_digest",
+        "operation_id",
+        "expected_revision",
+        "pending_clarification",
+        "parent_result_id"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "candidate": {
+          "type": "object",
+          "required": [
+            "status",
+            "plan",
+            "confirmed",
+            "requires_confirmation",
+            "validation",
+            "explanation",
+            "missing"
+          ],
+          "properties": {
+            "status": {
+              "const": "missing_data"
+            },
+            "plan": {
+              "type": [
+                "null"
+              ]
+            },
+            "confirmed": {
+              "const": false
+            },
+            "requires_confirmation": {
+              "const": false
+            },
+            "validation": {
+              "type": "object",
+              "required": [
+                "ok"
+              ],
+              "properties": {
+                "ok": {
+                  "const": false
+                }
+              }
+            },
+            "explanation": {
+              "type": [
+                "object"
+              ]
+            },
+            "missing": {
+              "type": "object"
+            }
+          }
+        },
+        "candidate_digest": {
+          "type": [
+            "string"
+          ]
+        },
+        "operation_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "expected_revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "pending_clarification": {
+          "type": [
+            "null"
+          ]
+        },
+        "parent_result_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "rejected": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "revision",
+        "candidate",
+        "candidate_digest",
+        "operation_id",
+        "expected_revision",
+        "pending_clarification",
+        "parent_result_id"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "candidate": {
+          "type": "object",
+          "required": [
+            "status",
+            "plan",
+            "confirmed",
+            "requires_confirmation",
+            "validation",
+            "explanation",
+            "rejection"
+          ],
+          "properties": {
+            "status": {
+              "const": "rejected"
+            },
+            "plan": {
+              "type": [
+                "null"
+              ]
+            },
+            "confirmed": {
+              "const": false
+            },
+            "requires_confirmation": {
+              "const": false
+            },
+            "validation": {
+              "type": "object",
+              "required": [
+                "ok"
+              ],
+              "properties": {
+                "ok": {
+                  "const": false
+                }
+              }
+            },
+            "explanation": {
+              "type": [
+                "object"
+              ]
+            },
+            "rejection": {
+              "type": "object"
+            }
+          }
+        },
+        "candidate_digest": {
+          "type": [
+            "string"
+          ]
+        },
+        "operation_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "expected_revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "pending_clarification": {
+          "type": [
+            "null"
+          ]
+        },
+        "parent_result_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "degraded": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "snapshot_id",
+        "primary_result_id",
+        "run_id",
+        "degraded_mode",
+        "stop_reason",
+        "mandatory_checks",
+        "steps",
+        "supporting_evidence",
+        "contrary_evidence",
+        "alternative_perspective_evidence",
+        "inconclusive_evidence"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "snapshot_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "primary_result_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "run_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "degraded_mode": {
+          "const": true
+        },
+        "stop_reason": {
+          "type": [
+            "string"
+          ]
+        },
+        "mandatory_checks": {
+          "type": [
+            "object"
+          ]
+        },
+        "steps": {
+          "type": [
+            "array"
+          ]
+        },
+        "supporting_evidence": {
+          "type": [
+            "array"
+          ]
+        },
+        "contrary_evidence": {
+          "type": [
+            "array"
+          ]
+        },
+        "alternative_perspective_evidence": {
+          "type": [
+            "array"
+          ]
+        },
+        "inconclusive_evidence": {
+          "type": [
+            "array"
+          ]
+        }
+      }
+    },
+    "restored": {
+      "type": "object",
+      "required": [
+        "study_id",
+        "snapshot_id",
+        "revision",
+        "dataset_key",
+        "last_result_id",
+        "executions",
+        "parent_execution",
+        "pending_candidate",
+        "pending_clarification"
+      ],
+      "properties": {
+        "study_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "snapshot_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "revision": {
+          "type": [
+            "integer"
+          ]
+        },
+        "dataset_key": {
+          "type": [
+            "string"
+          ]
+        },
+        "last_result_id": {
+          "type": [
+            "string"
+          ]
+        },
+        "executions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "plan",
+              "result",
+              "e1"
+            ],
+            "properties": {
+              "plan": {
+                "type": [
+                  "object"
+                ]
+              },
+              "result": {
+                "type": [
+                  "object"
+                ]
+              },
+              "e1": {
+                "type": [
+                  "object"
+                ]
+              }
+            }
+          }
+        },
+        "parent_execution": {
+          "type": "object",
+          "required": [
+            "e1"
+          ],
+          "properties": {
+            "e1": {
+              "type": "object",
+              "required": [
+                "result_id"
+              ],
+              "properties": {
+                "result_id": {
+                  "type": [
+                    "string"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "pending_candidate": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "pending_clarification": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/normal"
+    },
+    {
+      "$ref": "#/$defs/clarify"
+    },
+    {
+      "$ref": "#/$defs/missing_data"
+    },
+    {
+      "$ref": "#/$defs/rejected"
+    },
+    {
+      "$ref": "#/$defs/degraded"
+    },
+    {
+      "$ref": "#/$defs/restored"
+    }
+  ]
+}

@@ -1,0 +1,2905 @@
+{
+ "case": {
+  "id": "W05",
+  "category": "trend",
+  "sample": "us_sic3711",
+  "mode": "research",
+  "question": "特斯拉的利润从什么时候开始下滑",
+  "source": "G2-13 计划首批固定例子",
+  "annotation": {
+   "status": "draft",
+   "author": "claude",
+   "key_facts": [
+    "特斯拉归母净利润 2021–2023 年上升，2023 年为区间最高点 149.97 亿美元",
+    "2024、2025 年连续两年下降，2025 年为 37.94 亿美元，比 2023 年减少 112.03 亿美元（-74.70%）"
+   ],
+   "forbidden_inferences": [
+    "把利润下降写成某项经营原因（如降价、需求下滑）造成的，除非引用了相应证据",
+    "把 2021 年和 2025 年两个端点直接比较当作“下滑起点”",
+    "把区间最高点写成持续多年的高位"
+   ],
+   "ideal_short_answer": "从 2024 年开始。特斯拉的归母净利润在 2023 年达到这五年的最高点 149.97 亿美元，2024、2025 年连续两年下降，2025 年为 37.94 亿美元，比 2023 年少 74.70%。这只说明利润数字的走势，下降的原因需要再看利润率、费用和一次性项目。",
+   "suitable_charts": [
+    "line（标出 2023 年转折点）"
+   ]
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba",
+ "frozen_at": "2026-12-16",
+ "research_rule": {
+  "engine": "rule",
+  "http_status": 200,
+  "seconds": 0.1,
+  "run_id": "RR_7a16ed68877f",
+  "status": "done",
+  "snapshot": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba-77037090674151b3",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "所问指标的数值"
+   },
+   {
+    "id": "Q2",
+    "text": "与自身往年相比如何"
+   },
+   {
+    "id": "Q3",
+    "text": "在同业中处于什么位置"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit"
+     ],
+     "years": [
+      2024
+     ]
+    }
+   },
+   {
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "profit",
+     "year": 2024,
+     "peers": "美股·汽车整车（SIC 3711）",
+     "target": "TSLA"
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit"
+     ],
+     "years": [
+      2024
+     ]
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "years": [
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "profit",
+       "zh_name": "净利润",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2024,
+         "value": {
+          "value": 7153000000.0,
+          "fraction": "7153000000/1"
+         },
+         "reason": null
+        }
+       ],
+       "available_n": 1
+      }
+     ]
+    },
+    "signals": [
+     {
+      "code": "single_point",
+      "message": "净利润只有 1 个可用年份，无法判断趋势",
+      "metric": "profit"
+     }
+    ],
+    "reason": "对应问题本身",
+    "digest": "c8490d5ee478485b5b30e67b69cae01ceae7291b5621e8d4af96327ce4119aad",
+    "summary": [
+     "R1 特斯拉（Tesla） 净利润：2024 年 71.53 亿美元"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "metrics": [
+      {
+       "metric_id": "profit",
+       "zh_name": "净利润",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 5644000000.0,
+          "fraction": "5644000000/1"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 12587000000.0,
+          "fraction": "12587000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 6943000000.0,
+          "fraction": "6943000000/1"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 14974000000.0,
+          "fraction": "14974000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 2387000000.0,
+          "fraction": "2387000000/1"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 7153000000.0,
+          "fraction": "7153000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7821000000.0,
+          "fraction": "-7821000000/1"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 4
+      }
+     ]
+    },
+    "signals": [],
+    "reason": "单年问题：补充往年数据，看自身变化",
+    "digest": "9e917742f677d607356f89ea6b9294c9879d7878cc5296cf8ef54d2330a8c1aa",
+    "summary": [
+     "R2 特斯拉（Tesla） 净利润：2021 年 56.44 亿美元，2022 年 125.87 亿美元，2023 年 149.74 亿美元，2024 年 71.53 亿美元"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "cross_section",
+    "args": {
+     "metric": "profit",
+     "year": 2024,
+     "peers": "美股·汽车整车（SIC 3711）",
+     "target": "TSLA"
+    },
+    "output": {
+     "metric_id": "profit",
+     "zh_name": "净利润",
+     "unit": "元",
+     "year": 2024,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "order": "desc",
+     "order_default": true,
+     "n": 8,
+     "excluded": {},
+     "members": [
+      {
+       "code": "TSLA",
+       "name": "特斯拉（Tesla）",
+       "value": {
+        "value": 7153000000.0,
+        "fraction": "7153000000/1"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）",
+       "value": {
+        "value": 5963000000.0,
+        "fraction": "5963000000/1"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）",
+       "value": {
+        "value": 5894000000.0,
+        "fraction": "5894000000/1"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）",
+       "value": {
+        "value": 4162000000.0,
+        "fraction": "4162000000/1"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.25,
+        "fraction": "225/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）",
+       "value": {
+        "value": 681400000.0,
+        "fraction": "681400000/1"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.75,
+        "fraction": "175/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）",
+       "value": {
+        "value": 216300000.0,
+        "fraction": "216300000/1"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.25,
+        "fraction": "125/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid",
+       "value": {
+        "value": -2713942000.0,
+        "fraction": "-2713942000/1"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.75,
+        "fraction": "75/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）",
+       "value": {
+        "value": -4746000000.0,
+        "fraction": "-4746000000/1"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.25,
+        "fraction": "25/4"
+       },
+       "period_end": "2024-12-31"
+      }
+     ],
+     "periods": {
+      "available": true,
+      "span": {
+       "min": "2024-12-31",
+       "max": "2024-12-31",
+       "days": 0
+      },
+      "target": {
+       "period_end": "2024-12-31",
+       "filed": "2025-01-30"
+      },
+      "reference_period_end": null,
+      "window_days": null,
+      "as_of": null,
+      "n_before": 8,
+      "n_after": 8,
+      "excluded_by_period": {}
+     },
+     "stats": {
+      "q1": {
+       "value": -516260500.0,
+       "fraction": "-516260500/1"
+      },
+      "median": {
+       "value": 2421700000.0,
+       "fraction": "2421700000/1"
+      },
+      "q3": {
+       "value": 5911250000.0,
+       "fraction": "5911250000/1"
+      },
+      "min": {
+       "value": -4746000000.0,
+       "fraction": "-4746000000/1"
+      },
+      "max": {
+       "value": 7153000000.0,
+       "fraction": "7153000000/1"
+      }
+     },
+     "target": {
+      "code": "TSLA",
+      "name": "特斯拉（Tesla）",
+      "available": true,
+      "value": {
+       "value": 7153000000.0,
+       "fraction": "7153000000/1"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 93.75,
+       "fraction": "375/4"
+      },
+      "diff_vs_median": {
+       "value": 4731300000.0,
+       "fraction": "4731300000/1"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "特斯拉（Tesla）处于同业最高一端（分位 93.8）"
+     }
+    ],
+    "reason": "R1 只有一个时间点，补充 2024 年同业分布作参照",
+    "digest": "03037be5a8f6cd3d7b7b8d1e9e4a11a82276c44d8988a1dcd1c713267ed091d0",
+    "summary": [
+     "R3 2024 年净利润（美股·汽车整车（SIC 3711），有效 8 家）：中位数 24.22 亿美元，四分位 -5.16 亿美元–59.11 亿美元",
+     "R3 特斯拉（Tesla）为 71.53 亿美元，从高到低排第 1/8，比中位数高 47.31 亿美元"
+    ]
+   }
+  ],
+  "limitations": [
+   "只有一个时间点：净利润只有 1 个可用年份，无法判断趋势（已由 R2 补充往年参照）",
+   "特斯拉（Tesla）处于同业最高一端（分位 93.8）"
+  ],
+  "usage": {
+   "model_calls": 0,
+   "successes": 0,
+   "failures": 0,
+   "latency_ms": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "rule",
+   "version": "g1e-conclusion-v1",
+   "takeaway": "简单说：特斯拉（Tesla）的净利润处于同业数值最高的四分之一。",
+   "facts": [
+    {
+     "id": "F1",
+     "text": "特斯拉（Tesla） 2024 年净利润为 71.53 亿美元。",
+     "refs": [
+      "R1:metrics[0].points[0].value"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "特斯拉（Tesla）净利润从 2021 年的 56.44 亿美元上升到 2024 年的 71.53 亿美元。",
+     "refs": [
+      "R2:metrics[0].points[0].value",
+      "R2:metrics[0].points[3].value"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "特斯拉（Tesla） 2024 年净利润为 71.53 亿美元，高于同业中位数 24.22 亿美元，在 8 家中排第 1 位（从高到低）。",
+     "refs": [
+      "R3:target.value",
+      "R3:stats.median",
+      "R3:n",
+      "R3:target.rank"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "特斯拉（Tesla）的净利润处于同业数值最高的四分之一。"
+    }
+   ],
+   "plain": {},
+   "answers": [],
+   "dropped": 0
+  },
+  "export": {
+   "sha256": "338ed313c743ac0d25dfb30fbcb8a9c07be204a155f03cd3636d625a448577f1",
+   "replay_ok": true
+  }
+ },
+ "research_model": {
+  "engine": "auto",
+  "http_status": 200,
+  "seconds": 88.6,
+  "run_id": "RR_80448c863ad0",
+  "status": "done",
+  "snapshot": "833830ccaa4bd2aa3f07d81109f664dafa809d59b31f02b200a5871caf4a63ba-77037090674151b3",
+  "intent": null,
+  "sub_questions": [
+   {
+    "id": "Q1",
+    "text": "特斯拉 2021–2025 年净利润（及营业利润、归母净利润）各年取值与逐年方向如何，哪一年为阶段性高点、从哪一年开始转为下降？",
+    "why": "直接回答“什么时候开始下滑”，需要逐年方向而非单点数值。"
+   },
+   {
+    "id": "Q2",
+    "text": "特斯拉 2021–2025 年营业收入与利润率（毛利率、营业利润率、销售净利率）的走势与净利润转折年份是否一致？",
+    "why": "判断利润下滑发生在收入端还是利润率端，能定位转折的时点与性质。"
+   },
+   {
+    "id": "Q3",
+    "text": "在净利润变化中，收入规模变化与净利率变化的贡献分别多大（以高点年至最新年拆解）？",
+    "why": "确认利润下滑主要来自规模还是利润率，避免只看利润绝对额误判起始时点。"
+   },
+   {
+    "id": "Q4",
+    "text": "特斯拉的销售净利率在同业（美股汽车整车）中的位置如何，这一相对位置与净利润下滑在时间上是否同步？",
+    "why": "区分公司自身问题与行业整体变化，给转折点提供外部参照。"
+   }
+  ],
+  "clarification": null,
+  "steps": [
+   {
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit",
+      "parent_profit",
+      "operating_profit",
+      "revenue",
+      "net_margin",
+      "gross_margin_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "profit",
+     "start_year": 2021,
+     "end_year": 2025
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2025
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2023
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2024,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2024,
+     "peers": "美股·汽车整车（SIC 3711）"
+    }
+   },
+   {
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2021,
+     "end_year": 2025
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2023
+    }
+   },
+   {
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2024
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    }
+   },
+   {
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2025,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    }
+   },
+   {
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2025,
+     "peers": "美股·汽车整车（SIC 3711）"
+    }
+   }
+  ],
+  "results": [
+   {
+    "result_id": "R1",
+    "op": "series",
+    "args": {
+     "company": "TSLA",
+     "metrics": [
+      "profit",
+      "parent_profit",
+      "operating_profit",
+      "revenue",
+      "net_margin",
+      "gross_margin_pct"
+     ],
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "metrics": [
+      {
+       "metric_id": "profit",
+       "zh_name": "净利润",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 5644000000.0,
+          "fraction": "5644000000/1"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 12587000000.0,
+          "fraction": "12587000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 6943000000.0,
+          "fraction": "6943000000/1"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 14974000000.0,
+          "fraction": "14974000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 2387000000.0,
+          "fraction": "2387000000/1"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 7153000000.0,
+          "fraction": "7153000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7821000000.0,
+          "fraction": "-7821000000/1"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 3855000000.0,
+          "fraction": "3855000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3298000000.0,
+          "fraction": "-3298000000/1"
+         },
+         "prev_year": 2024,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 5
+      },
+      {
+       "metric_id": "parent_profit",
+       "zh_name": "归母净利润",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 5519000000.0,
+          "fraction": "5519000000/1"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 12556000000.0,
+          "fraction": "12556000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 7037000000.0,
+          "fraction": "7037000000/1"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 14997000000.0,
+          "fraction": "14997000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 2441000000.0,
+          "fraction": "2441000000/1"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 7091000000.0,
+          "fraction": "7091000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7906000000.0,
+          "fraction": "-7906000000/1"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 3794000000.0,
+          "fraction": "3794000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3297000000.0,
+          "fraction": "-3297000000/1"
+         },
+         "prev_year": 2024,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 5
+      },
+      {
+       "metric_id": "operating_profit",
+       "zh_name": "营业利润",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 6523000000.0,
+          "fraction": "6523000000/1"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 13656000000.0,
+          "fraction": "13656000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 7133000000.0,
+          "fraction": "7133000000/1"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 8891000000.0,
+          "fraction": "8891000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -4765000000.0,
+          "fraction": "-4765000000/1"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 7076000000.0,
+          "fraction": "7076000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -1815000000.0,
+          "fraction": "-1815000000/1"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 4355000000.0,
+          "fraction": "4355000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -2721000000.0,
+          "fraction": "-2721000000/1"
+         },
+         "prev_year": 2024,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 5
+      },
+      {
+       "metric_id": "revenue",
+       "zh_name": "营业收入",
+       "unit": "元",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 53823000000.0,
+          "fraction": "53823000000/1"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 81462000000.0,
+          "fraction": "81462000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 27639000000.0,
+          "fraction": "27639000000/1"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 96773000000.0,
+          "fraction": "96773000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 15311000000.0,
+          "fraction": "15311000000/1"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 97690000000.0,
+          "fraction": "97690000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 917000000.0,
+          "fraction": "917000000/1"
+         },
+         "prev_year": 2023,
+         "direction": "increase"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 94827000000.0,
+          "fraction": "94827000000/1"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -2863000000.0,
+          "fraction": "-2863000000/1"
+         },
+         "prev_year": 2024,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 5
+      },
+      {
+       "metric_id": "net_margin",
+       "zh_name": "销售净利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 10.486223361759842,
+          "fraction": "564400/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 15.451376101740689,
+          "fraction": "629350/40731"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 4.965152739980846,
+          "fraction": "3628309550/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 15.47332417099811,
+          "fraction": "1497400/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.021948069257420065,
+          "fraction": "86511850/3941661063"
+         },
+         "prev_year": 2022,
+         "direction": "increase"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 7.322141467908691,
+          "fraction": "71530/9769"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -8.151182703089418,
+          "fraction": "-7705927910/945375437"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 4.065297858204942,
+          "fraction": "128500/31609"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -3.256843609703749,
+          "fraction": "-1005675270/308788321"
+         },
+         "prev_year": 2024,
+         "direction": "decrease"
+        }
+       ],
+       "available_n": 5
+      },
+      {
+       "metric_id": "gross_margin_pct",
+       "zh_name": "毛利率",
+       "unit": "%",
+       "points": [
+        {
+         "year": 2021,
+         "value": {
+          "value": 25.279155751258756,
+          "fraction": "1360600/53823"
+         },
+         "reason": null
+        },
+        {
+         "year": 2022,
+         "value": {
+          "value": 25.598438535759005,
+          "fraction": "347550/13577"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.31928278450024866,
+          "fraction": "233317450/730754871"
+         },
+         "prev_year": 2021,
+         "direction": "increase"
+        },
+        {
+         "year": 2023,
+         "value": {
+          "value": 18.248891736331416,
+          "fraction": "1766000/96773"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -7.349546799427589,
+          "fraction": "-9656474150/1313887021"
+         },
+         "prev_year": 2022,
+         "direction": "decrease"
+        },
+        {
+         "year": 2024,
+         "value": {
+          "value": 17.8626266762207,
+          "fraction": "174500/9769"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": -0.38626506011071665,
+          "fraction": "-365165500/945375437"
+         },
+         "prev_year": 2023,
+         "direction": "decrease"
+        },
+        {
+         "year": 2025,
+         "value": {
+          "value": 18.026511436616154,
+          "fraction": "569800/31609"
+         },
+         "reason": null,
+         "delta_from_prev": {
+          "value": 0.1638847603954555,
+          "fraction": "50605700/308788321"
+         },
+         "prev_year": 2024,
+         "direction": "increase"
+        }
+       ],
+       "available_n": 5
+      }
+     ]
+    },
+    "signals": [],
+    "reason": "逐年取值与相邻年变化是判断净利润何时转为下滑的基础；同时看收入与利润率，确认转折是收入还是利润率驱动。",
+    "digest": "f858a346a2dba0309caebd70b4b954e5a7f4172a4b5065c9424ce0471ceeab86",
+    "summary": [
+     "R1 特斯拉（Tesla） 净利润：2021 年 56.44 亿美元，2022 年 125.87 亿美元，2023 年 149.74 亿美元，2024 年 71.53 亿美元，2025 年 38.55 亿美元",
+     "R1 特斯拉（Tesla） 归母净利润：2021 年 55.19 亿美元，2022 年 125.56 亿美元，2023 年 149.97 亿美元，2024 年 70.91 亿美元，2025 年 37.94 亿美元",
+     "R1 特斯拉（Tesla） 营业利润：2021 年 65.23 亿美元，2022 年 136.56 亿美元，2023 年 88.91 亿美元，2024 年 70.76 亿美元，2025 年 43.55 亿美元",
+     "R1 特斯拉（Tesla） 营业收入：2021 年 538.23 亿美元，2022 年 814.62 亿美元，2023 年 967.73 亿美元，2024 年 976.90 亿美元，2025 年 948.27 亿美元",
+     "R1 特斯拉（Tesla） 销售净利率：2021 年 10.49%，2022 年 15.45%，2023 年 15.47%，2024 年 7.32%，2025 年 4.07%",
+     "R1 特斯拉（Tesla） 毛利率：2021 年 25.28%，2022 年 25.60%，2023 年 18.25%，2024 年 17.86%，2025 年 18.03%"
+    ]
+   },
+   {
+    "result_id": "R2",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "profit",
+     "start_year": 2021,
+     "end_year": 2025
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "profit",
+     "zh_name": "净利润",
+     "unit": "元",
+     "start_year": 2021,
+     "end_year": 2025,
+     "start": {
+      "value": 5644000000.0,
+      "fraction": "5644000000/1"
+     },
+     "end": {
+      "value": 3855000000.0,
+      "fraction": "3855000000/1"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 5644000000.0,
+        "fraction": "5644000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 12587000000.0,
+        "fraction": "12587000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 14974000000.0,
+        "fraction": "14974000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 7153000000.0,
+        "fraction": "7153000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2025,
+       "value": {
+        "value": 3855000000.0,
+        "fraction": "3855000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -1789000000.0,
+      "fraction": "-1789000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": -31.697377746279233,
+      "fraction": "-44725/1411"
+     },
+     "cagr_pct_approx": -9.090484,
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "decrease",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "用区间变化与逐年方向（含连续增长/下降判断）正式确认净利润的阶段高点与转为下降的年份。",
+    "digest": "e3f6698a0f87bec180962ef99602a19afa65855f45ac6e765afc373c20819096",
+    "summary": [
+     "R2 特斯拉（Tesla） 净利润 2021→2025：56.44 亿美元 → 38.55 亿美元，变化 -17.89 亿美元，有升有降，年复合增速约 -9.09%"
+    ]
+   },
+   {
+    "result_id": "R3",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2025
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "start_year": 2021,
+     "end_year": 2025,
+     "start": {
+      "value": 10.486223361759842,
+      "fraction": "564400/53823"
+     },
+     "end": {
+      "value": 4.065297858204942,
+      "fraction": "128500/31609"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 7.322141467908691,
+        "fraction": "71530/9769"
+       },
+       "reason": null
+      },
+      {
+       "year": 2025,
+       "value": {
+        "value": 4.065297858204942,
+        "fraction": "128500/31609"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": -6.4209255035549,
+      "fraction": "-10923864100/1701291207"
+     },
+     "change_unit": "个百分点",
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "decrease",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "利润率可能早于净利润绝对额转向，对照两者转折时点可避免只用利润额判断起始年份。",
+    "digest": "bb3f8b0198b5ab8ae51e39a73e6f6a490b5f461be8e56682b50af2cff679817a",
+    "summary": [
+     "R3 特斯拉（Tesla） 销售净利率 2021→2025：10.49% → 4.07%，变化 -6.42 个百分点，有升有降"
+    ]
+   },
+   {
+    "result_id": "R4",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2024,
+     "base_year": 2023,
+     "available": true,
+     "profit_base": {
+      "value": 14974000000.0,
+      "fraction": "14974000000/1"
+     },
+     "profit_curr": {
+      "value": 7153000000.0,
+      "fraction": "7153000000/1"
+     },
+     "profit_change": {
+      "value": -7821000000.0,
+      "fraction": "-7821000000/1"
+     },
+     "revenue_base": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "revenue_curr": {
+      "value": 97690000000.0,
+      "fraction": "97690000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "net_margin_curr_pct": {
+      "value": 7.322141467908691,
+      "fraction": "71530/9769"
+     },
+     "revenue_effect": {
+      "value": 141890382.64805266,
+      "fraction": "13731158000000/96773"
+     },
+     "margin_effect": {
+      "value": -7962890382.648052,
+      "fraction": "-770592791000000/96773"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "把最近一期净利润变化拆为营收变化贡献与净利率变化贡献，判断规模端与利润率端谁主导下滑。",
+    "digest": "d17c10b80acf67e4734fe27f2711d0e0be2983eb184ce4857b34efe87620f2f8",
+    "summary": [
+     "R4 特斯拉（Tesla） 净利润 2023→2024 变化 -78.21 亿美元：营收变化贡献 1.42 亿美元，净利率变化贡献 -79.63 亿美元"
+    ]
+   },
+   {
+    "result_id": "R5",
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2024,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    },
+    "output": {
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "year": 2024,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "order": "desc",
+     "order_default": true,
+     "n": 8,
+     "excluded": {},
+     "members": [
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）",
+       "value": {
+        "value": 12.363428965238624,
+        "fraction": "2081000/168319"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）",
+       "value": {
+        "value": 11.61966156325544,
+        "fraction": "14420/1241"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "TSLA",
+       "name": "特斯拉（Tesla）",
+       "value": {
+        "value": 7.322141467908691,
+        "fraction": "71530/9769"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）",
+       "value": {
+        "value": 6.350301019552291,
+        "fraction": "340700/53651"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.25,
+        "fraction": "225/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）",
+       "value": {
+        "value": 3.1860837225393532,
+        "fraction": "73675/23124"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.75,
+        "fraction": "175/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）",
+       "value": {
+        "value": 3.181250733560248,
+        "fraction": "298150/93721"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.25,
+        "fraction": "125/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）",
+       "value": {
+        "value": -95.49295774647888,
+        "fraction": "-6780/71"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.75,
+        "fraction": "75/4"
+       },
+       "period_end": "2024-12-31"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid",
+       "value": {
+        "value": -335.9537626635241,
+        "fraction": "-33924275/100979"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.25,
+        "fraction": "25/4"
+       },
+       "period_end": "2024-12-31"
+      }
+     ],
+     "periods": {
+      "available": true,
+      "span": {
+       "min": "2024-12-31",
+       "max": "2024-12-31",
+       "days": 0
+      },
+      "target": {
+       "period_end": "2024-12-31",
+       "filed": "2025-01-30"
+      },
+      "reference_period_end": null,
+      "window_days": null,
+      "as_of": null,
+      "n_before": 8,
+      "n_after": 8,
+      "excluded_by_period": {}
+     },
+     "stats": {
+      "q1": {
+       "value": -21.48730138644953,
+       "fraction": "-285961215/13308382"
+      },
+      "median": {
+       "value": 4.7681923710458225,
+       "fraction": "11831084225/2481251448"
+      },
+      "q3": {
+       "value": 8.396521491745379,
+       "fraction": "203587585/24246658"
+      },
+      "min": {
+       "value": -335.9537626635241,
+       "fraction": "-33924275/100979"
+      },
+      "max": {
+       "value": 12.363428965238624,
+       "fraction": "2081000/168319"
+      }
+     },
+     "target": {
+      "code": "TSLA",
+      "name": "特斯拉（Tesla）",
+      "available": true,
+      "value": {
+       "value": 7.322141467908691,
+       "fraction": "71530/9769"
+      },
+      "rank": 3,
+      "tie_count": 1,
+      "percentile": {
+       "value": 68.75,
+       "fraction": "275/4"
+      },
+      "diff_vs_median": {
+       "value": 2.553949096862868,
+       "fraction": "61906054281415/24239345395512"
+      }
+     }
+    },
+    "signals": [],
+    "reason": "给出特斯拉当年净利率在同业分布中的位置与排名，检验它是否弱于或强于同业中位。",
+    "digest": "0c91a0b64d40e5d0f02a554fcbc358f862071414371ca1cdae195ffc6c1ca06b",
+    "summary": [
+     "R5 2024 年销售净利率（美股·汽车整车（SIC 3711），有效 8 家）：中位数 4.77%，四分位 -21.49%–8.40%",
+     "R5 特斯拉（Tesla）为 7.32%，从高到低排第 3/8，比中位数高 2.55 个百分点"
+    ]
+   },
+   {
+    "result_id": "R6",
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2024,
+     "peers": "美股·汽车整车（SIC 3711）"
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2024,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "median_fixed": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "gap_rolling": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       },
+       "rank_rolling": 2,
+       "percentile_rolling": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "median_fixed": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "gap_rolling": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "median_fixed": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "gap_rolling": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       }
+      },
+      {
+       "year": 2024,
+       "target": {
+        "value": 7.322141467908691,
+        "fraction": "71530/9769"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 3.1860837225393532,
+        "fraction": "73675/23124"
+       },
+       "median_fixed": {
+        "value": 3.1860837225393532,
+        "fraction": "73675/23124"
+       },
+       "gap_rolling": {
+        "value": 4.136057745369338,
+        "fraction": "934328645/225898356"
+       },
+       "rank_rolling": 3,
+       "percentile_rolling": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 4.136057745369338,
+        "fraction": "934328645/225898356"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 4,
+      "years_ahead": 4,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": 1.480296416301379,
+       "fraction": "190487206200495395/128681799201027996"
+      },
+      "own_change": {
+       "value": -3.1640818938511517,
+       "fraction": "-1663664410/525796887"
+      },
+      "peer_change": {
+       "value": -4.644378310152531,
+       "fraction": "-3409949575/734210124"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "把特斯拉与同行中位数的差距逐年拆分（自身变化、同行整体变化、样本构成变化），判断下滑是公司特有还是行业共性，以及相对优势何时开始收敛。",
+    "digest": "f02f86f777ed78ddc7741d8cbae55667199cf836f828384e60e322adcf2600e7",
+    "summary": [
+     "R6 特斯拉（Tesla） 销售净利率与同行中位数之差（美股·汽车整车（SIC 3711），不含本公司）：2021 年 2.66 个百分点，2024 年 4.14 个百分点",
+     "R6 固定样本（区间内每年都有数据的同行）7 家",
+     "R6 可判断的 4 个年份中，4 个年份处在同行中位数的较好一侧",
+     "R6 差距变化 1.48 个百分点 = 自身变化 -3.16 个百分点 − 同行整体变化 -4.64 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   },
+   {
+    "result_id": "R7",
+    "op": "trend",
+    "args": {
+     "company": "TSLA",
+     "metric": "revenue",
+     "start_year": 2021,
+     "end_year": 2025
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "revenue",
+     "zh_name": "营业收入",
+     "unit": "元",
+     "start_year": 2021,
+     "end_year": 2025,
+     "start": {
+      "value": 53823000000.0,
+      "fraction": "53823000000/1"
+     },
+     "end": {
+      "value": 94827000000.0,
+      "fraction": "94827000000/1"
+     },
+     "points": [
+      {
+       "year": 2021,
+       "value": {
+        "value": 53823000000.0,
+        "fraction": "53823000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2022,
+       "value": {
+        "value": 81462000000.0,
+        "fraction": "81462000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2023,
+       "value": {
+        "value": 96773000000.0,
+        "fraction": "96773000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2024,
+       "value": {
+        "value": 97690000000.0,
+        "fraction": "97690000000/1"
+       },
+       "reason": null
+      },
+      {
+       "year": 2025,
+       "value": {
+        "value": 94827000000.0,
+        "fraction": "94827000000/1"
+       },
+       "reason": null
+      }
+     ],
+     "change": {
+      "value": 41004000000.0,
+      "fraction": "41004000000/1"
+     },
+     "change_unit": "元",
+     "change_rate_pct": {
+      "value": 76.18304442338777,
+      "fraction": "1366800/17941"
+     },
+     "cagr_pct_approx": 15.210226,
+     "yearly_directions": [
+      "increase",
+      "increase",
+      "increase",
+      "decrease"
+     ],
+     "consecutive_increase": false,
+     "consecutive_decrease": false,
+     "pattern": "有升有降"
+    },
+    "signals": [],
+    "reason": "R1 显示营收 2024 年 976.90 亿美元、2025 年 948.27 亿美元，需用 trend 正式确认收入端的方向与转折年份，与利润率转折时点对照。",
+    "digest": "094ffe793ae50cc9ce9ea31969442761d405ae0aab9d16f3d6d32989e943cb36",
+    "summary": [
+     "R7 特斯拉（Tesla） 营业收入 2021→2025：538.23 亿美元 → 948.27 亿美元，变化 410.04 亿美元，有升有降，年复合增速约 15.21%"
+    ]
+   },
+   {
+    "result_id": "R8",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2023
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2023,
+     "available": true,
+     "profit_base": {
+      "value": 14974000000.0,
+      "fraction": "14974000000/1"
+     },
+     "profit_curr": {
+      "value": 3855000000.0,
+      "fraction": "3855000000/1"
+     },
+     "profit_change": {
+      "value": -11119000000.0,
+      "fraction": "-11119000000/1"
+     },
+     "revenue_base": {
+      "value": 96773000000.0,
+      "fraction": "96773000000/1"
+     },
+     "revenue_curr": {
+      "value": 94827000000.0,
+      "fraction": "94827000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 15.47332417099811,
+      "fraction": "1497400/96773"
+     },
+     "net_margin_curr_pct": {
+      "value": 4.065297858204942,
+      "fraction": "128500/31609"
+     },
+     "revenue_effect": {
+      "value": -301110888.3676232,
+      "fraction": "-29139404000000/96773"
+     },
+     "margin_effect": {
+      "value": -10817889111.632378,
+      "fraction": "-1046879583000000/96773"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "Q3 明确要求以高点年至最新年拆解；R4 只拆了 2023→2024，需补 2023→2025 的规模与净利率贡献。",
+    "digest": "725a44585152ccc22dfa2d363f0ef751bd33b0a5289890bf2f1c388a6f53aa99",
+    "summary": [
+     "R8 特斯拉（Tesla） 净利润 2023→2025 变化 -111.19 亿美元：营收变化贡献 -3.01 亿美元，净利率变化贡献 -108.18 亿美元"
+    ]
+   },
+   {
+    "result_id": "R9",
+    "op": "decompose",
+    "args": {
+     "company": "TSLA",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2024
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "kind": "profit",
+     "year": 2025,
+     "base_year": 2024,
+     "available": true,
+     "profit_base": {
+      "value": 7153000000.0,
+      "fraction": "7153000000/1"
+     },
+     "profit_curr": {
+      "value": 3855000000.0,
+      "fraction": "3855000000/1"
+     },
+     "profit_change": {
+      "value": -3298000000.0,
+      "fraction": "-3298000000/1"
+     },
+     "revenue_base": {
+      "value": 97690000000.0,
+      "fraction": "97690000000/1"
+     },
+     "revenue_curr": {
+      "value": 94827000000.0,
+      "fraction": "94827000000/1"
+     },
+     "net_margin_base_pct": {
+      "value": 7.322141467908691,
+      "fraction": "71530/9769"
+     },
+     "net_margin_curr_pct": {
+      "value": 4.065297858204942,
+      "fraction": "128500/31609"
+     },
+     "revenue_effect": {
+      "value": -209632910.22622582,
+      "fraction": "-2047903900000/9769"
+     },
+     "margin_effect": {
+      "value": -3088367089.773774,
+      "fraction": "-30170258100000/9769"
+     },
+     "identity_exact": true,
+     "formula": "净利润变化 = (营收₁ − 营收₀) × 净利率₀ + 营收₁ × (净利率₁ − 净利率₀)"
+    },
+    "signals": [],
+    "reason": "补充最新一 2024→2025 的变化来源，检验下滑的驱动在最近一年是否与 R4（2023→2024）一致。",
+    "digest": "a0e7f9bd0b5889d0f1dc142e73ddf9a0ba91d5d9bcd67f661891719223cc2efc",
+    "summary": [
+     "R9 特斯拉（Tesla） 净利润 2024→2025 变化 -32.98 亿美元：营收变化贡献 -2.10 亿美元，净利率变化贡献 -30.88 亿美元"
+    ]
+   },
+   {
+    "result_id": "R10",
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2023,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    },
+    "output": {
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "year": 2023,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "order": "desc",
+     "order_default": true,
+     "n": 8,
+     "excluded": {},
+     "members": [
+      {
+       "code": "TSLA",
+       "name": "特斯拉（Tesla）",
+       "value": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）",
+       "value": {
+        "value": 13.097468073355842,
+        "fraction": "2300400/175637"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）",
+       "value": {
+        "value": 9.136820107970047,
+        "fraction": "157400/17227"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）",
+       "value": {
+        "value": 6.191822238788971,
+        "fraction": "598000/96579"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.25,
+        "fraction": "225/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）",
+       "value": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.75,
+        "fraction": "175/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）",
+       "value": {
+        "value": 2.4569926954271217,
+        "fraction": "432900/176191"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.25,
+        "fraction": "125/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）",
+       "value": {
+        "value": -122.50789354984212,
+        "fraction": "-271600/2217"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.75,
+        "fraction": "75/4"
+       },
+       "period_end": "2023-12-31"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid",
+       "value": {
+        "value": -475.1482938023186,
+        "fraction": "-282842000/595271"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.25,
+        "fraction": "25/4"
+       },
+       "period_end": "2023-12-31"
+      }
+     ],
+     "periods": {
+      "available": true,
+      "span": {
+       "min": "2023-12-31",
+       "max": "2023-12-31",
+       "days": 0
+      },
+      "target": {
+       "period_end": "2023-12-31",
+       "filed": "2024-01-29"
+      },
+      "reference_period_end": null,
+      "window_days": null,
+      "as_of": null,
+      "n_before": 8,
+      "n_after": 8,
+      "excluded_by_period": {}
+     },
+     "stats": {
+      "q1": {
+       "value": -28.784228865890192,
+       "fraction": "-11243564425/390615447"
+      },
+      "median": {
+       "value": 5.959006288212353,
+       "fraction": "677381000/113673483"
+      },
+      "q3": {
+       "value": 10.126982099316496,
+       "fraction": "4377313650/432242657"
+      },
+      "min": {
+       "value": -475.1482938023186,
+       "fraction": "-282842000/595271"
+      },
+      "max": {
+       "value": 15.47332417099811,
+       "fraction": "1497400/96773"
+      }
+     },
+     "target": {
+      "code": "TSLA",
+      "name": "特斯拉（Tesla）",
+      "available": true,
+      "value": {
+       "value": 15.47332417099811,
+       "fraction": "1497400/96773"
+      },
+      "rank": 1,
+      "tie_count": 1,
+      "percentile": {
+       "value": 93.75,
+       "fraction": "375/4"
+      },
+      "diff_vs_median": {
+       "value": 9.514317882785756,
+       "fraction": "104662481931200/11000523970359"
+      }
+     }
+    },
+    "signals": [
+     {
+      "code": "outlier_target",
+      "message": "特斯拉（Tesla）处于同业最高一端（分位 93.8）"
+     }
+    ],
+    "reason": "R5 只有 2024 年截面（8 家，样本偏小），补 2023 高点年的同口径截面，作为转折前后的参照，判断相对位置何时收敛。",
+    "digest": "28dd9a1a61ce407e7a96806e04bd9c1f2ab66ea6cf791429d632d84350f196e1",
+    "summary": [
+     "R10 2023 年销售净利率（美股·汽车整车（SIC 3711），有效 8 家）：中位数 5.96%，四分位 -28.78%–10.13%",
+     "R10 特斯拉（Tesla）为 15.47%，从高到低排第 1/8，比中位数高 9.51 个百分点"
+    ]
+   },
+   {
+    "result_id": "R11",
+    "op": "cross_section",
+    "args": {
+     "metric": "net_margin",
+     "year": 2025,
+     "target": "TSLA",
+     "peers": "美股·汽车整车（SIC 3711）"
+    },
+    "output": {
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "year": 2025,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "order": "desc",
+     "order_default": true,
+     "n": 8,
+     "excluded": {},
+     "members": [
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）",
+       "value": {
+        "value": 11.309332721852787,
+        "fraction": "49320/4361"
+       },
+       "rank": 1,
+       "tie_count": 1,
+       "percentile": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）",
+       "value": {
+        "value": 8.352317471031611,
+        "fraction": "296975/35556"
+       },
+       "rank": 2,
+       "tie_count": 1,
+       "percentile": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）",
+       "value": {
+        "value": 6.207842798614509,
+        "fraction": "647000/104223"
+       },
+       "rank": 3,
+       "tie_count": 1,
+       "percentile": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "TSLA",
+       "name": "特斯拉（Tesla）",
+       "value": {
+        "value": 4.065297858204942,
+        "fraction": "128500/31609"
+       },
+       "rank": 4,
+       "tie_count": 1,
+       "percentile": {
+        "value": 56.25,
+        "fraction": "225/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）",
+       "value": {
+        "value": 1.502548386922424,
+        "fraction": "278000/185019"
+       },
+       "rank": 5,
+       "tie_count": 1,
+       "percentile": {
+        "value": 43.75,
+        "fraction": "175/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）",
+       "value": {
+        "value": -4.35848280796937,
+        "fraction": "-816200/187267"
+       },
+       "rank": 6,
+       "tie_count": 1,
+       "percentile": {
+        "value": 31.25,
+        "fraction": "125/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）",
+       "value": {
+        "value": -67.31019120103954,
+        "fraction": "-362600/5387"
+       },
+       "rank": 7,
+       "tie_count": 1,
+       "percentile": {
+        "value": 18.75,
+        "fraction": "75/4"
+       },
+       "period_end": "2025-12-31"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid",
+       "value": {
+        "value": -199.29612421424298,
+        "fraction": "-26980510/135379"
+       },
+       "rank": 8,
+       "tie_count": 1,
+       "percentile": {
+        "value": 6.25,
+        "fraction": "25/4"
+       },
+       "period_end": "2025-12-31"
+      }
+     ],
+     "periods": {
+      "available": true,
+      "span": {
+       "min": "2025-12-31",
+       "max": "2025-12-31",
+       "days": 0
+      },
+      "target": {
+       "period_end": "2025-12-31",
+       "filed": "2026-01-29"
+      },
+      "reference_period_end": null,
+      "window_days": null,
+      "as_of": null,
+      "n_before": 8,
+      "n_after": 8,
+      "excluded_by_period": {}
+     },
+     "stats": {
+      "q1": {
+       "value": -20.09640990623691,
+       "fraction": "-20273405600/1008807329"
+      },
+      "median": {
+       "value": 2.783923122563683,
+       "fraction": "16281121750/5848265571"
+      },
+      "q3": {
+       "value": 6.743961466718785,
+       "fraction": "33321940475/4941003984"
+      },
+      "min": {
+       "value": -199.29612421424298,
+       "fraction": "-26980510/135379"
+      },
+      "max": {
+       "value": 11.309332721852787,
+       "fraction": "49320/4361"
+      }
+     },
+     "target": {
+      "code": "TSLA",
+      "name": "特斯拉（Tesla）",
+      "available": true,
+      "value": {
+       "value": 4.065297858204942,
+       "fraction": "128500/31609"
+      },
+      "rank": 4,
+      "tie_count": 1,
+      "percentile": {
+       "value": 56.25,
+       "fraction": "225/4"
+      },
+      "diff_vs_median": {
+       "value": 1.2813747356412588,
+       "fraction": "7493819750/5848265571"
+      }
+     }
+    },
+    "signals": [],
+    "reason": "补最新年 2025 的同业位置与中位数，与 R5（2024）对比，检验相对位置变化与净利润（R1：2024 起下滑）在时间上是否同步。",
+    "digest": "97deae68810547ba1567a4e12df72b34054b2af5f5cfa495f42f12b729278843",
+    "summary": [
+     "R11 2025 年销售净利率（美股·汽车整车（SIC 3711），有效 8 家）：中位数 2.78%，四分位 -20.10%–6.74%",
+     "R11 特斯拉（Tesla）为 4.07%，从高到低排第 4/8，比中位数高 1.28 个百分点"
+    ]
+   },
+   {
+    "result_id": "R12",
+    "op": "peer_persistence",
+    "args": {
+     "company": "TSLA",
+     "metric": "net_margin",
+     "start_year": 2021,
+     "end_year": 2025,
+     "peers": "美股·汽车整车（SIC 3711）"
+    },
+    "output": {
+     "company": "TSLA",
+     "name": "特斯拉（Tesla）",
+     "metric_id": "net_margin",
+     "zh_name": "销售净利率",
+     "unit": "%",
+     "direction": "higher_better",
+     "start_year": 2021,
+     "end_year": 2025,
+     "basis": "美股·汽车整车（SIC 3711）",
+     "median_excludes_target": true,
+     "fixed_members": [
+      {
+       "code": "F",
+       "name": "福特汽车（Ford Motor）"
+      },
+      {
+       "code": "FSS",
+       "name": "联邦信号（Federal Signal）"
+      },
+      {
+       "code": "GM",
+       "name": "通用汽车（General Motors）"
+      },
+      {
+       "code": "LCID",
+       "name": "Lucid"
+      },
+      {
+       "code": "OSK",
+       "name": "奥什科什（Oshkosh）"
+      },
+      {
+       "code": "PCAR",
+       "name": "帕卡（PACCAR）"
+      },
+      {
+       "code": "RIVN",
+       "name": "Rivian（Rivian Automotive）"
+      }
+     ],
+     "rows": [
+      {
+       "year": 2021,
+       "target": {
+        "value": 10.486223361759842,
+        "fraction": "564400/53823"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "median_fixed": {
+        "value": 7.830462032691884,
+        "fraction": "248625/31751"
+       },
+       "gap_rolling": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       },
+       "rank_rolling": 2,
+       "percentile_rolling": {
+        "value": 81.25,
+        "fraction": "325/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.6557613290679587,
+        "fraction": "4538521025/1708934073"
+       }
+      },
+      {
+       "year": 2022,
+       "target": {
+        "value": 15.451376101740689,
+        "fraction": "629350/40731"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "median_fixed": {
+        "value": 2.0997343636802706,
+        "fraction": "8695/4141"
+       },
+       "gap_rolling": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 13.351641738060419,
+        "fraction": "2251982305/168667071"
+       }
+      },
+      {
+       "year": 2023,
+       "target": {
+        "value": 15.47332417099811,
+        "fraction": "1497400/96773"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "median_fixed": {
+        "value": 5.726190337635735,
+        "fraction": "492000/85921"
+       },
+       "gap_rolling": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       },
+       "rank_rolling": 1,
+       "percentile_rolling": {
+        "value": 93.75,
+        "fraction": "375/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 9.747133833362374,
+        "fraction": "81045789400/8314832933"
+       }
+      },
+      {
+       "year": 2024,
+       "target": {
+        "value": 7.322141467908691,
+        "fraction": "71530/9769"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 3.1860837225393532,
+        "fraction": "73675/23124"
+       },
+       "median_fixed": {
+        "value": 3.1860837225393532,
+        "fraction": "73675/23124"
+       },
+       "gap_rolling": {
+        "value": 4.136057745369338,
+        "fraction": "934328645/225898356"
+       },
+       "rank_rolling": 3,
+       "percentile_rolling": {
+        "value": 68.75,
+        "fraction": "275/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 4.136057745369338,
+        "fraction": "934328645/225898356"
+       }
+      },
+      {
+       "year": 2025,
+       "target": {
+        "value": 4.065297858204942,
+        "fraction": "128500/31609"
+       },
+       "n_rolling": 7,
+       "n_fixed": 7,
+       "median_rolling": {
+        "value": 1.502548386922424,
+        "fraction": "278000/185019"
+       },
+       "median_fixed": {
+        "value": 1.502548386922424,
+        "fraction": "278000/185019"
+       },
+       "gap_rolling": {
+        "value": 2.5627494712825176,
+        "fraction": "14987639500/5848265571"
+       },
+       "rank_rolling": 4,
+       "percentile_rolling": {
+        "value": 56.25,
+        "fraction": "225/4"
+       },
+       "ahead": true,
+       "gap_fixed": {
+        "value": 2.5627494712825176,
+        "fraction": "14987639500/5848265571"
+       }
+      }
+     ],
+     "persistence": {
+      "years_judged": 5,
+      "years_ahead": 5,
+      "pattern": "every_year_ahead"
+     },
+     "decomposition": {
+      "available": true,
+      "gap_change": {
+       "value": -0.09301185778544128,
+       "fraction": "-309862812792148925/3331433434078233561"
+      },
+      "own_change": {
+       "value": -6.4209255035549,
+       "fraction": "-10923864100/1701291207"
+      },
+      "peer_change": {
+       "value": -6.32791364576946,
+       "fraction": "-37173570875/5874538269"
+      },
+      "composition_effect": {
+       "value": 0.0,
+       "fraction": "0/1"
+      },
+      "identity_exact": true,
+      "formula": "差距变化 = 公司自身变化 − 同行整体变化（固定样本中位数） − 样本构成变化（逐年样本与固定样本中位数之差的变化）"
+     }
+    },
+    "signals": [],
+    "reason": "R6 只覆盖到 2024 且 4 个可比年份差距从 2.66 升至 4.14 个百分点，需延伸到 2025 才能看清自身变化与同行整体变化在转折年的分布。",
+    "digest": "54291a30d7bcadbf29e30346037bae1dc17c84f3b95d205994a4f522d1d18e8c",
+    "summary": [
+     "R12 特斯拉（Tesla） 销售净利率与同行中位数之差（美股·汽车整车（SIC 3711），不含本公司）：2021 年 2.66 个百分点，2025 年 2.56 个百分点",
+     "R12 固定样本（区间内每年都有数据的同行）7 家",
+     "R12 可判断的 5 个年份中，5 个年份处在同行中位数的较好一侧",
+     "R12 差距变化 -0.09 个百分点 = 自身变化 -6.42 个百分点 − 同行整体变化 -6.33 个百分点 − 样本构成变化 0.00 个百分点"
+    ]
+   }
+  ],
+  "limitations": [
+   "特斯拉（Tesla）处于同业最高一端（分位 93.8）"
+  ],
+  "usage": {
+   "model_calls": 4,
+   "successes": 4,
+   "failures": 0,
+   "latency_ms": 88409.4,
+   "prompt_tokens": 29425,
+   "completion_tokens": 13322,
+   "tokens_known": true
+  },
+  "text": {
+   "source": "model",
+   "version": "g1e-conclusion-v1",
+   "takeaway": null,
+   "facts": [
+    {
+     "id": "F1",
+     "text": "特斯拉净利润：2021 年 56.44 亿美元，2022 年 125.87 亿美元，2023 年 149.74 亿美元，2024 年 71.53 亿美元，2025 年 38.55 亿美元；相邻年份变化分别为 2022 年 +69.43 亿美元、2023 年 +23.87 亿美元、2024 年 -78.21 亿美元、2025 年 -32.98 亿美元。",
+     "refs": [
+      "R1:metrics[0].points[0].value",
+      "R1:metrics[0].points[1].value",
+      "R1:metrics[0].points[1].delta_from_prev",
+      "R1:metrics[0].points[2].value",
+      "R1:metrics[0].points[2].delta_from_prev",
+      "R1:metrics[0].points[3].value",
+      "R1:metrics[0].points[3].delta_from_prev",
+      "R1:metrics[0].points[4].value",
+      "R1:metrics[0].points[4].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F2",
+     "text": "特斯拉归母净利润：2021 年 55.19 亿美元，2022 年 125.56 亿美元，2023 年 149.97 亿美元，2024 年 70.91 亿美元，2025 年 37.94 亿美元；相邻年份变化分别为 +70.37 亿美元、+24.41 亿美元、-79.06 亿美元、-32.97 亿美元。",
+     "refs": [
+      "R1:metrics[1].points[0].value",
+      "R1:metrics[1].points[1].value",
+      "R1:metrics[1].points[1].delta_from_prev",
+      "R1:metrics[1].points[2].value",
+      "R1:metrics[1].points[2].delta_from_prev",
+      "R1:metrics[1].points[3].value",
+      "R1:metrics[1].points[3].delta_from_prev",
+      "R1:metrics[1].points[4].value",
+      "R1:metrics[1].points[4].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "特斯拉营业利润：2021 年 65.23 亿美元，2022 年 136.56 亿美元，2023 年 88.91 亿美元，2024 年 70.76 亿美元，2025 年 43.55 亿美元；相邻年份变化分别为 +71.33 亿美元、-47.65 亿美元、-18.15 亿美元、-27.21 亿美元。",
+     "refs": [
+      "R1:metrics[2].points[0].value",
+      "R1:metrics[2].points[1].value",
+      "R1:metrics[2].points[1].delta_from_prev",
+      "R1:metrics[2].points[2].value",
+      "R1:metrics[2].points[2].delta_from_prev",
+      "R1:metrics[2].points[3].value",
+      "R1:metrics[2].points[3].delta_from_prev",
+      "R1:metrics[2].points[4].value",
+      "R1:metrics[2].points[4].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "特斯拉营业收入：2021 年 538.23 亿美元，2022 年 814.62 亿美元，2023 年 967.73 亿美元，2024 年 976.90 亿美元，2025 年 948.27 亿美元；相邻年份变化分别为 +276.39 亿美元、+153.11 亿美元、+9.17 亿美元、-28.63 亿美元；2021→2025 累计变化 410.04 亿美元，变化率 76.18%，近似年复合增速 15.21%。",
+     "refs": [
+      "R1:metrics[3].points[0].value",
+      "R1:metrics[3].points[1].value",
+      "R1:metrics[3].points[1].delta_from_prev",
+      "R1:metrics[3].points[2].value",
+      "R1:metrics[3].points[2].delta_from_prev",
+      "R1:metrics[3].points[3].value",
+      "R1:metrics[3].points[3].delta_from_prev",
+      "R1:metrics[3].points[4].value",
+      "R1:metrics[3].points[4].delta_from_prev",
+      "R7:change",
+      "R7:change_rate_pct",
+      "R7:cagr_pct_approx"
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "特斯拉毛利率：2021 年 25.28%，2022 年 25.60%，2023 年 18.25%，2024 年 17.86%，2025 年 18.03%；相邻年份变化分别为 +0.32 个百分点、-7.35 个百分点、-0.39 个百分点、+0.16 个百分点。",
+     "refs": [
+      "R1:metrics[5].points[0].value",
+      "R1:metrics[5].points[1].value",
+      "R1:metrics[5].points[1].delta_from_prev",
+      "R1:metrics[5].points[2].value",
+      "R1:metrics[5].points[2].delta_from_prev",
+      "R1:metrics[5].points[3].value",
+      "R1:metrics[5].points[3].delta_from_prev",
+      "R1:metrics[5].points[4].value",
+      "R1:metrics[5].points[4].delta_from_prev"
+     ]
+    },
+    {
+     "id": "F6",
+     "text": "特斯拉销售净利率：2021 年 10.49%，2022 年 15.45%，2023 年 15.47%，2024 年 7.32%，2025 年 4.07%；相邻年份变化分别为 +4.97 个百分点、+0.02 个百分点、-8.15 个百分点、-3.26 个百分点；2021→2025 累计变化 -6.42 个百分点。",
+     "refs": [
+      "R1:metrics[4].points[0].value",
+      "R1:metrics[4].points[1].value",
+      "R1:metrics[4].points[1].delta_from_prev",
+      "R1:metrics[4].points[2].value",
+      "R1:metrics[4].points[2].delta_from_prev",
+      "R1:metrics[4].points[3].value",
+      "R1:metrics[4].points[3].delta_from_prev",
+      "R1:metrics[4].points[4].value",
+      "R1:metrics[4].points[4].delta_from_prev",
+      "R3:change"
+     ]
+    },
+    {
+     "id": "F14",
+     "text": "特斯拉销售净利率与同行中位数之差（固定样本 7 家，不含本公司）：2021 年 2.66 个百分点，2024 年 4.14 个百分点；可判断的 4 个年份中 4 个年份处在同行中位数的较好一侧；2021→2024 公司自身销售净利率变化 -3.16 个百分点，同行整体变化 -4.64 个百分点，差距变化 1.48 个百分点。",
+     "refs": [
+      "R6:rows[0].gap_rolling",
+      "R6:rows[3].gap_rolling",
+      "R6:n_fixed",
+      "R6:persistence.years_judged",
+      "R6:persistence.years_ahead",
+      "R6:decomposition.own_change",
+      "R6:decomposition.peer_change",
+      "R6:decomposition.gap_change"
+     ]
+    },
+    {
+     "id": "F15",
+     "text": "特斯拉销售净利率与同行中位数之差（固定样本 7 家，不含本公司）：2021 年 2.66 个百分点，2025 年 2.56 个百分点；可判断的 5 个年份中 5 个年份处在同行中位数的较好一侧；2021→2025 公司自身销售净利率变化 -6.42 个百分点，同行整体变化 -6.33 个百分点，差距变化 -0.09 个百分点。",
+     "refs": [
+      "R12:rows[0].gap_rolling",
+      "R12:rows[4].gap_rolling",
+      "R12:n_fixed",
+      "R12:persistence.years_judged",
+      "R12:persistence.years_ahead",
+      "R12:decomposition.own_change",
+      "R12:decomposition.peer_change",
+      "R12:decomposition.gap_change"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "id": "I1",
+     "text": "特斯拉净利润的阶段高点是 2023 年的 149.74 亿美元，2024 年与 2025 年连续两年下降，因此净利润口径的转折年（开始下滑）为 2024 年。"
+    },
+    {
+     "id": "I2",
+     "text": "营业利润与归母净利润的年度节奏与净利润基本一致，但营业利润的高点提前出现在 2022 年（136.56 亿美元），并在 2023 年就已转为下降，比净利润口径的转折早一年。"
+    },
+    {
+     "id": "I3",
+     "text": "销售净利率的年度节奏与净利润一致：2023 年为高点（15.47%），2024 年起连续两年下滑；而营业收入在同期仍保持增长，利润端与收入端在转折时点上并不同步。"
+    },
+    {
+     "id": "I8",
+     "text": "2021→2025 年特斯拉销售净利率与同行中位数的差距基本未变（变化 -0.09 个百分点），公司自身降幅（-6.42 个百分点）与同行整体降幅（-6.33 个百分点）接近；可判断的 5 个年份全部处在同行中位数的较好一侧，说明其相对位置仍处行业上游。"
+    }
+   ],
+   "plain": {},
+   "answers": [
+    {
+     "sub_question": "Q1",
+     "facts": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "interpretations": [
+      "I1",
+      "I2"
+     ]
+    },
+    {
+     "sub_question": "Q2",
+     "facts": [
+      "F4",
+      "F5",
+      "F6"
+     ],
+     "interpretations": [
+      "I3"
+     ]
+    },
+    {
+     "sub_question": "Q3",
+     "facts": [],
+     "interpretations": []
+    },
+    {
+     "sub_question": "Q4",
+     "facts": [
+      "F14",
+      "F15"
+     ],
+     "interpretations": [
+      "I8"
+     ]
+    }
+   ],
+   "dropped": 16
+  },
+  "export": {
+   "sha256": "dbf384bb3cbbe44678270fbdc92027406ec40c26651ce74f401b81944b364305",
+   "replay_ok": true
+  }
+ }
+}

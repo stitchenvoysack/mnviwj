@@ -1,0 +1,287 @@
+{
+ "case": {
+  "id": "W06",
+  "category": "trend",
+  "sample": "c15",
+  "mode": "quick",
+  "question": "茅台2022到2024年毛利率怎么变的",
+  "source": "开发题库 intent_benchmark_m2_50 M2_CL02",
+  "annotation": {
+   "status": "todo",
+   "key_facts": [],
+   "forbidden_inferences": [],
+   "ideal_short_answer": null,
+   "suitable_charts": []
+  }
+ },
+ "set_version": "g2-13-writing-set-v1",
+ "code_label": "6998019",
+ "code_path": "/private/tmp/claude-501/s/596333923776/scratchpad/g213_base/finance_lab",
+ "sample_sha256": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+ "frozen_at": "2026-12-16",
+ "quick": {
+  "parse_mode": "model",
+  "parse_rule": {
+   "status": "clarify",
+   "summary": null,
+   "clarification": {
+    "kind": "multi_year_single_year_task",
+    "question": "同业排名对比目前仅支持单个年度，检测到多个年份（2022 年、2024 年），请确认要切换到哪一年。",
+    "options": [
+     "仅分析 2022 年",
+     "仅分析 2024 年"
+    ]
+   },
+   "reason": null
+  },
+  "parse_model": {
+   "status": "executable",
+   "summary": null,
+   "clarification": null,
+   "reason": null
+  },
+  "execution": {
+   "plan": {
+    "company_code": "600519",
+    "industry": "酒、饮料和精制茶制造业",
+    "metrics": [
+     "gross_margin_pct"
+    ],
+    "sample": "c15",
+    "task": "company_lookup",
+    "year": 2024,
+    "years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "parent_plan_id": "PL_3b37e6a7b6cc",
+   "diff": [
+    {
+     "field": "company_code",
+     "new": "600519",
+     "old": "600600"
+    },
+    {
+     "field": "metric",
+     "new": null,
+     "old": "roe"
+    },
+    {
+     "field": "metrics",
+     "new": [
+      "gross_margin_pct"
+     ],
+     "old": null
+    },
+    {
+     "field": "order",
+     "new": null,
+     "old": "desc"
+    },
+    {
+     "field": "task",
+     "new": "company_lookup",
+     "old": "peer_compare"
+    },
+    {
+     "field": "years",
+     "new": [
+      2022,
+      2023,
+      2024
+     ],
+     "old": null
+    }
+   ],
+   "same_universe": false,
+   "mode": "model",
+   "model_version": null,
+   "prompt_version": null,
+   "confirmed": true,
+   "snapshot_id": "4b7984eb2d8bd4fa",
+   "result": {
+    "id": "0f15585ccb167807",
+    "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+    "version": "0.1",
+    "params": {
+     "company_code": "600519",
+     "industry": "酒、饮料和精制茶制造业",
+     "metrics": [
+      "gross_margin_pct"
+     ],
+     "sample": "c15",
+     "task": "company_lookup",
+     "year": 2024,
+     "years": [
+      2022,
+      2023,
+      2024
+     ]
+    },
+    "groups": [
+     {
+      "available_points": 3,
+      "company_code": "600519",
+      "metrics_count": 1,
+      "missing_points": 0,
+      "n": 1,
+      "rate": 1,
+      "years_count": 3
+     }
+    ],
+    "records": [
+     {
+      "code": "600519",
+      "metric_fraction": "785548349541800/8544957613817",
+      "metric_value": 91.93121663606458,
+      "metrics": {
+       "gross_margin_pct": {
+        "depends_on": [
+         "revenue",
+         "cost_of_revenue"
+        ],
+        "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+        "metric_id": "gross_margin_pct",
+        "series": [
+         {
+          "available": true,
+          "delta_from_prev": null,
+          "delta_from_prev_fraction": null,
+          "direction": null,
+          "raw_fractions": {
+           "cost_of_revenue@2022": "1009346861663/100",
+           "revenue@2022": "12409984377199/100"
+          },
+          "reason": null,
+          "value": 91.86665485641156,
+          "value_fraction": "1140063751553600/12409984377199",
+          "year": 2022
+         },
+         {
+          "available": true,
+          "delta_from_prev": 0.09828238494642397,
+          "delta_from_prev_fraction": "9006967939989956840453000/91643766529473880197230693",
+          "direction": "increase",
+          "raw_fractions": {
+           "cost_of_revenue@2023": "593363692589/50",
+           "revenue@2023": "7384680249707/50"
+          },
+          "reason": null,
+          "value": 91.96493724135797,
+          "value_fraction": "679131655711800/7384680249707",
+          "year": 2023
+         },
+         {
+          "available": true,
+          "delta_from_prev": -0.033720605293405946,
+          "delta_from_prev_fraction": "-2127830207429563615688000/63101779725337854433401619",
+          "direction": "decrease",
+          "raw_fractions": {
+           "cost_of_revenue@2024": "689474118399/50",
+           "revenue@2024": "8544957613817/50"
+          },
+          "reason": null,
+          "value": 91.93121663606458,
+          "value_fraction": "785548349541800/8544957613817",
+          "year": 2024
+         }
+        ],
+        "trend": {
+         "change": 0.06456177965301803,
+         "change_fraction": "6846311273490247441327000/106042790491296615902158583",
+         "direction": "increase",
+         "end_year": 2024,
+         "start_year": 2022
+        },
+        "unit": "%",
+        "zh_name": "毛利率"
+       }
+      },
+      "name": "贵州茅台",
+      "observed": true,
+      "outcome_check": null
+     }
+    ],
+    "excluded": {}
+   },
+   "universe_digest": "eb362ff6c98e6953",
+   "moved_companies": [
+    {
+     "code": "600519",
+     "from_observed": false,
+     "name": "贵州茅台",
+     "to_observed": true
+    }
+   ],
+   "universe_changes": {
+    "added": [],
+    "removed": [
+     "000568",
+     "000596",
+     "000729",
+     "000799",
+     "000848",
+     "000858",
+     "000860",
+     "000869",
+     "000929",
+     "000995",
+     "002304",
+     "002461",
+     "002568",
+     "002646",
+     "600059",
+     "600132",
+     "600189",
+     "600197",
+     "600199",
+     "600300",
+     "600559",
+     "600573",
+     "600600",
+     "600616",
+     "600702",
+     "600779",
+     "600809",
+     "601579",
+     "603156",
+     "603198",
+     "603369",
+     "603589",
+     "603711",
+     "603779",
+     "603919"
+    ]
+   },
+   "group_diff_pp": null,
+   "exclude_codes": [],
+   "e1": {
+    "study_id": "ST_ef0f8eff741e",
+    "plan_id": "PL_5fc20af4e289",
+    "call_id": "CL_f38714d5e3b9",
+    "result_id": "RS_e62e326dd84c",
+    "member_count": 1
+   },
+   "origin": "user",
+   "summary_zh": "查询企业 `600519` 在 2022–2024 年的毛利率。",
+   "step_comparison": null
+  },
+  "export_main_section": "## 2. 主分析实测结果（程序回填）\n- **主方案编号**：`PL_45dffa5b942f` · **主结果编号**：`RS_1e51252b3987`\n- **查询范围**：基准年 `2024` · 行业 `酒、饮料和精制茶制造业` · 单公司 `600809`（2024 年：总资产收益率（ROA））\n- **样本资格**：合格 `1` 家，排除 `0` 家。\n- **查询对象**：`山西汾酒(600809)`\n- **指标口径（`roa` · 总资产收益率（ROA））**：`200 * profit[t] / (assets[t-1] + assets[t])`（单位：%）\n\n| 年度 | 指标值 | 精确分数 | 较前点变化 | 方向 | 计算原值（元 / 期间值） | 状态/说明 |\n|---:|---:|---|---:|---|---|---|\n| 2024 | 25.11% | `24506189251480/975910358837` | - | - | `assets@2023`=4409583799519/100；`assets@2024`=5349519788851/100；`profit@2024`=612654731287/50 | 正常（原文/自动校验状态见第 6 节） |\n",
+  "page_text": {
+   "views": {
+    "summary": [
+     "lookup_headline",
+     "lookup_stats",
+     "grid"
+    ],
+    "detail": [
+     "lookup_table"
+    ]
+   },
+   "summary": "贵州茅台 毛利率 2022→2024 年上升 0.06 个百分点。\n毛利率单位：%\n[图：毛利率逐年走势]\n纵轴未从 0 开始",
+   "detail": "单公司指标逐年明细指标 2022 2023 2024 公式\n毛利率 91.87% 91.96%+0.10 个百分点\n91.93%−0.03 个百分点\n100 × (营业收入 - 营业成本) ÷ 营业收入"
+  }
+ }
+}

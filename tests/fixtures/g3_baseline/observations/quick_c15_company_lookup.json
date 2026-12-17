@@ -1,0 +1,317 @@
+{
+ "answer": {
+  "adds_to_page": false,
+  "answer": {
+   "answers": [],
+   "blocks": {
+    "items": [
+     {
+      "based_on": [
+       "F1"
+      ],
+      "id": "B1",
+      "source": "fact",
+      "text": "贵州茅台 2024 年毛利率为 91.93%。",
+      "type": "answer"
+     },
+     {
+      "component": "line",
+      "fact": "F1",
+      "id": "B2",
+      "metric": "gross_margin_pct",
+      "result": "R1",
+      "sub_question": null,
+      "type": "figure"
+     },
+     {
+      "facts": [
+       "F1",
+       "F2"
+      ],
+      "id": "B3",
+      "interpretations": [],
+      "sub_question": null,
+      "type": "evidence"
+     }
+    ],
+    "version": "g2-13-blocks-v1"
+   },
+   "currency": "CNY",
+   "facts": [
+    {
+     "id": "F1",
+     "refs": [
+      "R1:metrics[0].points[0].value"
+     ],
+     "text": "贵州茅台 2024 年毛利率为 91.93%。",
+     "values": {
+      "R1:metrics[0].points[0].value": "91.93%"
+     }
+    },
+    {
+     "id": "F2",
+     "refs": [
+      "R1:metrics[1].points[0].value"
+     ],
+     "text": "贵州茅台 2024 年销售净利率为 52.27%。",
+     "values": {
+      "R1:metrics[1].points[0].value": "52.27%"
+     }
+    }
+   ],
+   "findings": {
+    "items": [],
+    "version": "g2-13-findings-v2"
+   },
+   "format": "g2-13-quick-answer-v1",
+   "interpretations": [],
+   "plain": {},
+   "source": "rule",
+   "takeaway": null,
+   "version": "g2-13-conclusion-v6"
+  },
+  "lead": "贵州茅台 2024 年毛利率为 91.93%。",
+  "reason": null,
+  "status": "replayable"
+ },
+ "evidence": {
+  "currency": "CNY",
+  "entries": [
+   {
+    "company": "600519",
+    "definition": "当年营业收入减去营业成本除以营业收入",
+    "display": "91.93%",
+    "exact": "785548349541800/8544957613817",
+    "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+    "inputs": [
+     {
+      "field": "revenue",
+      "value": "8544957613817/50",
+      "year": 2024
+     },
+     {
+      "field": "cost_of_revenue",
+      "value": "689474118399/50",
+      "year": 2024
+     }
+    ],
+    "label": "贵州茅台 2024 年毛利率",
+    "period": null,
+    "ref": "R1:metrics[0].points[0].value"
+   },
+   {
+    "company": "600519",
+    "definition": "当年合并净利润除以当年营业收入",
+    "display": "52.27%",
+    "exact": "446673640129500/8544957613817",
+    "formula": "100 * profit[t] / revenue[t]",
+    "inputs": [
+     {
+      "field": "profit",
+      "value": "893347280259/10",
+      "year": 2024
+     },
+     {
+      "field": "revenue",
+      "value": "8544957613817/50",
+      "year": 2024
+     }
+    ],
+    "label": "贵州茅台 2024 年销售净利率",
+    "period": null,
+    "ref": "R1:metrics[1].points[0].value"
+   }
+  ],
+  "operation": "series",
+  "ops_reason": null,
+  "ops_status": "replayable",
+  "ops_version": "g3-ops-v9",
+  "snapshot": "1c2bcb76d3d590b5",
+  "summary": [
+   "R1 贵州茅台 毛利率：2024 年 91.93%",
+   "R1 贵州茅台 销售净利率：2024 年 52.27%"
+  ]
+ },
+ "execution": {
+  "confirmed": true,
+  "diff": [],
+  "e1": {
+   "member_count": 1,
+   "result_id": "<id>"
+  },
+  "exclude_codes": [],
+  "group_diff_pp": null,
+  "mode": "rule",
+  "model_version": null,
+  "moved_companies": [],
+  "origin": "user",
+  "parent_plan_id": null,
+  "plan": {
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "metrics": [
+    "gross_margin_pct",
+    "net_margin"
+   ],
+   "sample": "c15",
+   "task": "company_lookup",
+   "year": 2024,
+   "years": [
+    2024
+   ]
+  },
+  "prompt_version": null,
+  "result": {
+   "dataset": "474ee28295956c2a2a2367aa224204baaf60bfc5e75bca157568473db71cfd73",
+   "excluded": {},
+   "groups": [
+    {
+     "available_points": 2,
+     "company_code": "600519",
+     "metrics_count": 2,
+     "missing_points": 0,
+     "n": 1,
+     "rate": 1.0,
+     "years_count": 1
+    }
+   ],
+   "id": "9bc3cc3c8b469fb7",
+   "params": {
+    "company_code": "600519",
+    "industry": "酒、饮料和精制茶制造业",
+    "metrics": [
+     "gross_margin_pct",
+     "net_margin"
+    ],
+    "sample": "c15",
+    "task": "company_lookup",
+    "year": 2024,
+    "years": [
+     2024
+    ]
+   },
+   "records": [
+    {
+     "code": "600519",
+     "metric_fraction": "785548349541800/8544957613817",
+     "metric_value": 91.931216636,
+     "metrics": {
+      "gross_margin_pct": {
+       "depends_on": [
+        "revenue",
+        "cost_of_revenue"
+       ],
+       "formula": "100 * (revenue[t] - cost_of_revenue[t]) / revenue[t]",
+       "metric_id": "gross_margin_pct",
+       "series": [
+        {
+         "available": true,
+         "delta_from_prev": null,
+         "delta_from_prev_fraction": null,
+         "direction": null,
+         "raw_fractions": {
+          "cost_of_revenue@2024": "689474118399/50",
+          "revenue@2024": "8544957613817/50"
+         },
+         "reason": null,
+         "value": 91.931216636,
+         "value_fraction": "785548349541800/8544957613817",
+         "year": 2024
+        }
+       ],
+       "trend": null,
+       "unit": "%",
+       "zh_name": "毛利率"
+      },
+      "net_margin": {
+       "depends_on": [
+        "profit",
+        "revenue"
+       ],
+       "formula": "100 * profit[t] / revenue[t]",
+       "metric_id": "net_margin",
+       "series": [
+        {
+         "available": true,
+         "delta_from_prev": null,
+         "delta_from_prev_fraction": null,
+         "direction": null,
+         "raw_fractions": {
+          "profit@2024": "893347280259/10",
+          "revenue@2024": "8544957613817/50"
+         },
+         "reason": null,
+         "value": 52.273359368,
+         "value_fraction": "446673640129500/8544957613817",
+         "year": 2024
+        }
+       ],
+       "trend": null,
+       "unit": "%",
+       "zh_name": "销售净利率"
+      }
+     },
+     "name": "贵州茅台",
+     "observed": true,
+     "outcome_check": null
+    }
+   ],
+   "version": "0.1"
+  },
+  "same_universe": null,
+  "summary_zh": "查询企业 `600519` 在 2024 年的毛利率、销售净利率。",
+  "universe_changes": {
+   "added": [],
+   "removed": []
+  },
+  "universe_digest": "eb362ff6c98e6953"
+ },
+ "export": {
+  "files": [
+   "calls.jsonl",
+   "claims.json",
+   "dataset.csv",
+   "dataset.json",
+   "env/requirements.lock.txt",
+   "env/source.lock.txt",
+   "evidence.json",
+   "manifest.json",
+   "members.csv",
+   "ops.json",
+   "plans.json",
+   "provenance.json",
+   "report.md",
+   "results.json"
+  ],
+  "manifest_replay_status": null,
+  "packaging": {
+   "included_dataset_file": "dataset.csv",
+   "shareable": true
+  },
+  "replay": {
+   "mismatches": 0,
+   "ok": true,
+   "status": null
+  }
+ },
+ "parse": {
+  "defaults_used": [],
+  "plan": {
+   "company_code": "600519",
+   "industry": "酒、饮料和精制茶制造业",
+   "metrics": [
+    "gross_margin_pct",
+    "net_margin"
+   ],
+   "sample": "c15",
+   "task": "company_lookup",
+   "year": 2024,
+   "years": [
+    2024
+   ]
+  },
+  "reason": null,
+  "status": "executable",
+  "summary_zh": "查询企业 `600519` 在 2024 年的毛利率、销售净利率。"
+ }
+}

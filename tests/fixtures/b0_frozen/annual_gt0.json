@@ -1,0 +1,44 @@
+{
+  "version": "0.1",
+  "dataset": "4b40c642c5aaa73b4cefe89a51bbb55f6165fdb36285df7de21583011619ff2a",
+  "params": {
+    "year": 2023,
+    "industry": "白酒样本",
+    "op": "gt",
+    "threshold_pp": 0
+  },
+  "records": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "gap_pp": 169.34360123532707,
+      "roa_pct": 29.408727157401024,
+      "next_roa_pct": 31.255358411094555,
+      "down": false,
+      "observed": true
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "gap_pp": -79.22657584987475,
+      "roa_pct": 25.8918137563239,
+      "next_roa_pct": 25.11110680358411,
+      "down": true,
+      "observed": false
+    }
+  ],
+  "excluded": {},
+  "groups": [
+    {
+      "n": 1,
+      "down": 0,
+      "rate": 0.0
+    },
+    {
+      "n": 1,
+      "down": 1,
+      "rate": 1.0
+    }
+  ],
+  "id": "bbaea5a9811bed40"
+}

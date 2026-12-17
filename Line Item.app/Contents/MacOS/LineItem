@@ -1,0 +1,13 @@
+#!/bin/bash
+ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
+if [ ! -f "$ROOT/launch/launcher.py" ]; then
+  osascript -e 'display alert "Line Item" message "请把 Line Item 放在项目文件夹里打开。想放到桌面或程序坞，请制作替身。若是下载的压缩包，请先按 README 解除隔离。"'
+  exit 1
+fi
+PY="$ROOT/.isolated/bin/python"
+if "$PY" -c pass 2>/dev/null; then
+  cd "$ROOT" || exit 1
+  nohup "$PY" -X utf8 launch/launcher.py </dev/null >/dev/null 2>&1 &
+else
+  open -a Terminal "$ROOT/launch/setup.command"
+fi

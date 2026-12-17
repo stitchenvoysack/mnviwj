@@ -1,0 +1,20 @@
+{
+ "note": "日本上市公司中文名对照，由组内维护；程序只读。键为 5 位证券代码（EDINET 格式）。未列入的公司显示日文名，英文名作为别名可检索。",
+ "companies": {
+  "72030": {"zh": "丰田汽车", "aliases": ["丰田", "Toyota"]},
+  "72670": {"zh": "本田", "aliases": ["本田技研", "Honda"]},
+  "72010": {"zh": "日产汽车", "aliases": ["日产", "Nissan"]},
+  "72610": {"zh": "马自达", "aliases": ["Mazda"]},
+  "72700": {"zh": "斯巴鲁", "aliases": ["SUBARU"]},
+  "72690": {"zh": "铃木", "aliases": ["Suzuki"]},
+  "72110": {"zh": "三菱汽车", "aliases": ["Mitsubishi Motors"]},
+  "72020": {"zh": "五十铃", "aliases": ["Isuzu"]},
+  "72720": {"zh": "雅马哈发动机", "aliases": ["Yamaha Motor"]},
+  "62020": {"zh": "电装", "aliases": ["Denso"]},
+  "25020": {"zh": "朝日集团", "aliases": ["朝日啤酒", "Asahi"]},
+  "25030": {"zh": "麒麟控股", "aliases": ["麒麟", "Kirin"]},
+  "25010": {"zh": "札幌控股", "aliases": ["札幌啤酒", "Sapporo"]},
+  "25870": {"zh": "三得利食品国际", "aliases": ["三得利", "Suntory Beverage & Food"]},
+  "25930": {"zh": "伊藤园", "aliases": ["Ito En"]}
+ }
+}

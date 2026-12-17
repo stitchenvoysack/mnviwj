@@ -1,0 +1,237 @@
+{
+  "total_rows": 13,
+  "all_matched": true,
+  "rows": [
+    {
+      "code": "002568",
+      "name": "百润股份",
+      "year": 2023,
+      "sub_industry": "其他酒类",
+      "annual_report_basis": "2024年年度报告（2023比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223367524.PDF",
+      "balance_sheet_page": "p.85",
+      "all_matching_pages": [
+        "p.85"
+      ],
+      "parent_equity": "4043956836.73",
+      "minority_equity": "-440021.01",
+      "total_equity": "4043516815.72",
+      "diff_total_minus_parent": "-440021.01",
+      "matched_pdf": true
+    },
+    {
+      "code": "600616",
+      "name": "金枫酒业",
+      "year": 2021,
+      "sub_industry": "其他酒类",
+      "annual_report_basis": "2022年年度报告（2021比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2023-07-07/1217226908.PDF",
+      "balance_sheet_page": "p.67",
+      "all_matching_pages": [
+        "p.67",
+        "p.74",
+        "p.75"
+      ],
+      "parent_equity": "1923457203.40",
+      "minority_equity": "-11250962.32",
+      "total_equity": "1912206241.08",
+      "diff_total_minus_parent": "-11250962.32",
+      "matched_pdf": true
+    },
+    {
+      "code": "600616",
+      "name": "金枫酒业",
+      "year": 2022,
+      "sub_industry": "其他酒类",
+      "annual_report_basis": "2023年年度报告（2022重述比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2024-03-30/1219464271.PDF",
+      "balance_sheet_page": "p.66",
+      "all_matching_pages": [
+        "p.66",
+        "p.74",
+        "p.76"
+      ],
+      "parent_equity": "1909098379.48",
+      "minority_equity": "-14238405.88",
+      "total_equity": "1894859973.60",
+      "diff_total_minus_parent": "-14238405.88",
+      "matched_pdf": true
+    },
+    {
+      "code": "600616",
+      "name": "金枫酒业",
+      "year": 2023,
+      "sub_industry": "其他酒类",
+      "annual_report_basis": "2024年年度报告（2023比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222952111.PDF",
+      "balance_sheet_page": "p.63",
+      "all_matching_pages": [
+        "p.63",
+        "p.71",
+        "p.73"
+      ],
+      "parent_equity": "1993576924.12",
+      "minority_equity": "-14556843.05",
+      "total_equity": "1979020081.07",
+      "diff_total_minus_parent": "-14556843.05",
+      "matched_pdf": true
+    },
+    {
+      "code": "600616",
+      "name": "金枫酒业",
+      "year": 2024,
+      "sub_industry": "其他酒类",
+      "annual_report_basis": "2024年年度报告（当期列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222952111.PDF",
+      "balance_sheet_page": "p.63",
+      "all_matching_pages": [
+        "p.63",
+        "p.72"
+      ],
+      "parent_equity": "1965245640.04",
+      "minority_equity": "-15755911.38",
+      "total_equity": "1949489728.66",
+      "diff_total_minus_parent": "-15755911.38",
+      "matched_pdf": true
+    },
+    {
+      "code": "002304",
+      "name": "洋河股份",
+      "year": 2021,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2022年年度报告（2021比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216585677.PDF",
+      "balance_sheet_page": "p.75",
+      "all_matching_pages": [
+        "p.75"
+      ],
+      "parent_equity": "42486209789.59",
+      "minority_equity": "-4899531.80",
+      "total_equity": "42481310257.79",
+      "diff_total_minus_parent": "-4899531.80",
+      "matched_pdf": true
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "year": 2021,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2022年年度报告（2021比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2023-04-27/1216618908.PDF",
+      "balance_sheet_page": "p.90",
+      "all_matching_pages": [
+        "p.90"
+      ],
+      "parent_equity": "2715528306.28",
+      "minority_equity": "-19857525.54",
+      "total_equity": "2695670780.74",
+      "diff_total_minus_parent": "-19857525.54",
+      "matched_pdf": true
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "year": 2022,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2023年年度报告（2022重述比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2024-04-19/1219667599.PDF",
+      "balance_sheet_page": "p.91",
+      "all_matching_pages": [
+        "p.91"
+      ],
+      "parent_equity": "2758048125.59",
+      "minority_equity": "-21987236.19",
+      "total_equity": "2736060889.40",
+      "diff_total_minus_parent": "-21987236.19",
+      "matched_pdf": true
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "year": 2023,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2024年年度报告（2023比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223216499.PDF",
+      "balance_sheet_page": "p.87",
+      "all_matching_pages": [
+        "p.87"
+      ],
+      "parent_equity": "2822092907.22",
+      "minority_equity": "-18784631.01",
+      "total_equity": "2803308276.21",
+      "diff_total_minus_parent": "-18784631.01",
+      "matched_pdf": true
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "year": 2024,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2024年年度报告（当期列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223216499.PDF",
+      "balance_sheet_page": "p.87",
+      "all_matching_pages": [
+        "p.87"
+      ],
+      "parent_equity": "2814061051.34",
+      "minority_equity": "-18748531.06",
+      "total_equity": "2795312520.28",
+      "diff_total_minus_parent": "-18748531.06",
+      "matched_pdf": true
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "year": 2023,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2024年年度报告（2023比较列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222870156.PDF",
+      "balance_sheet_page": "p.94",
+      "all_matching_pages": [
+        "p.94",
+        "p.106",
+        "p.108"
+      ],
+      "parent_equity": "3326014810.59",
+      "minority_equity": "-3246644.64",
+      "total_equity": "3322768165.95",
+      "diff_total_minus_parent": "-3246644.64",
+      "matched_pdf": true
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "year": 2024,
+      "sub_industry": "白酒",
+      "annual_report_basis": "2024年年度报告（当期列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222870156.PDF",
+      "balance_sheet_page": "p.94",
+      "all_matching_pages": [
+        "p.94",
+        "p.107"
+      ],
+      "parent_equity": "3324129732.30",
+      "minority_equity": "-10920548.14",
+      "total_equity": "3313209184.16",
+      "diff_total_minus_parent": "-10920548.14",
+      "matched_pdf": true
+    },
+    {
+      "code": "603711",
+      "name": "香飘飘",
+      "year": 2024,
+      "sub_industry": "软饮料",
+      "annual_report_basis": "2024年年度报告（当期列）",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223315192.PDF",
+      "balance_sheet_page": "p.83",
+      "all_matching_pages": [
+        "p.83"
+      ],
+      "parent_equity": "3494451049.87",
+      "minority_equity": "-926891.48",
+      "total_equity": "3493524158.39",
+      "diff_total_minus_parent": "-926891.48",
+      "matched_pdf": true
+    }
+  ]
+}

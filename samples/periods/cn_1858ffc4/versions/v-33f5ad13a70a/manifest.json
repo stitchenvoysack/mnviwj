@@ -1,0 +1,860 @@
+{
+ "adapter": "finance_lab.sources.cn.quarters@1",
+ "annual": {
+  "panel_csv_sha256": "b14d61a98d937c3120adda4f1ff0cf40a2b7fab105309375805572f220188312"
+ },
+ "blocked": {},
+ "built_at": "2026-12-17T03:52:59+00:00",
+ "coverage": {
+  "companies": {
+   "000625": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   },
+   "002594": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   },
+   "600104": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   },
+   "601127": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   },
+   "601238": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   },
+   "601633": {
+    "candidate_quarters": 32,
+    "fields": {
+     "assets": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "资产总计"
+     },
+     "cost_of_revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业成本"
+     },
+     "operating_cash_flow": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "经营活动产生的现金流量净额"
+     },
+     "parent_profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "归属于母公司股东的净利润"
+     },
+     "profit": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "净利润"
+     },
+     "revenue": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 28,
+      "with_notice_date": 31,
+      "zh": "营业收入"
+     },
+     "total_liabilities": {
+      "gaps": {
+       "report_missing": 1
+      },
+      "reported": 31,
+      "single_computable": 31,
+      "ttm_computable": 0,
+      "with_notice_date": 31,
+      "zh": "负债合计"
+     }
+    },
+    "reports": 31
+   }
+  },
+  "totals": {
+   "candidate_company_quarters": 192,
+   "companies": 6,
+   "excluded": {},
+   "reports": 186,
+   "with_data": 6
+  }
+ },
+ "currency": "CNY",
+ "data": {
+  "file": "disclosures.json",
+  "sha256": "2dec8853464a461b4799c221b755182782152000a7025578461f50428f486b15"
+ },
+ "entities": {
+  "000625": {
+   "company_id": "CN:SZ000625",
+   "exchange": "SZ",
+   "name": "长安汽车",
+   "symbol": "SZ000625"
+  },
+  "002594": {
+   "company_id": "CN:SZ002594",
+   "exchange": "SZ",
+   "name": "比亚迪",
+   "symbol": "SZ002594"
+  },
+  "600104": {
+   "company_id": "CN:SH600104",
+   "exchange": "SH",
+   "name": "上汽集团",
+   "symbol": "SH600104"
+  },
+  "601127": {
+   "company_id": "CN:SH601127",
+   "exchange": "SH",
+   "name": "赛力斯",
+   "symbol": "SH601127"
+  },
+  "601238": {
+   "company_id": "CN:SH601238",
+   "exchange": "SH",
+   "name": "广汽集团",
+   "symbol": "SH601238"
+  },
+  "601633": {
+   "company_id": "CN:SH601633",
+   "exchange": "SH",
+   "name": "长城汽车",
+   "symbol": "SH601633"
+  }
+ },
+ "fetches": [
+  {
+   "from_cache": true,
+   "key": "SZ000625/profit",
+   "new_version": false,
+   "sha256": "bd883ac1507f25977e86e864cc2c3e75fd5d72e794af342246e347a50f768ec6",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "from_cache": true,
+   "key": "SZ000625/balance",
+   "new_version": false,
+   "sha256": "fd66af29f8cecbe8cc39cec81bbefc19c67c8c98c0c99f5cec595a3b8b8e2dc3",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "from_cache": true,
+   "key": "SZ000625/cashflow",
+   "new_version": false,
+   "sha256": "c31f3bb2fb98c48ae66abdc31ce44df75c4c619d7da8af1d786c30ca6c947a37",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "from_cache": true,
+   "key": "SZ000625/profit",
+   "new_version": false,
+   "sha256": "61ebaf8ae03fb6561d17f7045946612dd129657347118d583e2e72c73c0c1819",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "from_cache": true,
+   "key": "SZ000625/cashflow",
+   "new_version": false,
+   "sha256": "9042273fd6deae4166670f6a4243bccaec39a177f71e0fb7a99e1e9cf24aa659",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SZ002594/profit",
+   "new_version": true,
+   "sha256": "9b59c8a7b116ef5fc519c512ff1b8b63d8ebacc37078a06ace59d0f25b175366",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SZ002594/balance",
+   "new_version": true,
+   "sha256": "9501c74048547a7329806a526ce8011816b85b41b3490b80e1e5654a929234da",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SZ002594/cashflow",
+   "new_version": true,
+   "sha256": "b126f24502ceaf6f47b1249d041f74be81321a26d24b68c2f96e444a0f3c8aee",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SZ002594/profit",
+   "new_version": true,
+   "sha256": "8ac0cc140dee6ab1085e17b5ef028d0b194c98d47e5a9772e9a40ceb0e495fcb",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SZ002594/cashflow",
+   "new_version": true,
+   "sha256": "a8bd9b4f44b2721dbc904a337ec2df0a789d7995e0fb051b31bf3aff967721be",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH600104/profit",
+   "new_version": true,
+   "sha256": "948bd77e05fe72a1a7009a08ea9ce25c279cc17794ad1369da9f826c3e7225f8",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH600104/balance",
+   "new_version": true,
+   "sha256": "db652c43b7a09c06689d65a09f8064504a6bea83fb956ca4438e293a67ab82dc",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH600104/cashflow",
+   "new_version": true,
+   "sha256": "d971cc11e6943ac7e1b8a1ba5c8966c2f6717aabaf6213596f2a7c1d40abe1ee",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH600104/profit",
+   "new_version": true,
+   "sha256": "8506e709bf1da8ebf4406ea5e4939c37f3ed3ccb02e481f9209976ce7cf7a4cf",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH600104/cashflow",
+   "new_version": true,
+   "sha256": "510610e9e6a79b1aacada5f30008dbbb9b801460464d018c98ddc9cd6e0461c1",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601127/profit",
+   "new_version": true,
+   "sha256": "861bf9edf28183295c59dcb292d890a4033e8e9570cf8dd7eeb8d5c2bc023ee7",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601127/balance",
+   "new_version": true,
+   "sha256": "c38af50d866436b8c7f21383a5440441ba2ec1feb515c3127c385d99eaecfe40",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601127/cashflow",
+   "new_version": true,
+   "sha256": "712f08b1df1c5efad39db3cba548af86241a37fc74121fdf20639d581a82553b",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601127/profit",
+   "new_version": true,
+   "sha256": "184586f2ceb09a13152ae19060bc98b349dbb4b40dc081cd8f96b29e4d82c561",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601127/cashflow",
+   "new_version": true,
+   "sha256": "0a272c81a29513ee13ba6a330e1315c8206292296c32e969d6ad8df577a155c4",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601238/profit",
+   "new_version": true,
+   "sha256": "8bc3497973b938b194e659baac58ebbe56739a85ca5d68e4f8f459108dfdfec2",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601238/balance",
+   "new_version": true,
+   "sha256": "396609768934dfedecc262caa9e704e1806af1fed4613fe92b470548953b6a41",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601238/cashflow",
+   "new_version": true,
+   "sha256": "be74ebb906e7c4dacb4890b95eae1056d1efe752fbec0f629db5b98bb34d701c",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601238/profit",
+   "new_version": true,
+   "sha256": "0dae5600af8e2c02b88796ef2299d907a6ee0578fd031e623dacd6debebc42ec",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601238/cashflow",
+   "new_version": true,
+   "sha256": "35ab8886d06465ed50e8f4366d976a3535075fa39bf5072033c09e7bff7cdccb",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601633/profit",
+   "new_version": true,
+   "sha256": "170d438c0d852dc2b1828917a9ca6351a74d9c37179ca74d52a9a6a431ff0071",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601633/balance",
+   "new_version": true,
+   "sha256": "938bb7a6deb160236716c328135709ddec6187270b9df180d9abf2235478a402",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601633/cashflow",
+   "new_version": true,
+   "sha256": "778ff95d47705e739407799e5a85b6c0345f5355527d27bafe42cc0058db5f6c",
+   "source": "em_report",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601633/profit",
+   "new_version": true,
+   "sha256": "6c52f598afe2c31d06566ef2aa9cde3aac9a884341ebc5520c7e1ee165362af8",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  },
+  {
+   "key": "SH601633/cashflow",
+   "new_version": true,
+   "sha256": "37842558bd931eb0d58cea3b619b0766ed3325c29b283f4f10daef920145b7ec",
+   "source": "em_quarterly",
+   "status": "ok",
+   "version": 1
+  }
+ ],
+ "field_map": {
+  "assets": {
+   "column": "TOTAL_ASSETS",
+   "kind": "instant",
+   "sheet": "balance",
+   "zh": "资产总计"
+  },
+  "cost_of_revenue": {
+   "column": "OPERATE_COST",
+   "kind": "flow",
+   "sheet": "profit",
+   "zh": "营业成本"
+  },
+  "operating_cash_flow": {
+   "column": "NETCASH_OPERATE",
+   "kind": "flow",
+   "sheet": "cashflow",
+   "zh": "经营活动产生的现金流量净额"
+  },
+  "parent_profit": {
+   "column": "PARENT_NETPROFIT",
+   "kind": "flow",
+   "sheet": "profit",
+   "zh": "归属于母公司股东的净利润"
+  },
+  "profit": {
+   "column": "NETPROFIT",
+   "kind": "flow",
+   "sheet": "profit",
+   "zh": "净利润"
+  },
+  "revenue": {
+   "column": "OPERATE_INCOME",
+   "kind": "flow",
+   "sheet": "profit",
+   "zh": "营业收入"
+  },
+  "total_liabilities": {
+   "column": "TOTAL_LIABILITIES",
+   "kind": "instant",
+   "sheet": "balance",
+   "zh": "负债合计"
+  }
+ },
+ "field_map_version": "cn-quarter-fields-v1",
+ "fiscal_years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "gap_states": {
+  "bad_date": "公告日早于报告期末",
+  "conflict": "同一报告期有多条不同数值",
+  "currency_mismatch": "币种不是人民币",
+  "date_unknown": "公告日期未知",
+  "format": "报告类型与报告期不符",
+  "not_disclosed": "该期报告未单独披露此项",
+  "not_fetched": "未获取",
+  "report_missing": "来源中没有该期报告"
+ },
+ "market": "cn",
+ "note": "季度值来自 A 股一季报、中报、三季报、年报的合并报表累计数（东方财富整理）；单季由累计值差分，第四季度＝全年−前三季累计。来源只提供当前版本，截止日后被更新过的值无法核实当时原值。",
+ "sample": "cn_1858ffc4",
+ "schema": "period-manifest-v1",
+ "sources": [
+  {
+   "channel": "AKShare stock_{profit,balance,cash_flow}_sheet_by_report_em",
+   "history": "只提供当前版本；UPDATE_DATE 晚于公告日时可能已按后续报告调整，历史原值无法从该接口取得",
+   "id": "em_report",
+   "license": "公开定期报告数据，经第三方整理，仅供研究使用",
+   "name": "东方财富数据中心·按报告期三大表",
+   "publisher": "沪深北交易所上市公司定期报告（经东方财富整理）",
+   "redistribution": "restricted",
+   "redistribution_zh": "只分享数值与定位",
+   "status": "active"
+  },
+  {
+   "channel": "AKShare stock_{profit,cash_flow}_sheet_by_quarterly_em",
+   "history": "只提供当前版本；单季值由东方财富整理，不是独立披露",
+   "id": "em_quarterly",
+   "license": "同上",
+   "name": "东方财富数据中心·单季度利润表与现金流量表",
+   "publisher": "沪深北交易所上市公司定期报告（经东方财富整理）",
+   "redistribution": "restricted",
+   "redistribution_zh": "只分享数值与定位",
+   "status": "active"
+  }
+ ],
+ "version": "v-33f5ad13a70a",
+ "version_policy": "em-current-v1"
+}

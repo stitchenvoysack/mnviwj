@@ -1,0 +1,588 @@
+{
+  "study_id": "ST_cccb203f9531",
+  "session_id": "freeze4",
+  "snapshot_id": "4b7984eb2d8bd4fa",
+  "question": "对研究 ST_cccb203f9531（主结果 RS_5d0216310c83）执行受控稳健性探索",
+  "run_mode": "degraded_fallback",
+  "model_version": "a4-offline",
+  "prompt_version": "c2-agent-v3",
+  "skills_version": "0.2.1",
+  "skills_manifest": {
+    "version": "0.2.1",
+    "skills": [
+      {
+        "skill_id": "financial_semantics",
+        "title": "财务语义 Financial Semantics",
+        "stage": "intake",
+        "trigger": "用户提出自然语言财报问题或请求切换/解释财务指标口径时触发。",
+        "exit_conditions": [
+          "全部指标通过字典依赖、年份窗口及行业覆盖检查，或明确返回 missing_data / clarify。"
+        ]
+      },
+      {
+        "skill_id": "research_design",
+        "title": "研究设计 Research Design",
+        "stage": "primary",
+        "trigger": "主方案已由用户确认，准备固定研究主假设、对照逻辑与父子追踪关系时触发。",
+        "exit_conditions": [
+          "主方案通过确认并完成 E1 持久化登记。"
+        ]
+      },
+      {
+        "skill_id": "eda",
+        "title": "数据探索 EDA",
+        "stage": "explore",
+        "trigger": "主分析前了解字段覆盖、样本规模、极值分布，或绘制图表绑定底表时触发。",
+        "exit_conditions": [
+          "样本有效数、有效基准年数及边界企业情况均已明确。"
+        ]
+      },
+      {
+        "skill_id": "statistical_analysis",
+        "title": "统计分析 Statistical Analysis",
+        "stage": "primary",
+        "trigger": "执行分组比较、空组保护或切换事件/均值统计口径时触发。",
+        "exit_conditions": [
+          "完成精确计算，或在触发空组/小样本保护时安全终止比例推断。"
+        ]
+      },
+      {
+        "skill_id": "robustness_critique",
+        "title": "反例审查 Robustness & Critique",
+        "stage": "supplemental",
+        "trigger": "主分析完成后评估结论是否对门槛、单家敏感样本、基准年或替代盈利指标高度敏感时触发。",
+        "exit_conditions": [
+          "达到最多 3 轮补充分析、预算耗尽、模型建议停止、触发小样本停止或用户中止。"
+        ]
+      },
+      {
+        "skill_id": "research_writing",
+        "title": "研究写作 Research Writing",
+        "stage": "synthesis",
+        "trigger": "汇总各轮支持证据、反例、缺失限制与剩余问题形成结构化研究结论时触发。",
+        "exit_conditions": [
+          "生成完整会话结论包并关联全部 E1 结果与声明引用。"
+        ]
+      }
+    ]
+  },
+  "loaded_skills": [
+    "financial_semantics",
+    "research_design",
+    "eda",
+    "statistical_analysis",
+    "robustness_critique",
+    "research_writing"
+  ],
+  "primary_plan_id": "PL_614d177aa705",
+  "primary_result_id": "RS_5d0216310c83",
+  "steps": [
+    {
+      "step_no": 1,
+      "round_no": 1,
+      "is_primary": true,
+      "exploratory": false,
+      "skill_id": "statistical_analysis",
+      "tool_name": "group_compare",
+      "call_id": "CL_7c3518722464",
+      "reason": "执行经用户确认的主分析方案并固化主结果。",
+      "expected_criterion": "主分析分组人数、事件比例及组间差",
+      "plan_id": "PL_614d177aa705",
+      "result_id": "RS_5d0216310c83",
+      "parent_plan_id": null,
+      "groups": [
+        {
+          "down": 8,
+          "n": 13,
+          "rate": 0.6153846153846154
+        },
+        {
+          "down": 13,
+          "n": 22,
+          "rate": 0.5909090909090909
+        }
+      ],
+      "group_diff_pp": 2.4475524475524475,
+      "empty_group": false,
+      "empty_groups": [],
+      "excluded": {
+        "600573": "缺相邻年份或必要字段"
+      }
+    }
+  ],
+  "supporting_evidence": [],
+  "contrary_evidence": [],
+  "alternative_perspective_evidence": [],
+  "inconclusive_evidence": [],
+  "failed_checks": [],
+  "skipped_checks": [],
+  "per_company_summary": [
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "observed": true,
+      "metric_value": 173.6528475522004,
+      "outcome_pct": 23.175213419667415,
+      "next_outcome_pct": 20.508813962150125,
+      "event_hit": true
+    },
+    {
+      "code": "000596",
+      "name": "古井贡酒",
+      "observed": false,
+      "metric_value": -11.740272488097439,
+      "outcome_pct": 14.495374769738783,
+      "next_outcome_pct": 15.028606875204414,
+      "event_hit": false
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "observed": true,
+      "metric_value": 1.227544004426512,
+      "outcome_pct": 4.077809411698591,
+      "next_outcome_pct": 5.966809557217548,
+      "event_hit": false
+    },
+    {
+      "code": "000799",
+      "name": "酒鬼酒",
+      "observed": false,
+      "metric_value": -38.86388531350198,
+      "outcome_pct": 9.522871407470772,
+      "next_outcome_pct": 0.23245675452164086,
+      "event_hit": true
+    },
+    {
+      "code": "000848",
+      "name": "承德露露",
+      "observed": false,
+      "metric_value": -46.28923977186915,
+      "outcome_pct": 15.963959373113866,
+      "next_outcome_pct": 15.187431542783818,
+      "event_hit": true
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "observed": true,
+      "metric_value": 6.926858341722255,
+      "outcome_pct": 19.8091323361882,
+      "next_outcome_pct": 18.770059051280484,
+      "event_hit": true
+    },
+    {
+      "code": "000860",
+      "name": "顺鑫农业",
+      "observed": true,
+      "metric_value": 85.76581243961644,
+      "outcome_pct": -1.6769511129543777,
+      "next_outcome_pct": 1.6628396331066102,
+      "event_hit": false
+    },
+    {
+      "code": "000869",
+      "name": "张裕A",
+      "observed": false,
+      "metric_value": -0.7959793429222266,
+      "outcome_pct": 3.968893935001772,
+      "next_outcome_pct": 2.4312985141473176,
+      "event_hit": true
+    },
+    {
+      "code": "000929",
+      "name": "兰州黄河",
+      "observed": false,
+      "metric_value": -66.6540358484483,
+      "outcome_pct": -4.719219096211395,
+      "next_outcome_pct": -14.282543446966324,
+      "event_hit": true
+    },
+    {
+      "code": "000995",
+      "name": "皇台酒业",
+      "observed": false,
+      "metric_value": -35.29201483407754,
+      "outcome_pct": -3.0807540145858234,
+      "next_outcome_pct": 5.643441434999811,
+      "event_hit": false
+    },
+    {
+      "code": "002304",
+      "name": "洋河股份",
+      "observed": false,
+      "metric_value": -102.21927157756201,
+      "outcome_pct": 14.547614274067218,
+      "next_outcome_pct": 9.722290780167206,
+      "event_hit": true
+    },
+    {
+      "code": "002461",
+      "name": "珠江啤酒",
+      "observed": true,
+      "metric_value": 11.714774809613608,
+      "outcome_pct": 4.521240450758444,
+      "next_outcome_pct": 5.460988337945625,
+      "event_hit": false
+    },
+    {
+      "code": "002568",
+      "name": "百润股份",
+      "observed": true,
+      "metric_value": 43.85753824144064,
+      "outcome_pct": 11.889955883991163,
+      "next_outcome_pct": 9.406923399671063,
+      "event_hit": true
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "observed": false,
+      "metric_value": -34.586622586685614,
+      "outcome_pct": 2.8455742588429223,
+      "next_outcome_pct": 1.2639985366632605,
+      "event_hit": true
+    },
+    {
+      "code": "600059",
+      "name": "古越龙山",
+      "observed": true,
+      "metric_value": 8.867879026968723,
+      "outcome_pct": 6.05383832561419,
+      "next_outcome_pct": 3.0024161686249795,
+      "event_hit": true
+    },
+    {
+      "code": "600132",
+      "name": "重庆啤酒",
+      "observed": false,
+      "metric_value": -6.874458590604643,
+      "outcome_pct": 21.79323838696487,
+      "next_outcome_pct": 19.26231032311953,
+      "event_hit": true
+    },
+    {
+      "code": "600189",
+      "name": "泉阳泉",
+      "observed": true,
+      "metric_value": 15.164561003590979,
+      "outcome_pct": -9.351906446671757,
+      "next_outcome_pct": 0.804892432189972,
+      "event_hit": false
+    },
+    {
+      "code": "600197",
+      "name": "伊力特",
+      "observed": false,
+      "metric_value": -58.17243291191355,
+      "outcome_pct": 7.184204043081923,
+      "next_outcome_pct": 5.762919743629109,
+      "event_hit": true
+    },
+    {
+      "code": "600199",
+      "name": "金种子酒",
+      "observed": true,
+      "metric_value": 59.50348874833929,
+      "outcome_pct": -0.5737050002618671,
+      "next_outcome_pct": -7.707303231958116,
+      "event_hit": true
+    },
+    {
+      "code": "600300",
+      "name": "维维股份",
+      "observed": false,
+      "metric_value": -40.82829241841165,
+      "outcome_pct": 4.319727011910675,
+      "next_outcome_pct": 8.979874474525179,
+      "event_hit": false
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "observed": true,
+      "metric_value": 169.34360123532707,
+      "outcome_pct": 29.408727157401024,
+      "next_outcome_pct": 31.255358411094555,
+      "event_hit": false
+    },
+    {
+      "code": "600559",
+      "name": "老白干酒",
+      "observed": false,
+      "metric_value": -51.33882164060524,
+      "outcome_pct": 7.2312955521976106,
+      "next_outcome_pct": 8.236136683011505,
+      "event_hit": false
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "observed": false,
+      "metric_value": -21.546655287512834,
+      "outcome_pct": 8.73415462502244,
+      "next_outcome_pct": 8.923197118237171,
+      "event_hit": false
+    },
+    {
+      "code": "600616",
+      "name": "金枫酒业",
+      "observed": true,
+      "metric_value": 3.9098895285810835,
+      "outcome_pct": 4.5472354229429985,
+      "next_outcome_pct": 0.19916940758809118,
+      "event_hit": true
+    },
+    {
+      "code": "600702",
+      "name": "舍得酒业",
+      "observed": true,
+      "metric_value": 5.438127471206544,
+      "outcome_pct": 16.925828387439502,
+      "next_outcome_pct": 2.9699815841588206,
+      "event_hit": true
+    },
+    {
+      "code": "600779",
+      "name": "水井坊",
+      "observed": false,
+      "metric_value": -42.50587012685563,
+      "outcome_pct": 16.40080771250559,
+      "next_outcome_pct": 15.24099965533056,
+      "event_hit": true
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "observed": false,
+      "metric_value": -79.22657584987475,
+      "outcome_pct": 25.8918137563239,
+      "next_outcome_pct": 25.11110680358411,
+      "event_hit": true
+    },
+    {
+      "code": "601579",
+      "name": "会稽山",
+      "observed": false,
+      "metric_value": -33.90303035713564,
+      "outcome_pct": 3.702726909847221,
+      "next_outcome_pct": 4.344079871595721,
+      "event_hit": false
+    },
+    {
+      "code": "603156",
+      "name": "养元饮品",
+      "observed": false,
+      "metric_value": -66.70236531318251,
+      "outcome_pct": 9.4108652513429,
+      "next_outcome_pct": 11.500575475496733,
+      "event_hit": false
+    },
+    {
+      "code": "603198",
+      "name": "迎驾贡酒",
+      "observed": false,
+      "metric_value": -3.0889004264961586,
+      "outcome_pct": 20.850230514226244,
+      "next_outcome_pct": 20.533663668735652,
+      "event_hit": true
+    },
+    {
+      "code": "603369",
+      "name": "今世缘",
+      "observed": false,
+      "metric_value": -24.174152843263492,
+      "outcome_pct": 15.753326664650245,
+      "next_outcome_pct": 14.882162747976626,
+      "event_hit": true
+    },
+    {
+      "code": "603589",
+      "name": "口子窖",
+      "observed": true,
+      "metric_value": 49.702822558712604,
+      "outcome_pct": 14.319600662796166,
+      "next_outcome_pct": 12.639852689683272,
+      "event_hit": true
+    },
+    {
+      "code": "603711",
+      "name": "香飘飘",
+      "observed": false,
+      "metric_value": -8.913541434114757,
+      "outcome_pct": 5.443453604226216,
+      "next_outcome_pct": 4.993674879712345,
+      "event_hit": true
+    },
+    {
+      "code": "603779",
+      "name": "威龙股份",
+      "observed": false,
+      "metric_value": -53.05404340564516,
+      "outcome_pct": -12.003050378311682,
+      "next_outcome_pct": 0.9207471477808693,
+      "event_hit": false
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "observed": false,
+      "metric_value": -15.842393700728325,
+      "outcome_pct": 7.592242791551438,
+      "next_outcome_pct": 8.44850043380115,
+      "event_hit": false
+    }
+  ],
+  "charts": [],
+  "open_questions": [
+    "补充分析阶段因模型服务不可用触发降级回退，可用离线复算或手动方式继续核验。"
+  ],
+  "stop_reason": "model_unavailable_fallback",
+  "stop_explanation": "模型服务异常（network_down），已保留主分析与已完成结果并回退。",
+  "degraded_mode": true,
+  "service_error": "network_down: simulated outage",
+  "mandatory_checks": {
+    "checks_version": "a4-mandatory-v1",
+    "task_id": "compare",
+    "primary_plan_id": "PL_614d177aa705",
+    "primary_result_id": "RS_5d0216310c83",
+    "checks": [
+      {
+        "check_id": "compare_threshold_ge_10",
+        "task_id": "compare",
+        "check_type": "mandatory_threshold_sensitivity",
+        "status": "completed",
+        "ref_result_id": "RS_5d0216310c83",
+        "plan_id": "PL_ad02e29b8e44",
+        "result_id": "RS_7ae07f705ee2",
+        "reason_code": "threshold_adjusted",
+        "reason": "门槛调整为 >= 10",
+        "summary_zh": "门槛 ≥ 10：组间差 -12.96 pp，换组 5 家",
+        "details": {
+          "threshold_pp": 10,
+          "group_diff_pp": -12.962962962962964,
+          "empty_group": false,
+          "moved_companies": [
+            {
+              "code": "000729",
+              "name": "燕京啤酒",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "000858",
+              "name": "五粮液",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600059",
+              "name": "古越龙山",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600616",
+              "name": "金枫酒业",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600702",
+              "name": "舍得酒业",
+              "from_observed": true,
+              "to_observed": false
+            }
+          ],
+          "comparison_status": "compared"
+        }
+      },
+      {
+        "check_id": "compare_threshold_ge_20",
+        "task_id": "compare",
+        "check_type": "mandatory_threshold_sensitivity",
+        "status": "completed",
+        "ref_result_id": "RS_5d0216310c83",
+        "plan_id": "PL_cfd2f02672bd",
+        "result_id": "RS_1d970e525f51",
+        "reason_code": "threshold_adjusted",
+        "reason": "门槛调整为 >= 20",
+        "summary_zh": "门槛 ≥ 20：组间差 +8.05 pp，换组 7 家",
+        "details": {
+          "threshold_pp": 20,
+          "group_diff_pp": 8.045977011494253,
+          "empty_group": false,
+          "moved_companies": [
+            {
+              "code": "000729",
+              "name": "燕京啤酒",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "000858",
+              "name": "五粮液",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "002461",
+              "name": "珠江啤酒",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600059",
+              "name": "古越龙山",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600189",
+              "name": "泉阳泉",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600616",
+              "name": "金枫酒业",
+              "from_observed": true,
+              "to_observed": false
+            },
+            {
+              "code": "600702",
+              "name": "舍得酒业",
+              "from_observed": true,
+              "to_observed": false
+            }
+          ],
+          "comparison_status": "compared"
+        }
+      }
+    ],
+    "completed_count": 2,
+    "skipped_count": 0,
+    "failed_count": 0,
+    "next_round_no": 4,
+    "run_id": "MC_c06dcfb4bca1",
+    "batch_no": 1,
+    "reused_existing": false
+  },
+  "run_metrics": {
+    "model_requests": 1,
+    "valid_proposals": 0,
+    "executed_checks": 0,
+    "completed_comparisons": 0,
+    "rejected_requests": 0,
+    "skipped_requests": 0
+  },
+  "budget": {
+    "used_calls": 6,
+    "max_calls": 12,
+    "remaining_calls": 6,
+    "retry_count": 0,
+    "cache_hits": 0
+  },
+  "run_id": "AR_20fcd5942ae6",
+  "created_at": "2026-12-14T09:51:46.610740"
+}

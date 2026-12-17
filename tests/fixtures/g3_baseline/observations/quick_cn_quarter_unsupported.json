@@ -1,0 +1,9 @@
+{
+ "parse": {
+  "defaults_used": null,
+  "plan": null,
+  "reason": null,
+  "status": "rejected",
+  "summary_zh": "这是季度口径的问题。快速回答只按年报计算，请改用“深入研究”查询季度数据；如果只想看全年数据，请去掉“季度”等字样后再问。"
+ }
+}
